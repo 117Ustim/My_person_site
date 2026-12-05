@@ -40,10 +40,12 @@ type FormValues = {
 type FormErrors = Partial<Record<keyof FormValues, string>>
 
 type ContactChannel = 'email' | 'telegram' | 'whatsapp'
+type DeliveryOutcome = 'sent' | 'mail-client' | 'telegram-share' | 'whatsapp'
 
 const invalidNameCharacters = /[^\p{L}\p{M}\s'’ʼ-]/gu
 const invalidEmailCharacters = /[^A-Za-z0-9._%+@-]/g
 const whatsappNumber = '380673276040'
+const contactEmail = 'ustik72@gmail.com'
 
 function capitalizeFirstLetter(value: string, locale: Locale) {
   return value.replace(/\p{L}/u, letter => letter.toLocaleUpperCase(locale))
@@ -62,6 +64,7 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
   const [fieldErrors, setFieldErrors] = useState<FormErrors>({})
   const [deliveryStatus, setDeliveryStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle')
   const [deliveryChannel, setDeliveryChannel] = useState<ContactChannel | null>(null)
+  const [deliveryOutcome, setDeliveryOutcome] = useState<DeliveryOutcome | null>(null)
   const [scrollIndicatorOffset, setScrollIndicatorOffset] = useState(0)
 
   useEffect(() => {
@@ -71,6 +74,7 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
     document.body.style.overflow = 'hidden'
     setDeliveryStatus('idle')
     setDeliveryChannel(null)
+    setDeliveryOutcome(null)
     setFieldErrors({})
     setScrollIndicatorOffset(0)
 
@@ -110,6 +114,7 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
 
     setDeliveryStatus('sending')
     setDeliveryChannel(channel)
+    setDeliveryOutcome(null)
     trackEvent('contact_channel_click', { channel, location: 'inquiry_modal' })
 
     if (channel === 'whatsapp') {
@@ -124,6 +129,7 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
       ].join('\n')
 
       window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer')
+      setDeliveryOutcome('whatsapp')
       setDeliveryStatus('success')
       trackEvent('generate_lead', { method: channel, location: 'inquiry_modal' })
       return
@@ -138,10 +144,31 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
 
       if (!response.ok) throw new Error('Contact delivery failed')
 
+      setDeliveryOutcome('sent')
       setDeliveryStatus('success')
       trackEvent('generate_lead', { method: channel, location: 'inquiry_modal' })
     } catch {
-      setDeliveryStatus('error')
+      const text = [
+        'Новая заявка с сайта',
+        '',
+        `Имя: ${values.name.trim()}`,
+        `Email: ${values.email.trim()}`,
+        '',
+        'Проект:',
+        values.message.trim(),
+      ].join('\n')
+
+      if (channel === 'email') {
+        const subject = `${t('contact.mailSubject')} ${values.name.trim()}`
+        setDeliveryOutcome('mail-client')
+        setDeliveryStatus('success')
+        window.location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`
+        return
+      }
+
+      setDeliveryOutcome('telegram-share')
+      setDeliveryStatus('success')
+      window.location.href = `https://t.me/share/url?url=${encodeURIComponent(window.location.origin)}&text=${encodeURIComponent(text)}`
     }
   }
 
@@ -249,7 +276,7 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
           </div>
         </form>
 
-        {deliveryStatus === 'success' ? <p className={styles.status} role="status">{t(deliveryChannel === 'telegram' ? 'contact.telegramSuccessStatus' : deliveryChannel === 'whatsapp' ? 'contact.whatsappReadyStatus' : 'contact.emailSuccessStatus')}</p> : null}
+        {deliveryStatus === 'success' ? <p className={styles.status} role="status">{t(deliveryOutcome === 'telegram-share' ? 'contact.telegramShareStatus' : deliveryOutcome === 'mail-client' ? 'contact.mailClientStatus' : deliveryOutcome === 'whatsapp' ? 'contact.whatsappReadyStatus' : deliveryChannel === 'telegram' ? 'contact.telegramSuccessStatus' : 'contact.emailSuccessStatus')}</p> : null}
         {deliveryStatus === 'error' ? <p className={`${styles.status} ${styles.statusError}`} role="alert">{t('contact.deliveryError')}</p> : null}
       </section>
     </div>
