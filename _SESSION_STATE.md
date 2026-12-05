@@ -1547,4 +1547,6 @@
 - В `ProjectInquiry` добавлен fallback: при недоступной серверной доставке email открывается с подготовленным письмом на `ustik72@gmail.com`, а Telegram — с подготовленным сообщением через Telegram Share; WhatsApp продолжает открываться с заполненным текстом.
 - Добавлены отдельные локализованные статусы для резервного сценария Telegram на украинском, русском и английском языках.
 - `npx tsc --noEmit --incremental false`, `git diff --check` и `npm run build` прошли успешно.
-- Изменения подготовлены к публикации в GitHub/Vercel; production deploy ещё не выполнен.
+- Коммит `08e8e8b` (`fix: add contact delivery fallbacks`) отправлен в `origin/main` GitHub.
+- Production deployment `dpl_H42MTWQy4YVSsoCUb6d5tFvkU1DD` получил статус `READY` и алиасы `https://117m.com.ua`, `https://www.117m.com.ua`; основной домен отвечает `200`.
+- Production smoke-check: главная страница содержит локализованное название чайного проекта, а `POST /api/contact` на заведомо пустом payload корректно возвращает `400` без попытки отправки сообщения.
