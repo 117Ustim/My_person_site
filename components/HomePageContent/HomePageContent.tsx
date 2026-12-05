@@ -69,6 +69,20 @@ export default function HomePageContent() {
 
   const websiteSlides: FeatureItem[] = [
     {
+      title: t('portfolio.projectTeaHomeTitle'),
+      mobileLabel: t('portfolio.projectTeaHomeTitle'),
+      description: t('portfolio.projectTeaDescription'),
+      image: locale === 'en' ? '/assets/portfolio/polehenko-vibe-en.webp' : '/assets/portfolio/polehenko-vibe-uk.webp',
+      imageAlt: t('portfolio.projectTeaAlt'),
+      imageFit: 'cover',
+      imagePosition: 'top',
+      imageSized: true,
+      frameTone: 'coral',
+      category: 'sites',
+      portfolioProject: 'polehenko-vibe',
+      showPortfolioCard: true,
+    },
+    {
       title: t('portfolio.projectTravelTitle'),
       mobileLabel: 'Luxury Travel',
       description: t('portfolio.projectTravelDescription'),

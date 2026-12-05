@@ -26,6 +26,19 @@ type Translate = (key: string, variables?: Record<string, string>) => string
 export function createPortfolioProjects(locale: Locale, t: Translate): FeatureItem[] {
   return [
     {
+      title: t('portfolio.projectTeaTitle'),
+      description: t('portfolio.projectTeaDescription'),
+      details: t('portfolio.projectTeaDetails'),
+      image: '/assets/portfolio/polehenko-vibe-page-uk.webp',
+      previewImage: locale === 'en' ? '/assets/portfolio/polehenko-vibe-en.webp' : '/assets/portfolio/polehenko-vibe-uk.webp',
+      liveUrl: 'https://p-vibe.com.ua/',
+      scrollable: true,
+      imageWidth: 1400,
+      imageHeight: 10198,
+      category: 'sites',
+      imageAlt: t('portfolio.projectTeaAlt'),
+    },
+    {
       title: t('portfolio.projectBeautyTitle'),
       description: t('portfolio.projectBeautyDescription'),
       details: t('portfolio.projectBeautyDetails'),
