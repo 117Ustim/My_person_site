@@ -13,10 +13,16 @@ const pageByPath: Record<string, string> = {
 
 export default function SiteCounter() {
   const pathname = usePathname()
+  const isPreview = process.env.NEXT_PUBLIC_VERCEL_ENV === 'preview'
   const pagePath = stripLocalePrefix(pathname)
   const [count, setCount] = useState<number | null>(null)
 
   useEffect(() => {
+    if (isPreview) {
+      setCount(null)
+      return
+    }
+
     const page = pageByPath[pagePath]
 
     if (!page) {
@@ -68,7 +74,7 @@ export default function SiteCounter() {
             throw new Error('Counter request failed')
           }
 
-          return response.json() as Promise<{ count: number }>
+          return response.json() as Promise<{ count: number | null }>
         })
         .then(data => {
           if (isCurrent) {
@@ -77,7 +83,7 @@ export default function SiteCounter() {
         })
         .catch(() => {
           if (isCurrent) {
-            setCount(0)
+            setCount(null)
           }
         })
     }, 2500)
@@ -86,9 +92,9 @@ export default function SiteCounter() {
       window.clearTimeout(timer)
       isCurrent = false
     }
-  }, [pagePath])
+  }, [isPreview, pagePath])
 
-  if (!pageByPath[pagePath]) {
+  if (isPreview || !pageByPath[pagePath]) {
     return null
   }
 

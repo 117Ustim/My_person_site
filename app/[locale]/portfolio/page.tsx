@@ -29,11 +29,11 @@ export async function generateMetadata({ params }: LocalizedPageProps): Promise<
 }
 
 export default async function LocalizedPortfolioPage({ params }: LocalizedPageProps) {
-  resolveLocale((await params).locale)
+  const locale = resolveLocale((await params).locale)
 
   return (
     <SiteShell>
-      <PortfolioPageContent />
+      <PortfolioPageContent locale={locale} />
     </SiteShell>
   )
 }

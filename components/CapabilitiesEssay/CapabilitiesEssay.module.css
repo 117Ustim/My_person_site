@@ -16,7 +16,7 @@
 .eyebrow,
 .footerLabel {
   margin: 0 0 18px;
-  color: rgb(var(--color-text-rgb) / 0.46);
+  color: rgb(var(--color-text-rgb) / 0.52);
   font-size: 13px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -57,7 +57,7 @@
   display: flex;
   align-items: baseline;
   gap: 16px;
-  color: rgb(var(--color-text-rgb) / 0.42);
+  color: rgb(var(--color-text-rgb) / 0.54);
   font-size: 12px;
   letter-spacing: 0.08em;
 }
@@ -133,7 +133,7 @@
 }
 
 .category {
-  color: rgb(var(--color-text-rgb) / 0.42);
+  color: rgb(var(--color-text-rgb) / 0.54);
 }
 
 .capabilityCopy {

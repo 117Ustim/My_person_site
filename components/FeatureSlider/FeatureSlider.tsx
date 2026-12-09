@@ -37,7 +37,7 @@ export default function FeatureSlider({ items, label, title, description, revers
   const [activeIndex, setActiveIndex] = useState(0)
   const [mobileCategoryIndex, setMobileCategoryIndex] = useState(0)
   const [mobileActiveIndex, setMobileActiveIndex] = useState(0)
-  const [progress, setProgress] = useState(0)
+  const progressRef = useRef<HTMLSpanElement>(null)
   const [isVisible, setIsVisible] = useState(false)
   const [isMobileViewport, setIsMobileViewport] = useState(false)
 
@@ -82,10 +82,9 @@ export default function FeatureSlider({ items, label, title, description, revers
 
     const update = (timestamp: number) => {
       const elapsed = Math.min(timestamp - startedAt, duration)
-      setProgress(elapsed / duration)
+      progressRef.current?.style.setProperty('transform', `scaleX(${elapsed / duration})`)
 
       if (elapsed >= duration) {
-        setProgress(0)
         setActiveIndex(current => (current + 1) % items.length)
         return
       }
@@ -93,12 +92,13 @@ export default function FeatureSlider({ items, label, title, description, revers
       frame = window.requestAnimationFrame(update)
     }
 
+    progressRef.current?.style.setProperty('transform', 'scaleX(0)')
     frame = window.requestAnimationFrame(update)
     return () => window.cancelAnimationFrame(frame)
   }, [activeIndex, isMobileViewport, isVisible, items.length])
 
   const chooseSlide = (index: number) => {
-    setProgress(0)
+    progressRef.current?.style.setProperty('transform', 'scaleX(0)')
     setActiveIndex(index)
   }
 
@@ -187,7 +187,7 @@ export default function FeatureSlider({ items, label, title, description, revers
                   </span>
                 </span>
                 <span className={styles.track} aria-hidden="true">
-                  {isActive ? <span className={styles.progress} style={{ transform: `scaleX(${progress})` }} /> : null}
+                  {isActive ? <span className={styles.progress} ref={progressRef} /> : null}
                 </span>
               </button>
             )
@@ -202,7 +202,7 @@ export default function FeatureSlider({ items, label, title, description, revers
             {item.portfolioProject || item.showPortfolioCard ? (
               <Link
                 className={styles.portfolioCard}
-                href={localizePath(locale, item.portfolioProject ? `/portfolio?category=${item.category ?? 'crm'}&project=${encodeURIComponent(item.portfolioProject)}` : '/portfolio')}
+                href={localizePath(locale, item.portfolioProject ? `/portfolio/${item.portfolioProject}` : '/portfolio')}
                 aria-label={`${t('portfolio.selectProject')}: ${item.title}`}
               >
                 <span className={styles.portfolioCardCopy}>
@@ -268,7 +268,7 @@ export default function FeatureSlider({ items, label, title, description, revers
                 {item.portfolioProject || item.showPortfolioCard ? (
                   <Link
                     className={styles.portfolioCard}
-                    href={localizePath(locale, item.portfolioProject ? `/portfolio?category=${item.category ?? 'crm'}&project=${encodeURIComponent(item.portfolioProject)}` : '/portfolio')}
+                    href={localizePath(locale, item.portfolioProject ? `/portfolio/${item.portfolioProject}` : '/portfolio')}
                     aria-label={`${t('portfolio.selectProject')}: ${item.title}`}
                   >
                     <span className={styles.portfolioCardCopy}>

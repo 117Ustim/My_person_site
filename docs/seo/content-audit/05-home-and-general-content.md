@@ -1,0 +1,1519 @@
+# Главные и общие публичные страницы
+
+Проверено страниц: 9.
+
+## Общие Header/Footer/CTA
+
+### Header (извлечённый общий текст)
+Головна Портфоліо Про мене Контакти UA RU EN Обговорити проєкт
+
+### Footer (извлечённый общий текст)
+Приватний розробник. Перетворюю складні ідеї на зрозумілі сайти, CRM-системи та мобільні застосунки. Контакти Локація Україна, Київ Email ustik72@gmail.com Скопіювати email Telegram WhatsApp Процес Від ідеї до запуску 01 Ідея Уточнюю цілі та результат 02 Структура Продумую логіку продукту 03 Дизайн Створюю візуальну систему 04 Розробка Збираю frontend і backend 05 Запуск Тестую та запускаю продукт Послуги Розробка сайтів Розробка CRM-систем Розробка мобільних застосунків Розробка вебзастосунків Автоматизація бізнесу Розробка інтернет-магазинів Розробка MVP Розробка SaaS-продуктів Редизайн сайтів Підтримка сайтів Технічний SEO-аудит Оптимізація швидкості сайтів Інсайти © 2026. Усі права захищені. … Розроблено
+
+## Страницы
+
+## https://117m.com.ua
+- Язык: `uk`; тип: `home`; статус build HTML: `200`
+- Источник production HTML: `.next/server/app/index.html`
+- Title: Розробка сайтів, CRM і мобільних застосунків для бізнесу | AU Studio
+- Meta Description: Сайти, CRM-системи та мобільні застосунки для бізнесу в Україні та за кордоном — від структури й дизайну до backend, інтеграцій і запуску.
+- Canonical: https://117m.com.ua
+- H1: Розробка сайтів, CRM і мобільних застосунків для бізнесу
+- H2: Що я створюю; Вибрані проєкти; Від ідеї до продукту, яким хочеться користуватися; Послуги розробки для бізнесу
+- H3: Вебсайти та вебзастосунки; CRM-системи та внутрішні кабінети; Мобільні застосунки; Серверна частина та інфраструктура; CRM-системи; Вебсайти та лендинги; Мобільні застосунки; Вебсайти; CRM та бізнес-системи; Мобільні застосунки; Дизайн і деталі; Frontend + Backend
+- Основной ключ: не назначен в SEO Page Map
+- Дополнительные ключи: —
+- CTA: Auto Service CRM — система для автосервісу CRM для автосервісу: замовлення-наряди, призначення механіків, облік робіт і запчастин, контроль складу та розрахунок виплат.; Обговорити проєкт; Контакти
+- Structured data: ProfessionalService, WebSite
+- Source files: `app/(uk)/page.tsx`, `app/[locale]/page.tsx`, `components/HomePageContent/HomePageContent.tsx`, `components/MarketingHero/MarketingHero.tsx`, `lib/site-content.ts`, `lib/site-layout.ts`, `components/SiteHeader/SiteHeader.tsx`, `components/SiteFooter/SiteFooter.tsx`, `components/ProjectInquiry/ProjectInquiry.tsx`
+
+### Внутренние ссылки
+- [AU — на головну](/) — header
+- [Головна](/) — header
+- [Портфоліо](/portfolio) — header
+- [Про мене](/about) — header
+- [Контакти](/#contacts) — header
+- [Переглянути роботи](/portfolio) — main
+- [VetScanCT — CRM ветеринарної клініки Відкрити проєкт](/portfolio/vetscanct) — main
+- [Beauty Master — CRM-система Відкрити проєкт](/portfolio/beauty-master-crm) — other
+- [Sport Base CRM — система для фітнес-залу Відкрити проєкт](/portfolio/sport-base-crm) — other
+- [Auto Service CRM — система для автосервісу Відкрити проєкт](/portfolio/auto-service-crm) — other
+- [VetScanCT — CRM ветеринарної клініки Відкрити проєкт](/portfolio/vetscanct) — main
+- [Beauty Master — CRM-система Відкрити проєкт](/portfolio/beauty-master-crm) — main
+- [Sport Base CRM — система для фітнес-залу Відкрити проєкт](/portfolio/sport-base-crm) — main
+- [Auto Service CRM — система для автосервісу Відкрити проєкт](/portfolio/auto-service-crm) — main
+- [Китайський чай та подарункові набори Відкрити проєкт](/portfolio/polehenko-vibe) — main
+- [Luxury Travel — преміумсайт Відкрити проєкт](/portfolio/luxury-travel) — other
+- [VetScanCT — сайт діагностичного центру Відкрити проєкт](/portfolio/vetscanct-site) — other
+- [Оливкова олія — преміумсайт Відкрити проєкт](/portfolio/olive-oil) — other
+- [Дитячі свята — яскравий сайт Відкрити проєкт](/portfolio/childrens-party) — other
+- [Модульні будинки — сайт Відкрити проєкт](/portfolio/modular-house) — other
+- [IDENTO — сайт рекрутингової агенції Відкрити проєкт](/portfolio/idento) — other
+- [Diamant — сайт натуральної косметики Відкрити проєкт](/portfolio/diamant) — other
+- [Boostify — сайт продуктової стратегії Відкрити проєкт](/portfolio/boostify) — other
+- [Китайський чай та подарункові набори Відкрити проєкт](/portfolio/polehenko-vibe) — main
+- [Luxury Travel — преміумсайт Відкрити проєкт](/portfolio/luxury-travel) — main
+- [VetScanCT — сайт діагностичного центру Відкрити проєкт](/portfolio/vetscanct-site) — main
+- [Оливкова олія — преміумсайт Відкрити проєкт](/portfolio/olive-oil) — main
+- [Дитячі свята — яскравий сайт Відкрити проєкт](/portfolio/childrens-party) — main
+- [Модульні будинки — сайт Відкрити проєкт](/portfolio/modular-house) — main
+- [IDENTO — сайт рекрутингової агенції Відкрити проєкт](/portfolio/idento) — main
+- [Diamant — сайт натуральної косметики Відкрити проєкт](/portfolio/diamant) — main
+- [Boostify — сайт продуктової стратегії Відкрити проєкт](/portfolio/boostify) — main
+- [MedScanner — мобільний застосунок Відкрити проєкт](/portfolio/medscanner) — main
+- [Мобільний застосунок — для тренера та клієнта Відкрити проєкт](/portfolio/sports-crm) — other
+- [Air Scanner — мобільний застосунок Відкрити проєкт](/portfolio/air-scanner) — other
+- [SwipeShot — мобільний застосунок Відкрити проєкт](/portfolio/swipeshot) — other
+- [MedScanner — мобільний застосунок Відкрити проєкт](/portfolio/medscanner) — main
+- [Мобільний застосунок — для тренера та клієнта Відкрити проєкт](/portfolio/sports-crm) — main
+- [Air Scanner — мобільний застосунок Відкрити проєкт](/portfolio/air-scanner) — main
+- [SwipeShot — мобільний застосунок Відкрити проєкт](/portfolio/swipeshot) — main
+- [Розробка сайтів ↗](/services/web-development) — main
+- [Розробка CRM-систем ↗](/services/crm-development) — main
+- [Розробка мобільних застосунків ↗](/services/mobile-app-development) — main
+- [Розробка вебзастосунків ↗](/services/web-application-development) — main
+- [Автоматизація бізнесу ↗](/services/business-automation) — main
+- [Розробка інтернет-магазинів ↗](/services/ecommerce-development) — main
+- [Розробка MVP ↗](/services/mvp-development) — main
+- [Розробка SaaS-продуктів ↗](/services/saas-development) — main
+- [Редизайн сайтів ↗](/services/website-redesign) — main
+- [Підтримка сайтів ↗](/services/website-maintenance) — main
+- [Технічний SEO-аудит ↗](/services/technical-seo) — main
+- [Оптимізація швидкості сайтів ↗](/services/website-optimization) — main
+- [AU — на головну](/) — footer
+- [Розробка сайтів](/services/web-development) — footer
+- [Розробка CRM-систем](/services/crm-development) — footer
+- [Розробка мобільних застосунків](/services/mobile-app-development) — footer
+- [Розробка вебзастосунків](/services/web-application-development) — footer
+- [Автоматизація бізнесу](/services/business-automation) — footer
+- [Розробка інтернет-магазинів](/services/ecommerce-development) — footer
+- [Розробка MVP](/services/mvp-development) — footer
+- [Розробка SaaS-продуктів](/services/saas-development) — footer
+- [Редизайн сайтів](/services/website-redesign) — footer
+- [Підтримка сайтів](/services/website-maintenance) — footer
+- [Технічний SEO-аудит](/services/technical-seo) — footer
+- [Оптимізація швидкості сайтів](/services/website-optimization) — footer
+- [Інсайти](/insights) — footer
+
+### ALT изображений
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/assets/globe-poster.webp` — ALT отсутствует
+- `/_next/image?url=%2Fsite-assets%2Fassets%2Fhero-founder-transparent-graphite-v2.png&w=3840&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fsite-assets%2Fassets%2Fvetscanct-dashboard-anna-14-uniform.png&w=3840&q=75` — Головна панель VetScanCT для керування записами, пацієнтами та оплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel.png&w=3840&q=75` — Преміумсайт туристичної агенції Luxury Travel
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fbeauty-master-crm.png&w=3840&q=75` — CRM для керування записами, клієнтами та оплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmedscanner-ukr.png&w=3840&q=75` — MedScanner — мобільний застосунок для сканування ліків, нагадувань і контролю показників здоров’я
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fdocker-desktop.png&w=3840&q=75` — Docker Desktop для керування контейнерами та образами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscanct-home-crm.png&w=3840&q=75` — VetScanCT для керування записами, пацієнтами, платежами та персоналом
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fbeauty-master-crm.png&w=3840&q=75` — Beauty Master CRM для керування записами, клієнтами та оплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fsports-crm.png&w=3840&q=75` — Sport Base CRM для фітнес-залу, тренерів і клієнтів
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fauto-service-crm-promo-uk.png&w=3840&q=75` — Auto Service CRM для керування замовленнями-нарядами, командою, складом і виплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscanct-home-crm.png&w=3840&q=75` — VetScanCT для керування записами, пацієнтами, платежами та персоналом
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fbeauty-master-crm.png&w=3840&q=75` — Beauty Master CRM для керування записами, клієнтами та оплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fsports-crm.png&w=3840&q=75` — Sport Base CRM для фітнес-залу, тренерів і клієнтів
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fauto-service-crm-promo-uk.png&w=3840&q=75` — Auto Service CRM для керування замовленнями-нарядами, командою, складом і виплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fpolehenko-vibe-uk.webp&w=3840&q=75` — Polehenko.vibe — сайт китайського чаю та подарункових наборів
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel.png&w=3840&q=75` — Преміумсайт туристичної агенції Luxury Travel
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscan-ua-promo.png&w=3840&q=75` — VetScanCT — сайт центру ветеринарної діагностики та запису на обстеження
+- `/_next/image?url=%2Fassets%2Fportfolio%2Folive-oil-promo.png&w=3840&q=75` — Преміальний сайт бренду оливкової олії з адаптивною презентацією продукції
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fchildrens-party-promo.png&w=3840&q=75` — Сайт для організації дитячих свят з тематичними програмами та аніматорами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmodular-house-promo.png&w=3840&q=75` — Сайт фабрики модульних будинків із курортними комплексами та рішеннями під ключ
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fidento-promo.png&w=3840&q=75` — IDENTO — сайт рекрутингової агенції з вакансіями, послугами та командою
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fdiamant-ukr-card.png&w=3840&q=75` — Diamant — сайт натуральної косметики з каталогом продуктів і презентацією бренду
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fboostify-ukr-card.png&w=3840&q=75` — Boostify — сайт продуктової агенції про стратегію, розвиток і масштабування продуктів
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fpolehenko-vibe-uk.webp&w=3840&q=75` — Polehenko.vibe — сайт китайського чаю та подарункових наборів
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel.png&w=3840&q=75` — Преміумсайт туристичної агенції Luxury Travel
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscan-ua-promo.png&w=3840&q=75` — VetScanCT — сайт центру ветеринарної діагностики та запису на обстеження
+- `/_next/image?url=%2Fassets%2Fportfolio%2Folive-oil-promo.png&w=3840&q=75` — Преміальний сайт бренду оливкової олії з адаптивною презентацією продукції
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fchildrens-party-promo.png&w=3840&q=75` — Сайт для організації дитячих свят з тематичними програмами та аніматорами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmodular-house-promo.png&w=3840&q=75` — Сайт фабрики модульних будинків із курортними комплексами та рішеннями під ключ
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fidento-promo.png&w=3840&q=75` — IDENTO — сайт рекрутингової агенції з вакансіями, послугами та командою
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fdiamant-ukr-card.png&w=3840&q=75` — Diamant — сайт натуральної косметики з каталогом продуктів і презентацією бренду
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fboostify-ukr-card.png&w=3840&q=75` — Boostify — сайт продуктової агенції про стратегію, розвиток і масштабування продуктів
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmedscanner-ukr.png&w=3840&q=75` — MedScanner — мобільний застосунок для сканування ліків, нагадувань і контролю показників здоров’я
+- `/_next/image?url=%2Fassets%2Fportfolio%2Ffitness-mobile-app-ukr.png&w=3840&q=75` — Мобільний застосунок для тренерів і клієнтів із планами тренувань, відвідуваннями та статистикою
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fair-scanner-mobile-ad-ua-3d.png&w=3840&q=75` — Air Scanner для сканування авіаквитків, нагадувань про рейси та онлайн-реєстрації
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fswipeshot-mobile-ad-ua-3d.png&w=3840&q=75` — SwipeShot — мобільний застосунок для очищення фото, відео та скриншотів
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmedscanner-ukr.png&w=3840&q=75` — MedScanner — мобільний застосунок для сканування ліків, нагадувань і контролю показників здоров’я
+- `/_next/image?url=%2Fassets%2Fportfolio%2Ffitness-mobile-app-ukr.png&w=3840&q=75` — Мобільний застосунок для тренерів і клієнтів із планами тренувань, відвідуваннями та статистикою
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fair-scanner-mobile-ad-ua-3d.png&w=3840&q=75` — Air Scanner для сканування авіаквитків, нагадувань про рейси та онлайн-реєстрації
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fswipeshot-mobile-ad-ua-3d.png&w=3840&q=75` — SwipeShot — мобільний застосунок для очищення фото, відео та скриншотів
+- `/_next/image?url=%2Fassets%2Fhome-founder-avatar.png%3Fv%3D20260926&w=3840&q=75` — Портрет автора
+- `/_next/image?url=%2Fassets%2Fhome-founder-avatar.png%3Fv%3D20260926&w=3840&q=75` — Портрет автора
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/site-assets/assets/0060-badge-gdpr.BEZxU5Ip_1Km20W-5977f7086e.svg` — Відповідає GDPR
+- `/_next/image?url=%2Fassets%2Fbadges%2Ffull-stack-development.png&w=256&q=75` — Full-stack development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fsecure-api.png&w=256&q=75` — Secure API
+- `/_next/image?url=%2Fassets%2Fbadges%2Fresponsive-design.png&w=256&q=75` — Responsive design
+- `/_next/image?url=%2Fassets%2Fbadges%2Fios-android-development.png&w=256&q=75` — iOS and Android development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fproduction-deployment.png&w=256&q=75` — Production deployment
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+
+### FAQ и вопросы
+- В серверном HTML отдельные FAQ-вопросы не извлечены
+
+### Оценка и проблемы
+- Итоговая внутренняя оценка: **91.0/100**
+- primaryKeyword: 7/10
+- secondaryKeywords: 7/10
+- searchIntent: 9/10
+- topicCompleteness: 8.2/10
+- metadata: 10/10
+- headings: 10/10
+- language: 10/10
+- uniqueness: 10/10
+- expertise: 10/10
+- commercialValue: 8/10
+- internalLinks: 10/10
+- noSpamCannibalization: 10/10
+- Проблема: Есть изображения без ALT
+- Рекомендация: Проверить ALT изображений и описывать только видимое содержимое
+
+### Полный видимый основной текст
+Створюю цифрові продукти для бізнесу: сайти, CRM-системи та мобільні застосунки від структури й дизайну до backend, інтеграцій і запуску. Переглянути роботи Технології, з якими я працюю React Next.js TypeScript Node.js React Native Swift Firebase PostgreSQL GitHub Що я створюю Від першої ідеї до готового цифрового продукту — створюю рішення, які допомагають бізнесу працювати ефективніше. 01 Веб Вебсайти та вебзастосунки Сучасні сайти й цифрові продукти для бізнесу, експертів і персональних брендів. Next.js React TypeScript 02 CRM CRM-системи та внутрішні кабінети Цифрові інструменти для записів, клієнтів, оплат, задач і внутрішніх процесів. React Node.js PostgreSQL Firebase 03 Мобільні Мобільні застосунки Зручні мобільні продукти для iOS та Android із продуманим користувацьким досвідом. React Native Swift Firebase 04 Бекенд Серверна частина та інфраструктура API, бази даних, авторизація, деплой і стабільна робота цифрових продуктів. Node.js PostgreSQL Firebase GitHub Docker Вибрані проєкти Реальні цифрові продукти для бізнесу — від CRM-систем і вебсайтів до мобільних застосунків CRM-системи VetScanCT — CRM ветеринарної клініки CRM для ветеринарної клініки: запис власників і тварин на прийом через календар, картки пацієнтів з історією лікування, контроль оплат, SMS-нагадування та керування ролями працівників. Beauty Master — CRM-система Робоча CRM для б’юті-майстра: записи клієнтів, фіксація візитів, нагадування та контроль реальних оплат. Sport Base CRM — система для фітнес-залу CRM-система для фітнес-залу: тренери, клієнти, розклад тренувань і прогрес в одному робочому просторі. Auto Service CRM — система для автосервісу CRM для автосервісу: замовлення-наряди, призначення механіків, облік робіт і запчастин, контроль складу та розрахунок виплат. VetScanCT — CRM ветеринарної клініки Відкрити проєкт CRM-системи Сайти Мобільні застосунки VetScanCT Beauty Master Sport Base Auto Service VetScanCT — CRM ветеринарної клініки Відкрити проєкт Beauty Master — CRM-система Відкрити проєкт Sport Base CRM — система для фітнес-залу Відкрити проєкт Auto Service CRM — система для автосервісу Відкрити проєкт 01 / 04 Вебсайти та лендинги Китайський чай та подарункові набори Презентаційний інтернет-магазин китайського чаю та подарункових наборів із каталогом, форматами чаю та підбором подарунків. Luxury Travel — преміумсайт Преміальний сайт travel-агенції з фільтром подорожей, готовими маршрутами та заявкою на індивідуальний підбір. VetScanCT — сайт діагностичного центру Сайт ветеринарного діагностичного центру для власників тварин, ветеринарів і клінік: послуги, ціни та форма заявки для зв’язку з менеджером. Оливкова олія — преміумсайт Преміальний презентаційний сайт грецького бренду оливкової олії Olymp із акцентом на природність, якість і спадщину виробника. Дитячі свята — яскравий сайт Яскравий сайт для батьків, організаторів і дитячих центрів: тематичні програми, аніматори, оформлення та заявка на свято. Модульні будинки — сайт Сайт фабрики модульних будинків для курортних комплексів, інвестиційних проєктів і будівництва під ключ. IDENTO — сайт рекрутингової агенції Сайт міжнародної рекрутингової агенції з послугами, вакансіями, командою та інформацією для кандидатів і бізнесу. Diamant — сайт натуральної косметики Сайт бренду натуральної косметики з ірландським характером, каталогом продуктів і продуманою презентацією бренду. Boostify — сайт продуктової стратегії Сайт продуктової агенції Boostify про стратегію, планування розвитку та масштабування продуктів. Китайський чай та подарункові набори Відкрити проєкт Китайський чай та подарункові набори Luxury Travel VetScanCT Olive Oil Children's Party Modular House Idento Diamant Boostify Китайський чай та подарункові набори Відкрити проєкт Luxury Travel — преміумсайт Відкрити проєкт VetScanCT — сайт діагностичного центру Відкрити проєкт Оливкова олія — преміумсайт Відкрити проєкт Дитячі свята — яскравий сайт Відкрити проєкт Модульні будинки — сайт Відкрити проєкт IDENTO — сайт рекрутингової агенції Відкрити проєкт Diamant — сайт натуральної косметики Відкрити проєкт Boostify — сайт продуктової стратегії Відкрити проєкт 01 / 09 Мобільні застосунки Зручні мобільні продукти для iOS та Android із продуманим користувацьким досвідом. MedScanner — мобільний застосунок Мобільний застосунок для сканування ліків, контролю аптечки, нагадувань і відстеження показників здоров’я. Мобільний застосунок — для тренера та клієнта Мобільний застосунок, синхронізований із CRM: клієнти, тренувальні плани, відвідування та прогрес в одному місці. Air Scanner — мобільний застосунок Мобільний застосунок для сканування авіаквитків, нагадувань про рейси та онлайн-реєстрації. SwipeShot — мобільний застосунок iPhone-застосунок на Swift для швидкого очищення фото, відео та скриншотів за допомогою свайпів. MedScanner — мобільний застосунок Відкрити проєкт MedScanner Sports CRM Air Scanner SwipeShot MedScanner — мобільний застосунок Відкрити проєкт Мобільний застосунок — для тренера та клієнта Відкрити проєкт Air Scanner — мобільний застосунок Відкрити проєкт SwipeShot — мобільний застосунок Відкрити проєкт 01 / 04 Мій підхід Від ідеї до продукту, яким хочеться користуватися 00 ПІДХІД Мені завжди було мало просто «написати код і щоб працювало». Перед початком я намагаюся зрозуміти саму логіку проєкту: як людина буде ним користуватися, де можна прибрати зайві дії, що варто автоматизувати і як зробити систему зрозумілою ще до того, як користувач почне в ній розбиратися. Я створюю сайти, CRM-системи та мобільні застосунки і можу вести проєкт практично повністю: від структури та інтерфейсу до frontend, backend, бази даних, інтеграцій і запуску. 01 ВЕБ Вебсайти Люблю сайти, у яких немає випадкових деталей. Коли типографіка, відступи, анімація і контент працюють разом, а не просто красиво виглядають окремо. Розробляю лендинги, корпоративні сайти та вебплатформи. Особливу увагу приділяю адаптивності, швидкості, поведінці інтерфейсу і тому, наскільки легко користувачеві зрозуміти, куди рухатися далі. 02 СИСТЕМИ CRM та бізнес-системи Розробляю CRM та внутрішні системи під реальні процеси конкретного бізнесу. Це може бути робота з клієнтами, записи, платежі, співробітники, ролі доступу, звітність, аналітика, нагадування або автоматизація внутрішніх процесів. Мені важливо не просто перенести існуючу роботу бізнесу в інтерфейс, а зробити так, щоб після цього з системою справді стало простіше працювати. 03 MOBILE Мобільні застосунки Створюю застосунки для iOS та Android: від невеликих сервісів до продуктів із власною серверною логікою. Авторизація, особисті кабінети, підписки, push-сповіщення, робота з камерою, документами, API та синхронізацією даних. Тут для мене теж важливо, щоб складна функціональність не відчувалася складною для людини, яка тримає телефон у руках. 04 ДЕТАЛІ Дизайн і деталі Для мене хороший продукт має бути не тільки функціональним, а й візуально цілісним. Я уважно ставлюся до композиції, типографіки, пропорцій, анімацій і загального відчуття від інтерфейсу. Я перфекціоніст у деталях і не люблю залишати рішення на рівні «і так нормально». Якщо бачу, що щось можна зробити чистіше, точніше або виразніше, я доводжу це до результату, який самому хочеться показувати. Саме тому дизайн для мене не окремий етап, а частина всього продукту. 05 FULL-STACK Frontend + Backend Я можу взяти на себе всю технічну частину проєкту, а не тільки окремий frontend або backend. Інтерфейс, серверна логіка, база даних, API, авторизація, інтеграції, робота із сервером і deployment. Для клієнта це означає менше зайвих ланок у розробці і значно менше ситуацій, коли одна частина продукту живе окремо від іншої. ВИСНОВОК Для мене хороший продукт не закінчується на моменті, коли все просто «працює». Важливо, щоб ним було приємно користуватися сьогодні, легко розвивати завтра і не хотілося повністю переробляти через рік. Саме до такого результату я й намагаюся доводити кожен проєкт. Технології React Next.js TypeScript React Native NestJS PostgreSQL Firebase Docker Обговорити проєкт Послуги розробки для бізнесу Оберіть напрям, який відповідає вашій задачі: сайт, CRM-система або мобільний застосунок. Розробка сайтів Розробка CRM-систем Розробка мобільних застосунків Розробка вебзастосунків Автоматизація бізнесу Розробка інтернет-магазинів Розробка MVP Розробка SaaS-продуктів Редизайн сайтів Підтримка сайтів Технічний SEO-аудит Оптимізація швидкості сайтів
+
+### Блоки основного текста
+- **h1** Розробка сайтів, CRM і мобільних застосунків для бізнесу
+- **p** Створюю цифрові продукти для бізнесу: сайти, CRM-системи та мобільні застосунки від структури й дизайну до backend, інтеграцій і запуску.
+- **p** Технології, з якими я працюю
+- **h2** Що я створюю
+- **p** Від першої ідеї до готового цифрового продукту — створюю рішення, які допомагають бізнесу працювати ефективніше.
+- **h3** Вебсайти та вебзастосунки
+- **p** Сучасні сайти й цифрові продукти для бізнесу, експертів і персональних брендів.
+- **h3** CRM-системи та внутрішні кабінети
+- **p** Цифрові інструменти для записів, клієнтів, оплат, задач і внутрішніх процесів.
+- **h3** Мобільні застосунки
+- **p** Зручні мобільні продукти для iOS та Android із продуманим користувацьким досвідом.
+- **h3** Серверна частина та інфраструктура
+- **p** API, бази даних, авторизація, деплой і стабільна робота цифрових продуктів.
+- **h2** Вибрані проєкти
+- **p** Реальні цифрові продукти для бізнесу — від CRM-систем і вебсайтів до мобільних застосунків
+- **h3** CRM-системи
+- **button** VetScanCT — CRM ветеринарної клініки CRM для ветеринарної клініки: запис власників і тварин на прийом через календар, картки пацієнтів з історією лікування, контроль оплат, SMS-нагадування та керування ролями працівників.
+- **button** Beauty Master — CRM-система Робоча CRM для б’юті-майстра: записи клієнтів, фіксація візитів, нагадування та контроль реальних оплат.
+- **button** Sport Base CRM — система для фітнес-залу CRM-система для фітнес-залу: тренери, клієнти, розклад тренувань і прогрес в одному робочому просторі.
+- **button** Auto Service CRM — система для автосервісу CRM для автосервісу: замовлення-наряди, призначення механіків, облік робіт і запчастин, контроль складу та розрахунок виплат.
+- **button** CRM-системи
+- **button** Сайти
+- **button** Мобільні застосунки
+- **button** VetScanCT
+- **button** Beauty Master
+- **button** Sport Base
+- **button** Auto Service
+- **h3** Вебсайти та лендинги
+- **button** Китайський чай та подарункові набори Презентаційний інтернет-магазин китайського чаю та подарункових наборів із каталогом, форматами чаю та підбором подарунків.
+- **button** Luxury Travel — преміумсайт Преміальний сайт travel-агенції з фільтром подорожей, готовими маршрутами та заявкою на індивідуальний підбір.
+- **button** VetScanCT — сайт діагностичного центру Сайт ветеринарного діагностичного центру для власників тварин, ветеринарів і клінік: послуги, ціни та форма заявки для зв’язку з менеджером.
+- **button** Оливкова олія — преміумсайт Преміальний презентаційний сайт грецького бренду оливкової олії Olymp із акцентом на природність, якість і спадщину виробника.
+- **button** Дитячі свята — яскравий сайт Яскравий сайт для батьків, організаторів і дитячих центрів: тематичні програми, аніматори, оформлення та заявка на свято.
+- **button** Модульні будинки — сайт Сайт фабрики модульних будинків для курортних комплексів, інвестиційних проєктів і будівництва під ключ.
+- **button** IDENTO — сайт рекрутингової агенції Сайт міжнародної рекрутингової агенції з послугами, вакансіями, командою та інформацією для кандидатів і бізнесу.
+- **button** Diamant — сайт натуральної косметики Сайт бренду натуральної косметики з ірландським характером, каталогом продуктів і продуманою презентацією бренду.
+- **button** Boostify — сайт продуктової стратегії Сайт продуктової агенції Boostify про стратегію, планування розвитку та масштабування продуктів.
+- **button** Китайський чай та подарункові набори
+- **button** Luxury Travel
+- **button** VetScanCT
+- **button** Olive Oil
+- **button** Children's Party
+- **button** Modular House
+- **button** Idento
+- **button** Diamant
+- **button** Boostify
+- **h3** Мобільні застосунки
+- **p** Зручні мобільні продукти для iOS та Android із продуманим користувацьким досвідом.
+- **button** MedScanner — мобільний застосунок Мобільний застосунок для сканування ліків, контролю аптечки, нагадувань і відстеження показників здоров’я.
+- **button** Мобільний застосунок — для тренера та клієнта Мобільний застосунок, синхронізований із CRM: клієнти, тренувальні плани, відвідування та прогрес в одному місці.
+- **button** Air Scanner — мобільний застосунок Мобільний застосунок для сканування авіаквитків, нагадувань про рейси та онлайн-реєстрації.
+- **button** SwipeShot — мобільний застосунок iPhone-застосунок на Swift для швидкого очищення фото, відео та скриншотів за допомогою свайпів.
+- **button** MedScanner
+- **button** Sports CRM
+- **button** Air Scanner
+- **button** SwipeShot
+- **p** Мій підхід
+- **h2** Від ідеї до продукту, яким хочеться користуватися
+- **p** Мені завжди було мало просто «написати код і щоб працювало». Перед початком я намагаюся зрозуміти саму логіку проєкту: як людина буде ним користуватися, де можна прибрати зайві дії, що варто автоматизувати і як зробити систему зрозумілою ще до того, як користувач почне в ній розбиратися.
+- **p** Я створюю сайти, CRM-системи та мобільні застосунки і можу вести проєкт практично повністю: від структури та інтерфейсу до frontend, backend, бази даних, інтеграцій і запуску.
+- **h3** Вебсайти
+- **p** Люблю сайти, у яких немає випадкових деталей. Коли типографіка, відступи, анімація і контент працюють разом, а не просто красиво виглядають окремо.
+- **p** Розробляю лендинги, корпоративні сайти та вебплатформи. Особливу увагу приділяю адаптивності, швидкості, поведінці інтерфейсу і тому, наскільки легко користувачеві зрозуміти, куди рухатися далі.
+- **h3** CRM та бізнес-системи
+- **p** Розробляю CRM та внутрішні системи під реальні процеси конкретного бізнесу.
+- **p** Це може бути робота з клієнтами, записи, платежі, співробітники, ролі доступу, звітність, аналітика, нагадування або автоматизація внутрішніх процесів.
+- **p** Мені важливо не просто перенести існуючу роботу бізнесу в інтерфейс, а зробити так, щоб після цього з системою справді стало простіше працювати.
+- **h3** Мобільні застосунки
+- **p** Створюю застосунки для iOS та Android: від невеликих сервісів до продуктів із власною серверною логікою.
+- **p** Авторизація, особисті кабінети, підписки, push-сповіщення, робота з камерою, документами, API та синхронізацією даних. Тут для мене теж важливо, щоб складна функціональність не відчувалася складною для людини, яка тримає телефон у руках.
+- **h3** Дизайн і деталі
+- **p** Для мене хороший продукт має бути не тільки функціональним, а й візуально цілісним. Я уважно ставлюся до композиції, типографіки, пропорцій, анімацій і загального відчуття від інтерфейсу.
+- **p** Я перфекціоніст у деталях і не люблю залишати рішення на рівні «і так нормально». Якщо бачу, що щось можна зробити чистіше, точніше або виразніше, я доводжу це до результату, який самому хочеться показувати.
+- **p** Саме тому дизайн для мене не окремий етап, а частина всього продукту.
+- **h3** Frontend + Backend
+- **p** Я можу взяти на себе всю технічну частину проєкту, а не тільки окремий frontend або backend.
+- **p** Інтерфейс, серверна логіка, база даних, API, авторизація, інтеграції, робота із сервером і deployment. Для клієнта це означає менше зайвих ланок у розробці і значно менше ситуацій, коли одна частина продукту живе окремо від іншої.
+- **p** ВИСНОВОК
+- **p** Для мене хороший продукт не закінчується на моменті, коли все просто «працює». Важливо, щоб ним було приємно користуватися сьогодні, легко розвивати завтра і не хотілося повністю переробляти через рік.
+- **p** Саме до такого результату я й намагаюся доводити кожен проєкт.
+- **p** Технології
+- **button** Обговорити проєкт
+- **h2** Послуги розробки для бізнесу
+- **p** Оберіть напрям, який відповідає вашій задачі: сайт, CRM-система або мобільний застосунок.
+
+## https://117m.com.ua/ru
+- Язык: `ru`; тип: `home`; статус build HTML: `200`
+- Источник production HTML: `.next/server/app/ru.html`
+- Title: Разработка сайтов, CRM и мобильных приложений для бизнеса | AU Studio
+- Meta Description: Сайты, CRM-системы и мобильные приложения для бизнеса в Украине и за рубежом — от структуры и дизайна до backend, интеграций и запуска.
+- Canonical: https://117m.com.ua/ru
+- H1: Разработка сайтов, CRM и мобильных приложений для бизнеса
+- H2: Что я создаю; Избранные проекты; От идеи до продукта, которым хочется пользоваться; Услуги разработки для бизнеса
+- H3: Сайты и веб-приложения; CRM-системы и внутренние кабинеты; Мобильные приложения; Серверная часть и инфраструктура; CRM-системы; Сайты и лендинги; Мобильные приложения; Сайты; CRM и бизнес-системы; Мобильные приложения; Дизайн и детали; Frontend + Backend
+- Основной ключ: не назначен в SEO Page Map
+- Дополнительные ключи: —
+- CTA: Auto Service CRM — система для автосервиса CRM для автосервиса: заказ-наряды, назначение механиков, учёт работ и запчастей, контроль склада и расчёт выплат.; Обсудить проект; Контакты
+- Structured data: ProfessionalService, WebSite
+- Source files: `app/(uk)/page.tsx`, `app/[locale]/page.tsx`, `components/HomePageContent/HomePageContent.tsx`, `components/MarketingHero/MarketingHero.tsx`, `lib/site-content.ts`, `lib/site-layout.ts`, `components/SiteHeader/SiteHeader.tsx`, `components/SiteFooter/SiteFooter.tsx`, `components/ProjectInquiry/ProjectInquiry.tsx`
+
+### Внутренние ссылки
+- [AU — на главную](/ru) — header
+- [Главная](/ru) — header
+- [Портфолио](/ru/portfolio) — header
+- [Обо мне](/ru/about) — header
+- [Контакты](/ru#contacts) — header
+- [Посмотреть работы](/ru/portfolio) — main
+- [VetScanCT — CRM ветеринарной клиники Открыть проект](/ru/portfolio/vetscanct) — main
+- [Beauty Master — CRM-система Открыть проект](/ru/portfolio/beauty-master-crm) — other
+- [Sport Base CRM — система для фитнес-зала Открыть проект](/ru/portfolio/sport-base-crm) — other
+- [Auto Service CRM — система для автосервиса Открыть проект](/ru/portfolio/auto-service-crm) — other
+- [VetScanCT — CRM ветеринарной клиники Открыть проект](/ru/portfolio/vetscanct) — main
+- [Beauty Master — CRM-система Открыть проект](/ru/portfolio/beauty-master-crm) — main
+- [Sport Base CRM — система для фитнес-зала Открыть проект](/ru/portfolio/sport-base-crm) — main
+- [Auto Service CRM — система для автосервиса Открыть проект](/ru/portfolio/auto-service-crm) — main
+- [Китайский чай и подарочные наборы Открыть проект](/ru/portfolio/polehenko-vibe) — main
+- [Luxury Travel — премиум-сайт Открыть проект](/ru/portfolio/luxury-travel) — other
+- [VetScanCT — сайт диагностического центра Открыть проект](/ru/portfolio/vetscanct-site) — other
+- [Оливковое масло — премиум-сайт Открыть проект](/ru/portfolio/olive-oil) — other
+- [Детские праздники — яркий сайт Открыть проект](/ru/portfolio/childrens-party) — other
+- [Модульные дома — сайт Открыть проект](/ru/portfolio/modular-house) — other
+- [IDENTO — сайт рекрутингового агентства Открыть проект](/ru/portfolio/idento) — other
+- [Diamant — сайт натуральной косметики Открыть проект](/ru/portfolio/diamant) — other
+- [Boostify — сайт продуктовой стратегии Открыть проект](/ru/portfolio/boostify) — other
+- [Китайский чай и подарочные наборы Открыть проект](/ru/portfolio/polehenko-vibe) — main
+- [Luxury Travel — премиум-сайт Открыть проект](/ru/portfolio/luxury-travel) — main
+- [VetScanCT — сайт диагностического центра Открыть проект](/ru/portfolio/vetscanct-site) — main
+- [Оливковое масло — премиум-сайт Открыть проект](/ru/portfolio/olive-oil) — main
+- [Детские праздники — яркий сайт Открыть проект](/ru/portfolio/childrens-party) — main
+- [Модульные дома — сайт Открыть проект](/ru/portfolio/modular-house) — main
+- [IDENTO — сайт рекрутингового агентства Открыть проект](/ru/portfolio/idento) — main
+- [Diamant — сайт натуральной косметики Открыть проект](/ru/portfolio/diamant) — main
+- [Boostify — сайт продуктовой стратегии Открыть проект](/ru/portfolio/boostify) — main
+- [MedScanner — мобильное приложение Открыть проект](/ru/portfolio/medscanner) — main
+- [Мобильное приложение — для тренера и клиента Открыть проект](/ru/portfolio/sports-crm) — other
+- [Air Scanner — мобильное приложение Открыть проект](/ru/portfolio/air-scanner) — other
+- [SwipeShot — мобильное приложение Открыть проект](/ru/portfolio/swipeshot) — other
+- [MedScanner — мобильное приложение Открыть проект](/ru/portfolio/medscanner) — main
+- [Мобильное приложение — для тренера и клиента Открыть проект](/ru/portfolio/sports-crm) — main
+- [Air Scanner — мобильное приложение Открыть проект](/ru/portfolio/air-scanner) — main
+- [SwipeShot — мобильное приложение Открыть проект](/ru/portfolio/swipeshot) — main
+- [Разработка сайтов ↗](/ru/services/web-development) — main
+- [Разработка CRM-систем ↗](/ru/services/crm-development) — main
+- [Разработка мобильных приложений ↗](/ru/services/mobile-app-development) — main
+- [Разработка веб-приложений ↗](/ru/services/web-application-development) — main
+- [Автоматизация бизнеса ↗](/ru/services/business-automation) — main
+- [Разработка интернет-магазинов ↗](/ru/services/ecommerce-development) — main
+- [Разработка MVP ↗](/ru/services/mvp-development) — main
+- [Разработка SaaS-продуктов ↗](/ru/services/saas-development) — main
+- [Редизайн сайтов ↗](/ru/services/website-redesign) — main
+- [Поддержка сайтов ↗](/ru/services/website-maintenance) — main
+- [Технический SEO-аудит ↗](/ru/services/technical-seo) — main
+- [Оптимизация скорости сайтов ↗](/ru/services/website-optimization) — main
+- [AU — на главную](/ru) — footer
+- [Разработка сайтов](/ru/services/web-development) — footer
+- [Разработка CRM-систем](/ru/services/crm-development) — footer
+- [Разработка мобильных приложений](/ru/services/mobile-app-development) — footer
+- [Разработка веб-приложений](/ru/services/web-application-development) — footer
+- [Автоматизация бизнеса](/ru/services/business-automation) — footer
+- [Разработка интернет-магазинов](/ru/services/ecommerce-development) — footer
+- [Разработка MVP](/ru/services/mvp-development) — footer
+- [Разработка SaaS-продуктов](/ru/services/saas-development) — footer
+- [Редизайн сайтов](/ru/services/website-redesign) — footer
+- [Поддержка сайтов](/ru/services/website-maintenance) — footer
+- [Технический SEO-аудит](/ru/services/technical-seo) — footer
+- [Оптимизация скорости сайтов](/ru/services/website-optimization) — footer
+- [Инсайты](/ru/insights) — footer
+
+### ALT изображений
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/assets/globe-poster.webp` — ALT отсутствует
+- `/_next/image?url=%2Fsite-assets%2Fassets%2Fhero-founder-transparent-graphite-v2.png&w=3840&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fsite-assets%2Fassets%2Fvetscanct-dashboard-anna-14-uniform.png&w=3840&q=75` — Головна панель VetScanCT для керування записами, пацієнтами та оплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel.png&w=3840&q=75` — Премиум-сайт туристического агентства Luxury Travel
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fbeauty-master-crm.png&w=3840&q=75` — CRM для керування записами, клієнтами та оплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmedscanner-ukr.png&w=3840&q=75` — MedScanner — мобильное приложение для сканирования лекарств, напоминаний и контроля показателей здоровья
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fdocker-desktop.png&w=3840&q=75` — Docker Desktop для управления контейнерами и образами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscanct-home-crm.png&w=3840&q=75` — VetScanCT для управления записями, пациентами, платежами и персоналом
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fbeauty-master-crm.png&w=3840&q=75` — Beauty Master CRM для управления записями, клиентами и оплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fsports-crm.png&w=3840&q=75` — Sport Base CRM для фитнес-зала, тренеров и клиентов
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fauto-service-crm-promo-uk.png&w=3840&q=75` — Auto Service CRM для управления заказ-нарядами, командой, складом и выплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscanct-home-crm.png&w=3840&q=75` — VetScanCT для управления записями, пациентами, платежами и персоналом
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fbeauty-master-crm.png&w=3840&q=75` — Beauty Master CRM для управления записями, клиентами и оплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fsports-crm.png&w=3840&q=75` — Sport Base CRM для фитнес-зала, тренеров и клиентов
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fauto-service-crm-promo-uk.png&w=3840&q=75` — Auto Service CRM для управления заказ-нарядами, командой, складом и выплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fpolehenko-vibe-uk.webp&w=3840&q=75` — Polehenko.vibe — сайт китайского чая и подарочных наборов
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel.png&w=3840&q=75` — Премиум-сайт туристического агентства Luxury Travel
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscan-ua-promo.png&w=3840&q=75` — VetScanCT — сайт центра ветеринарной диагностики и записи на обследование
+- `/_next/image?url=%2Fassets%2Fportfolio%2Folive-oil-promo.png&w=3840&q=75` — Премиальный сайт бренда оливкового масла с адаптивной презентацией продукции
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fchildrens-party-promo.png&w=3840&q=75` — Сайт для организации детских праздников с тематическими программами и аниматорами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmodular-house-promo.png&w=3840&q=75` — Сайт фабрики модульных домов с курортными комплексами и решениями под ключ
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fidento-promo.png&w=3840&q=75` — IDENTO — сайт рекрутингового агентства с вакансиями, услугами и командой
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fdiamant-ukr-card.png&w=3840&q=75` — Diamant — сайт натуральной косметики с каталогом продуктов и презентацией бренда
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fboostify-ukr-card.png&w=3840&q=75` — Boostify — сайт продуктового агентства о стратегии, развитии и масштабировании продуктов
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fpolehenko-vibe-uk.webp&w=3840&q=75` — Polehenko.vibe — сайт китайского чая и подарочных наборов
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel.png&w=3840&q=75` — Премиум-сайт туристического агентства Luxury Travel
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscan-ua-promo.png&w=3840&q=75` — VetScanCT — сайт центра ветеринарной диагностики и записи на обследование
+- `/_next/image?url=%2Fassets%2Fportfolio%2Folive-oil-promo.png&w=3840&q=75` — Премиальный сайт бренда оливкового масла с адаптивной презентацией продукции
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fchildrens-party-promo.png&w=3840&q=75` — Сайт для организации детских праздников с тематическими программами и аниматорами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmodular-house-promo.png&w=3840&q=75` — Сайт фабрики модульных домов с курортными комплексами и решениями под ключ
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fidento-promo.png&w=3840&q=75` — IDENTO — сайт рекрутингового агентства с вакансиями, услугами и командой
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fdiamant-ukr-card.png&w=3840&q=75` — Diamant — сайт натуральной косметики с каталогом продуктов и презентацией бренда
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fboostify-ukr-card.png&w=3840&q=75` — Boostify — сайт продуктового агентства о стратегии, развитии и масштабировании продуктов
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmedscanner-ukr.png&w=3840&q=75` — MedScanner — мобильное приложение для сканирования лекарств, напоминаний и контроля показателей здоровья
+- `/_next/image?url=%2Fassets%2Fportfolio%2Ffitness-mobile-app-ukr.png&w=3840&q=75` — Мобильное приложение для тренеров и клиентов с планами тренировок, посещениями и статистикой
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fair-scanner-mobile-ad-ua-3d.png&w=3840&q=75` — Air Scanner для сканирования авиабилетов, напоминаний о рейсах и онлайн-регистрации
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fswipeshot-mobile-ad-ua-3d.png&w=3840&q=75` — SwipeShot — мобильное приложение для очистки фото, видео и скриншотов
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmedscanner-ukr.png&w=3840&q=75` — MedScanner — мобильное приложение для сканирования лекарств, напоминаний и контроля показателей здоровья
+- `/_next/image?url=%2Fassets%2Fportfolio%2Ffitness-mobile-app-ukr.png&w=3840&q=75` — Мобильное приложение для тренеров и клиентов с планами тренировок, посещениями и статистикой
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fair-scanner-mobile-ad-ua-3d.png&w=3840&q=75` — Air Scanner для сканирования авиабилетов, напоминаний о рейсах и онлайн-регистрации
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fswipeshot-mobile-ad-ua-3d.png&w=3840&q=75` — SwipeShot — мобильное приложение для очистки фото, видео и скриншотов
+- `/_next/image?url=%2Fassets%2Fhome-founder-avatar.png%3Fv%3D20260926&w=3840&q=75` — Портрет автора
+- `/_next/image?url=%2Fassets%2Fhome-founder-avatar.png%3Fv%3D20260926&w=3840&q=75` — Портрет автора
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/site-assets/assets/0060-badge-gdpr.BEZxU5Ip_1Km20W-5977f7086e.svg` — Соответствует GDPR
+- `/_next/image?url=%2Fassets%2Fbadges%2Ffull-stack-development.png&w=256&q=75` — Full-stack development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fsecure-api.png&w=256&q=75` — Secure API
+- `/_next/image?url=%2Fassets%2Fbadges%2Fresponsive-design.png&w=256&q=75` — Responsive design
+- `/_next/image?url=%2Fassets%2Fbadges%2Fios-android-development.png&w=256&q=75` — iOS and Android development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fproduction-deployment.png&w=256&q=75` — Production deployment
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+
+### FAQ и вопросы
+- В серверном HTML отдельные FAQ-вопросы не извлечены
+
+### Оценка и проблемы
+- Итоговая внутренняя оценка: **91.0/100**
+- primaryKeyword: 7/10
+- secondaryKeywords: 7/10
+- searchIntent: 9/10
+- topicCompleteness: 8.2/10
+- metadata: 10/10
+- headings: 10/10
+- language: 10/10
+- uniqueness: 10/10
+- expertise: 10/10
+- commercialValue: 8/10
+- internalLinks: 10/10
+- noSpamCannibalization: 10/10
+- Проблема: Есть изображения без ALT
+- Рекомендация: Проверить ALT изображений и описывать только видимое содержимое
+
+### Полный видимый основной текст
+Создаю цифровые продукты для бизнеса: сайты, CRM-системы и мобильные приложения от структуры и дизайна до backend, интеграций и запуска. Посмотреть работы Технологии, с которыми я работаю React Next.js TypeScript Node.js React Native Swift Firebase PostgreSQL GitHub Что я создаю От первой идеи до готового цифрового продукта — создаю решения, которые помогают бизнесу работать эффективнее. 01 Веб Сайты и веб-приложения Современные сайты и цифровые продукты для бизнеса, экспертов и персональных брендов. Next.js React TypeScript 02 CRM CRM-системы и внутренние кабинеты Цифровые инструменты для записей, клиентов, оплат, задач и внутренних процессов. React Node.js PostgreSQL Firebase 03 Мобильные Мобильные приложения Удобные мобильные продукты для iOS и Android с продуманным пользовательским опытом. React Native Swift Firebase 04 Бэкенд Серверная часть и инфраструктура API, базы данных, авторизация, деплой и стабильная работа цифровых продуктов. Node.js PostgreSQL Firebase GitHub Docker Избранные проекты Реальные цифровые продукты для бизнеса — от CRM-систем и веб-сайтов до мобильных приложений CRM-системы VetScanCT — CRM ветеринарной клиники CRM для ветеринарной клиники: запись владельцев и животных на приём через календарь, карточки пациентов с историей лечения, контроль оплат, SMS-напоминания и управление ролями сотрудников. Beauty Master — CRM-система Рабочая CRM для бьюти-мастера: записи клиентов, фиксация визитов, напоминания и контроль реальных оплат. Sport Base CRM — система для фитнес-зала CRM-система для фитнес-зала: тренеры, клиенты, расписание тренировок и прогресс в одном рабочем пространстве. Auto Service CRM — система для автосервиса CRM для автосервиса: заказ-наряды, назначение механиков, учёт работ и запчастей, контроль склада и расчёт выплат. VetScanCT — CRM ветеринарной клиники Открыть проект CRM-системы Сайты Мобильные приложения VetScanCT Beauty Master Sport Base Auto Service VetScanCT — CRM ветеринарной клиники Открыть проект Beauty Master — CRM-система Открыть проект Sport Base CRM — система для фитнес-зала Открыть проект Auto Service CRM — система для автосервиса Открыть проект 01 / 04 Сайты и лендинги Китайский чай и подарочные наборы Презентационный интернет-магазин китайского чая и подарочных наборов с каталогом, форматами чая и подбором подарков. Luxury Travel — премиум-сайт Премиальный сайт travel-агентства с фильтром путешествий, готовыми маршрутами и заявкой на индивидуальный подбор. VetScanCT — сайт диагностического центра Сайт ветеринарного диагностического центра для владельцев животных, ветеринаров и клиник: услуги, цены и форма заявки для связи с менеджером. Оливковое масло — премиум-сайт Премиальный презентационный сайт греческого бренда оливкового масла Olymp с акцентом на натуральность, качество и наследие производителя. Детские праздники — яркий сайт Яркий сайт для родителей, организаторов и детских центров: тематические программы, аниматоры, оформление и заявка на праздник. Модульные дома — сайт Сайт фабрики модульных домов для курортных комплексов, инвестиционных проектов и строительства под ключ. IDENTO — сайт рекрутингового агентства Сайт международного рекрутингового агентства с услугами, вакансиями, командой и информацией для кандидатов и бизнеса. Diamant — сайт натуральной косметики Сайт бренда натуральной косметики с ирландским характером, каталогом продуктов и продуманной презентацией бренда. Boostify — сайт продуктовой стратегии Сайт продуктового агентства Boostify о стратегии, планировании развития и масштабировании продуктов. Китайский чай и подарочные наборы Открыть проект Китайский чай и подарочные наборы Luxury Travel VetScanCT Olive Oil Children's Party Modular House Idento Diamant Boostify Китайский чай и подарочные наборы Открыть проект Luxury Travel — премиум-сайт Открыть проект VetScanCT — сайт диагностического центра Открыть проект Оливковое масло — премиум-сайт Открыть проект Детские праздники — яркий сайт Открыть проект Модульные дома — сайт Открыть проект IDENTO — сайт рекрутингового агентства Открыть проект Diamant — сайт натуральной косметики Открыть проект Boostify — сайт продуктовой стратегии Открыть проект 01 / 09 Мобильные приложения Удобные мобильные продукты для iOS и Android с продуманным пользовательским опытом. MedScanner — мобильное приложение Мобильное приложение для сканирования лекарств, контроля домашней аптечки, напоминаний и отслеживания показателей здоровья. Мобильное приложение — для тренера и клиента Мобильное приложение, синхронизированное с CRM: клиенты, планы тренировок, посещения и прогресс в одном месте. Air Scanner — мобильное приложение Мобильное приложение для сканирования авиабилетов, напоминаний о рейсах и онлайн-регистрации. SwipeShot — мобильное приложение iPhone-приложение на Swift для быстрой очистки фото, видео и скриншотов с помощью свайпов. MedScanner — мобильное приложение Открыть проект MedScanner Sports CRM Air Scanner SwipeShot MedScanner — мобильное приложение Открыть проект Мобильное приложение — для тренера и клиента Открыть проект Air Scanner — мобильное приложение Открыть проект SwipeShot — мобильное приложение Открыть проект 01 / 04 Мой подход От идеи до продукта, которым хочется пользоваться 00 ПОДХОД Мне всегда было мало просто «написать код, чтобы работало». Перед началом я стараюсь понять саму логику проекта: как человек будет им пользоваться, где можно убрать лишние действия, что стоит автоматизировать и как сделать систему понятной ещё до того, как пользователь начнёт в ней разбираться. Я создаю сайты, CRM-системы и мобильные приложения и могу вести проект практически полностью: от структуры и интерфейса до frontend, backend, базы данных, интеграций и запуска. 01 ВЕБ Сайты Люблю сайты, в которых нет случайных деталей. Когда типографика, отступы, анимация и контент работают вместе, а не просто красиво выглядят по отдельности. Разрабатываю лендинги, корпоративные сайты и веб-платформы. Особое внимание уделяю адаптивности, скорости, поведению интерфейса и тому, насколько легко пользователю понять, куда двигаться дальше. 02 СИСТЕМЫ CRM и бизнес-системы Разрабатываю CRM и внутренние системы под реальные процессы конкретного бизнеса. Это может быть работа с клиентами, записи, платежи, сотрудники, роли доступа, отчётность, аналитика, напоминания или автоматизация внутренних процессов. Мне важно не просто перенести существующую работу бизнеса в интерфейс, а сделать так, чтобы после этого с системой действительно стало проще работать. 03 MOBILE Мобильные приложения Создаю приложения для iOS и Android: от небольших сервисов до продуктов с собственной серверной логикой. Авторизация, личные кабинеты, подписки, push-уведомления, работа с камерой, документами, API и синхронизацией данных. Здесь для меня тоже важно, чтобы сложная функциональность не ощущалась сложной для человека, который держит телефон в руках. 04 ДЕТАЛИ Дизайн и детали Для меня хороший продукт должен быть не только функциональным, но и визуально цельным. Я внимательно отношусь к композиции, типографике, пропорциям, анимациям и общему ощущению от интерфейса. Я перфекционист в деталях и не люблю оставлять решения на уровне «и так нормально». Если вижу, что что-то можно сделать чище, точнее или выразительнее, я довожу это до результата, который самому хочется показывать. Именно поэтому дизайн для меня — не отдельный этап, а часть всего продукта. 05 FULL-STACK Frontend + Backend Я могу взять на себя всю техническую часть проекта, а не только отдельный frontend или backend. Интерфейс, серверная логика, база данных, API, авторизация, интеграции, работа с сервером и deployment. Для клиента это означает меньше лишних звеньев в разработке и значительно меньше ситуаций, когда одна часть продукта живёт отдельно от другой. ВЫВОД Для меня хороший продукт не заканчивается в момент, когда всё просто «работает». Важно, чтобы им было приятно пользоваться сегодня, легко развивать завтра и не хотелось полностью переделывать его через год. Именно к такому результату я стараюсь доводить каждый проект. Технологии React Next.js TypeScript React Native NestJS PostgreSQL Firebase Docker Обсудить проект Услуги разработки для бизнеса Выберите направление, которое соответствует вашей задаче: сайт, CRM-система или мобильное приложение. Разработка сайтов Разработка CRM-систем Разработка мобильных приложений Разработка веб-приложений Автоматизация бизнеса Разработка интернет-магазинов Разработка MVP Разработка SaaS-продуктов Редизайн сайтов Поддержка сайтов Технический SEO-аудит Оптимизация скорости сайтов
+
+### Блоки основного текста
+- **h1** Разработка сайтов, CRM и мобильных приложений для бизнеса
+- **p** Создаю цифровые продукты для бизнеса: сайты, CRM-системы и мобильные приложения от структуры и дизайна до backend, интеграций и запуска.
+- **p** Технологии, с которыми я работаю
+- **h2** Что я создаю
+- **p** От первой идеи до готового цифрового продукта — создаю решения, которые помогают бизнесу работать эффективнее.
+- **h3** Сайты и веб-приложения
+- **p** Современные сайты и цифровые продукты для бизнеса, экспертов и персональных брендов.
+- **h3** CRM-системы и внутренние кабинеты
+- **p** Цифровые инструменты для записей, клиентов, оплат, задач и внутренних процессов.
+- **h3** Мобильные приложения
+- **p** Удобные мобильные продукты для iOS и Android с продуманным пользовательским опытом.
+- **h3** Серверная часть и инфраструктура
+- **p** API, базы данных, авторизация, деплой и стабильная работа цифровых продуктов.
+- **h2** Избранные проекты
+- **p** Реальные цифровые продукты для бизнеса — от CRM-систем и веб-сайтов до мобильных приложений
+- **h3** CRM-системы
+- **button** VetScanCT — CRM ветеринарной клиники CRM для ветеринарной клиники: запись владельцев и животных на приём через календарь, карточки пациентов с историей лечения, контроль оплат, SMS-напоминания и управление ролями сотрудников.
+- **button** Beauty Master — CRM-система Рабочая CRM для бьюти-мастера: записи клиентов, фиксация визитов, напоминания и контроль реальных оплат.
+- **button** Sport Base CRM — система для фитнес-зала CRM-система для фитнес-зала: тренеры, клиенты, расписание тренировок и прогресс в одном рабочем пространстве.
+- **button** Auto Service CRM — система для автосервиса CRM для автосервиса: заказ-наряды, назначение механиков, учёт работ и запчастей, контроль склада и расчёт выплат.
+- **button** CRM-системы
+- **button** Сайты
+- **button** Мобильные приложения
+- **button** VetScanCT
+- **button** Beauty Master
+- **button** Sport Base
+- **button** Auto Service
+- **h3** Сайты и лендинги
+- **button** Китайский чай и подарочные наборы Презентационный интернет-магазин китайского чая и подарочных наборов с каталогом, форматами чая и подбором подарков.
+- **button** Luxury Travel — премиум-сайт Премиальный сайт travel-агентства с фильтром путешествий, готовыми маршрутами и заявкой на индивидуальный подбор.
+- **button** VetScanCT — сайт диагностического центра Сайт ветеринарного диагностического центра для владельцев животных, ветеринаров и клиник: услуги, цены и форма заявки для связи с менеджером.
+- **button** Оливковое масло — премиум-сайт Премиальный презентационный сайт греческого бренда оливкового масла Olymp с акцентом на натуральность, качество и наследие производителя.
+- **button** Детские праздники — яркий сайт Яркий сайт для родителей, организаторов и детских центров: тематические программы, аниматоры, оформление и заявка на праздник.
+- **button** Модульные дома — сайт Сайт фабрики модульных домов для курортных комплексов, инвестиционных проектов и строительства под ключ.
+- **button** IDENTO — сайт рекрутингового агентства Сайт международного рекрутингового агентства с услугами, вакансиями, командой и информацией для кандидатов и бизнеса.
+- **button** Diamant — сайт натуральной косметики Сайт бренда натуральной косметики с ирландским характером, каталогом продуктов и продуманной презентацией бренда.
+- **button** Boostify — сайт продуктовой стратегии Сайт продуктового агентства Boostify о стратегии, планировании развития и масштабировании продуктов.
+- **button** Китайский чай и подарочные наборы
+- **button** Luxury Travel
+- **button** VetScanCT
+- **button** Olive Oil
+- **button** Children's Party
+- **button** Modular House
+- **button** Idento
+- **button** Diamant
+- **button** Boostify
+- **h3** Мобильные приложения
+- **p** Удобные мобильные продукты для iOS и Android с продуманным пользовательским опытом.
+- **button** MedScanner — мобильное приложение Мобильное приложение для сканирования лекарств, контроля домашней аптечки, напоминаний и отслеживания показателей здоровья.
+- **button** Мобильное приложение — для тренера и клиента Мобильное приложение, синхронизированное с CRM: клиенты, планы тренировок, посещения и прогресс в одном месте.
+- **button** Air Scanner — мобильное приложение Мобильное приложение для сканирования авиабилетов, напоминаний о рейсах и онлайн-регистрации.
+- **button** SwipeShot — мобильное приложение iPhone-приложение на Swift для быстрой очистки фото, видео и скриншотов с помощью свайпов.
+- **button** MedScanner
+- **button** Sports CRM
+- **button** Air Scanner
+- **button** SwipeShot
+- **p** Мой подход
+- **h2** От идеи до продукта, которым хочется пользоваться
+- **p** Мне всегда было мало просто «написать код, чтобы работало». Перед началом я стараюсь понять саму логику проекта: как человек будет им пользоваться, где можно убрать лишние действия, что стоит автоматизировать и как сделать систему понятной ещё до того, как пользователь начнёт в ней разбираться.
+- **p** Я создаю сайты, CRM-системы и мобильные приложения и могу вести проект практически полностью: от структуры и интерфейса до frontend, backend, базы данных, интеграций и запуска.
+- **h3** Сайты
+- **p** Люблю сайты, в которых нет случайных деталей. Когда типографика, отступы, анимация и контент работают вместе, а не просто красиво выглядят по отдельности.
+- **p** Разрабатываю лендинги, корпоративные сайты и веб-платформы. Особое внимание уделяю адаптивности, скорости, поведению интерфейса и тому, насколько легко пользователю понять, куда двигаться дальше.
+- **h3** CRM и бизнес-системы
+- **p** Разрабатываю CRM и внутренние системы под реальные процессы конкретного бизнеса.
+- **p** Это может быть работа с клиентами, записи, платежи, сотрудники, роли доступа, отчётность, аналитика, напоминания или автоматизация внутренних процессов.
+- **p** Мне важно не просто перенести существующую работу бизнеса в интерфейс, а сделать так, чтобы после этого с системой действительно стало проще работать.
+- **h3** Мобильные приложения
+- **p** Создаю приложения для iOS и Android: от небольших сервисов до продуктов с собственной серверной логикой.
+- **p** Авторизация, личные кабинеты, подписки, push-уведомления, работа с камерой, документами, API и синхронизацией данных. Здесь для меня тоже важно, чтобы сложная функциональность не ощущалась сложной для человека, который держит телефон в руках.
+- **h3** Дизайн и детали
+- **p** Для меня хороший продукт должен быть не только функциональным, но и визуально цельным. Я внимательно отношусь к композиции, типографике, пропорциям, анимациям и общему ощущению от интерфейса.
+- **p** Я перфекционист в деталях и не люблю оставлять решения на уровне «и так нормально». Если вижу, что что-то можно сделать чище, точнее или выразительнее, я довожу это до результата, который самому хочется показывать.
+- **p** Именно поэтому дизайн для меня — не отдельный этап, а часть всего продукта.
+- **h3** Frontend + Backend
+- **p** Я могу взять на себя всю техническую часть проекта, а не только отдельный frontend или backend.
+- **p** Интерфейс, серверная логика, база данных, API, авторизация, интеграции, работа с сервером и deployment. Для клиента это означает меньше лишних звеньев в разработке и значительно меньше ситуаций, когда одна часть продукта живёт отдельно от другой.
+- **p** ВЫВОД
+- **p** Для меня хороший продукт не заканчивается в момент, когда всё просто «работает». Важно, чтобы им было приятно пользоваться сегодня, легко развивать завтра и не хотелось полностью переделывать его через год.
+- **p** Именно к такому результату я стараюсь доводить каждый проект.
+- **p** Технологии
+- **button** Обсудить проект
+- **h2** Услуги разработки для бизнеса
+- **p** Выберите направление, которое соответствует вашей задаче: сайт, CRM-система или мобильное приложение.
+
+## https://117m.com.ua/en
+- Язык: `en`; тип: `home`; статус build HTML: `200`
+- Источник production HTML: `.next/server/app/en.html`
+- Title: Website, CRM and Mobile App Development Services | AU Studio
+- Meta Description: Website development, custom CRM systems, and mobile app development for businesses in the US and worldwide — from structure and design to backend, integrations, and launch.
+- Canonical: https://117m.com.ua/en
+- H1: Website, CRM and Mobile App Development for Businesses
+- H2: What I create; Selected projects; From an idea to a product people want to use; Development services for businesses
+- H3: Websites and web applications; CRM systems and internal workspaces; Mobile applications; Backend and infrastructure; CRM systems; Websites and landing pages; Mobile applications; Websites; CRM and business systems; Mobile applications; Design and details; Frontend + Backend
+- Основной ключ: не назначен в SEO Page Map
+- Дополнительные ключи: —
+- CTA: Luxury Travel — premium travel website A premium travel agency website with trip filters, ready-made routes, and a request form for personalized travel planning.; VetScanCT — diagnostic center website A veterinary diagnostic center website for pet owners, veterinarians, and clinics, with services, pricing, and a request form for contacting a manager.; Children’s parties — colorful website A colorful website for parents, event organizers, and children’s centers, with themed programs, entertainers, decoration, and a party request form.; Discuss a project; Contact
+- Structured data: ProfessionalService, WebSite
+- Source files: `app/(uk)/page.tsx`, `app/[locale]/page.tsx`, `components/HomePageContent/HomePageContent.tsx`, `components/MarketingHero/MarketingHero.tsx`, `lib/site-content.ts`, `lib/site-layout.ts`, `components/SiteHeader/SiteHeader.tsx`, `components/SiteFooter/SiteFooter.tsx`, `components/ProjectInquiry/ProjectInquiry.tsx`
+
+### Внутренние ссылки
+- [AU home](/en) — header
+- [Home](/en) — header
+- [Portfolio](/en/portfolio) — header
+- [About me](/en/about) — header
+- [Contact](/en#contacts) — header
+- [View my work](/en/portfolio) — main
+- [VetScanCT — veterinary clinic CRM Open project](/en/portfolio/vetscanct) — main
+- [Beauty Master — CRM system Open project](/en/portfolio/beauty-master-crm) — other
+- [Sport Base CRM — fitness studio system Open project](/en/portfolio/sport-base-crm) — other
+- [Auto Service CRM — automotive service system Open project](/en/portfolio/auto-service-crm) — other
+- [VetScanCT — veterinary clinic CRM Open project](/en/portfolio/vetscanct) — main
+- [Beauty Master — CRM system Open project](/en/portfolio/beauty-master-crm) — main
+- [Sport Base CRM — fitness studio system Open project](/en/portfolio/sport-base-crm) — main
+- [Auto Service CRM — automotive service system Open project](/en/portfolio/auto-service-crm) — main
+- [Chinese tea and gift sets Open project](/en/portfolio/polehenko-vibe) — main
+- [Luxury Travel — premium travel website Open project](/en/portfolio/luxury-travel) — other
+- [VetScanCT — diagnostic center website Open project](/en/portfolio/vetscanct-site) — other
+- [Olive Oil — premium website Open project](/en/portfolio/olive-oil) — other
+- [Children’s parties — colorful website Open project](/en/portfolio/childrens-party) — other
+- [Modular Houses — website Open project](/en/portfolio/modular-house) — other
+- [IDENTO — recruitment agency website Open project](/en/portfolio/idento) — other
+- [Diamant — natural cosmetics website Open project](/en/portfolio/diamant) — other
+- [Boostify — product strategy website Open project](/en/portfolio/boostify) — other
+- [Chinese tea and gift sets Open project](/en/portfolio/polehenko-vibe) — main
+- [Luxury Travel — premium travel website Open project](/en/portfolio/luxury-travel) — main
+- [VetScanCT — diagnostic center website Open project](/en/portfolio/vetscanct-site) — main
+- [Olive Oil — premium website Open project](/en/portfolio/olive-oil) — main
+- [Children’s parties — colorful website Open project](/en/portfolio/childrens-party) — main
+- [Modular Houses — website Open project](/en/portfolio/modular-house) — main
+- [IDENTO — recruitment agency website Open project](/en/portfolio/idento) — main
+- [Diamant — natural cosmetics website Open project](/en/portfolio/diamant) — main
+- [Boostify — product strategy website Open project](/en/portfolio/boostify) — main
+- [MedScanner — mobile app Open project](/en/portfolio/medscanner) — main
+- [Mobile App — for Trainers and Clients Open project](/en/portfolio/sports-crm) — other
+- [Air Scanner — mobile app Open project](/en/portfolio/air-scanner) — other
+- [SwipeShot — mobile app Open project](/en/portfolio/swipeshot) — other
+- [MedScanner — mobile app Open project](/en/portfolio/medscanner) — main
+- [Mobile App — for Trainers and Clients Open project](/en/portfolio/sports-crm) — main
+- [Air Scanner — mobile app Open project](/en/portfolio/air-scanner) — main
+- [SwipeShot — mobile app Open project](/en/portfolio/swipeshot) — main
+- [Website development ↗](/en/services/web-development) — main
+- [CRM development ↗](/en/services/crm-development) — main
+- [Mobile app development ↗](/en/services/mobile-app-development) — main
+- [Web application development ↗](/en/services/web-application-development) — main
+- [Business automation ↗](/en/services/business-automation) — main
+- [E-commerce development ↗](/en/services/ecommerce-development) — main
+- [MVP development ↗](/en/services/mvp-development) — main
+- [SaaS development ↗](/en/services/saas-development) — main
+- [Website redesign ↗](/en/services/website-redesign) — main
+- [Website maintenance ↗](/en/services/website-maintenance) — main
+- [Technical SEO audit ↗](/en/services/technical-seo) — main
+- [Website performance optimization ↗](/en/services/website-optimization) — main
+- [AU home](/en) — footer
+- [Website development](/en/services/web-development) — footer
+- [CRM development](/en/services/crm-development) — footer
+- [Mobile app development](/en/services/mobile-app-development) — footer
+- [Web application development](/en/services/web-application-development) — footer
+- [Business automation](/en/services/business-automation) — footer
+- [E-commerce development](/en/services/ecommerce-development) — footer
+- [MVP development](/en/services/mvp-development) — footer
+- [SaaS development](/en/services/saas-development) — footer
+- [Website redesign](/en/services/website-redesign) — footer
+- [Website maintenance](/en/services/website-maintenance) — footer
+- [Technical SEO audit](/en/services/technical-seo) — footer
+- [Website performance optimization](/en/services/website-optimization) — footer
+- [Insights](/en/insights) — footer
+
+### ALT изображений
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/assets/globe-poster.webp` — ALT отсутствует
+- `/_next/image?url=%2Fsite-assets%2Fassets%2Fhero-founder-transparent-graphite-v2.png&w=3840&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fsite-assets%2Fassets%2Fvetscanct-dashboard-anna-14-uniform-en.png&w=3840&q=75` — Головна панель VetScanCT для керування записами, пацієнтами та оплатами
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel.png&w=3840&q=75` — Luxury Travel premium travel agency website
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fcontra-crm-en.png&w=3840&q=75` — Custom CRM system dashboard for clients, appointments, and business growth
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmedscanner-ad-en-3d.png&w=3840&q=75` — MedScanner mobile app for medication scanning, reminders, and health tracking
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fdocker-desktop.png&w=3840&q=75` — Docker Desktop for managing containers and images
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvet-clinic-crm-en.png&w=3840&q=75` — VetScanCT for appointments, patient records, payments, and staff management
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fbeauty-master-crm-en.png&w=3840&q=75` — Beauty Master CRM for appointments, clients, and payments
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fsport-base-crm-en.png&w=3840&q=75` — Sport Base CRM for fitness studios, trainers, and clients
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fauto-service-crm-en.png&w=3840&q=75` — Auto Service CRM for work orders, teams, inventory, and payouts
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvet-clinic-crm-en.png&w=3840&q=75` — VetScanCT for appointments, patient records, payments, and staff management
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fbeauty-master-crm-en.png&w=3840&q=75` — Beauty Master CRM for appointments, clients, and payments
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fsport-base-crm-en.png&w=3840&q=75` — Sport Base CRM for fitness studios, trainers, and clients
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fauto-service-crm-en.png&w=3840&q=75` — Auto Service CRM for work orders, teams, inventory, and payouts
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fpolehenko-vibe-en.webp&w=3840&q=75` — Polehenko.vibe Chinese tea and gift sets website
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel.png&w=3840&q=75` — Luxury Travel premium travel agency website
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscan-site-en.png&w=3840&q=75` — VetScanCT diagnostic center website for booking veterinary examinations
+- `/_next/image?url=%2Fassets%2Fportfolio%2Folive-oil-promo.png&w=3840&q=75` — Premium olive oil brand website with a responsive product presentation
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fchildrens-party-promo.png&w=3840&q=75` — Children’s party website with themed programs and professional entertainers
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmodular-house-en.png&w=3840&q=75` — Modular house factory website with turnkey resort and investment solutions
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fidento-promo.png&w=3840&q=75` — IDENTO recruitment agency website with vacancies, services, and team information
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fdiamant-natural-cosmetics-ad-en-3d.png&w=3840&q=75` — Diamant natural cosmetics website with a product catalog and brand presentation
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fboostify-advertising-cover-en-strict-3d.png&w=3840&q=75` — Boostify product agency website about strategy, growth, and product scaling
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fpolehenko-vibe-en.webp&w=3840&q=75` — Polehenko.vibe Chinese tea and gift sets website
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel.png&w=3840&q=75` — Luxury Travel premium travel agency website
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscan-site-en.png&w=3840&q=75` — VetScanCT diagnostic center website for booking veterinary examinations
+- `/_next/image?url=%2Fassets%2Fportfolio%2Folive-oil-promo.png&w=3840&q=75` — Premium olive oil brand website with a responsive product presentation
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fchildrens-party-promo.png&w=3840&q=75` — Children’s party website with themed programs and professional entertainers
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmodular-house-en.png&w=3840&q=75` — Modular house factory website with turnkey resort and investment solutions
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fidento-promo.png&w=3840&q=75` — IDENTO recruitment agency website with vacancies, services, and team information
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fdiamant-natural-cosmetics-ad-en-3d.png&w=3840&q=75` — Diamant natural cosmetics website with a product catalog and brand presentation
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fboostify-advertising-cover-en-strict-3d.png&w=3840&q=75` — Boostify product agency website about strategy, growth, and product scaling
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmedscanner-ad-en-3d.png&w=3840&q=75` — MedScanner mobile app for medication scanning, reminders, and health tracking
+- `/_next/image?url=%2Fassets%2Fportfolio%2Ffitness-mobile-app-creative-v4-en-swapped-labels.png&w=3840&q=75` — Mobile app for trainers and clients with training plans, attendance, and progress statistics
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fair-scanner-mobile-ad-en-3d.png&w=3840&q=75` — Air Scanner for scanning flight tickets, flight reminders, and online check-in
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fswipeshot-mobile-ad-en-3d.png&w=3840&q=75` — SwipeShot mobile app for cleaning up photos, videos, and screenshots
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmedscanner-ad-en-3d.png&w=3840&q=75` — MedScanner mobile app for medication scanning, reminders, and health tracking
+- `/_next/image?url=%2Fassets%2Fportfolio%2Ffitness-mobile-app-creative-v4-en-swapped-labels.png&w=3840&q=75` — Mobile app for trainers and clients with training plans, attendance, and progress statistics
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fair-scanner-mobile-ad-en-3d.png&w=3840&q=75` — Air Scanner for scanning flight tickets, flight reminders, and online check-in
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fswipeshot-mobile-ad-en-3d.png&w=3840&q=75` — SwipeShot mobile app for cleaning up photos, videos, and screenshots
+- `/_next/image?url=%2Fassets%2Fhome-founder-avatar.png%3Fv%3D20260926&w=3840&q=75` — Author portrait
+- `/_next/image?url=%2Fassets%2Fhome-founder-avatar.png%3Fv%3D20260926&w=3840&q=75` — Author portrait
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/site-assets/assets/0060-badge-gdpr.BEZxU5Ip_1Km20W-5977f7086e.svg` — GDPR compliant
+- `/_next/image?url=%2Fassets%2Fbadges%2Ffull-stack-development.png&w=256&q=75` — Full-stack development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fsecure-api.png&w=256&q=75` — Secure API
+- `/_next/image?url=%2Fassets%2Fbadges%2Fresponsive-design.png&w=256&q=75` — Responsive design
+- `/_next/image?url=%2Fassets%2Fbadges%2Fios-android-development.png&w=256&q=75` — iOS and Android development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fproduction-deployment.png&w=256&q=75` — Production deployment
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+
+### FAQ и вопросы
+- В серверном HTML отдельные FAQ-вопросы не извлечены
+
+### Оценка и проблемы
+- Итоговая внутренняя оценка: **92.5/100**
+- primaryKeyword: 7/10
+- secondaryKeywords: 7/10
+- searchIntent: 9/10
+- topicCompleteness: 10.0/10
+- metadata: 10/10
+- headings: 10/10
+- language: 10/10
+- uniqueness: 10/10
+- expertise: 10/10
+- commercialValue: 8/10
+- internalLinks: 10/10
+- noSpamCannibalization: 10/10
+- Проблема: Есть изображения без ALT
+- Рекомендация: Проверить ALT изображений и описывать только видимое содержимое
+
+### Полный видимый основной текст
+I create digital products for businesses: websites, CRM systems, and mobile apps from structure and design to backend, integrations, and launch. View my work Technologies I work with React Next.js TypeScript Node.js React Native Swift Firebase PostgreSQL GitHub What I create From the first idea to a ready digital product — I create solutions that help businesses work more effectively. 01 Web Websites and web applications Modern websites and digital products for businesses, experts, and personal brands. Next.js React TypeScript 02 CRM CRM systems and internal workspaces Digital tools for bookings, clients, payments, tasks, and internal processes. React Node.js PostgreSQL Firebase 03 Mobile Mobile applications Thoughtful mobile products for iOS and Android with a considered user experience. React Native Swift Firebase 04 Backend Backend and infrastructure APIs, databases, authentication, deployment, and reliable digital products. Node.js PostgreSQL Firebase GitHub Docker Selected projects Real digital products for business — from CRM systems and websites to mobile applications CRM systems VetScanCT — veterinary clinic CRM A veterinary clinic CRM for booking owners and animals through a calendar, keeping patient treatment histories, tracking payments, sending SMS reminders, and managing staff roles. Beauty Master — CRM system A working CRM for beauty professionals: appointments, visit tracking, reminders, and real payment control. Sport Base CRM — fitness studio system A CRM system for fitness studios, trainers, clients, training schedules, and progress in one workspace. Auto Service CRM — automotive service system An automotive service CRM for work orders, mechanic assignments, labour and parts tracking, inventory control, and payout calculations. VetScanCT — veterinary clinic CRM Open project CRM systems Websites Mobile apps VetScanCT Beauty Master Sport Base Auto Service VetScanCT — veterinary clinic CRM Open project Beauty Master — CRM system Open project Sport Base CRM — fitness studio system Open project Auto Service CRM — automotive service system Open project 01 / 04 Websites and landing pages Chinese tea and gift sets A presentation e-commerce website for Chinese tea and gift sets, with a product catalog, tea formats, and gift selection. Luxury Travel — premium travel website A premium travel agency website with trip filters, ready-made routes, and a request form for personalized travel planning. VetScanCT — diagnostic center website A veterinary diagnostic center website for pet owners, veterinarians, and clinics, with services, pricing, and a request form for contacting a manager. Olive Oil — premium website A premium presentation website for the Greek olive oil brand Olymp, focused on natural character, quality, and the producer’s heritage. Children’s parties — colorful website A colorful website for parents, event organizers, and children’s centers, with themed programs, entertainers, decoration, and a party request form. Modular Houses — website A modular house factory website for turnkey resorts, investment projects, and complete construction solutions. IDENTO — recruitment agency website A website for an international recruitment agency with services, vacancies, team information, and guidance for candidates and businesses. Diamant — natural cosmetics website A natural cosmetics website with an Irish character, product catalog, and a considered brand presentation. Boostify — product strategy website A product agency website about strategy, growth planning, and scaling products. Chinese tea and gift sets Open project Chinese tea and gift sets Luxury Travel VetScanCT Olive Oil Children's Party Modular House Idento Diamant Boostify Chinese tea and gift sets Open project Luxury Travel — premium travel website Open project VetScanCT — diagnostic center website Open project Olive Oil — premium website Open project Children’s parties — colorful website Open project Modular Houses — website Open project IDENTO — recruitment agency website Open project Diamant — natural cosmetics website Open project Boostify — product strategy website Open project 01 / 09 Mobile applications Thoughtful mobile products for iOS and Android with a considered user experience. MedScanner — mobile app A mobile app for scanning medications, managing a home medicine cabinet, receiving reminders, and tracking health metrics. Mobile App — for Trainers and Clients A mobile app synced with a CRM: clients, training plans, attendance, and progress in one place. Air Scanner — mobile app A mobile app for scanning flight tickets, receiving flight reminders, and checking in online. SwipeShot — mobile app An iPhone app built with Swift for quickly cleaning photos, videos, and screenshots with swipes. MedScanner — mobile app Open project MedScanner Sports CRM Air Scanner SwipeShot MedScanner — mobile app Open project Mobile App — for Trainers and Clients Open project Air Scanner — mobile app Open project SwipeShot — mobile app Open project 01 / 04 My approach From an idea to a product people want to use 00 APPROACH It has never been enough for me to simply write code and make it work. Before I start, I try to understand the logic of the product: how people will use it, where unnecessary steps can be removed, what should be automated, and how to make the system clear before users have to figure it out themselves. I create websites, CRM systems, and mobile applications, and can take a project almost end to end: from structure and interface to frontend, backend, databases, integrations, and launch. 01 WEB Websites I like websites without accidental details. When typography, spacing, motion, and content work together instead of merely looking good in isolation. I build landing pages, corporate websites, and web platforms. I pay close attention to responsiveness, speed, interface behavior, and how easily a user can understand where to go next. 02 SYSTEMS CRM and business systems I build CRM and internal systems around the real processes of a specific business. That can include clients, bookings, payments, staff, access roles, reporting, analytics, reminders, or internal process automation. It is not enough to move an existing business process into an interface. The system should genuinely make the work easier afterwards. 03 MOBILE Mobile applications I create iOS and Android applications, from small services to products with their own server-side logic. Authentication, accounts, subscriptions, push notifications, camera and document workflows, APIs, and data synchronization. Complex functionality should not feel complex to someone holding the phone in their hand. 04 DETAILS Design and details A good product should be functional and visually coherent. I pay close attention to composition, typography, proportions, motion, and the overall feeling of an interface. I am a perfectionist about details and do not like leaving decisions at “good enough”. If something can be made cleaner, more precise, or more expressive, I keep working until it is a result I want to show. That is why design is not a separate stage for me, but part of the whole product. 05 FULL-STACK Frontend + Backend I can take ownership of the full technical side of a project, not only a separate frontend or backend. Interface, server logic, databases, APIs, authentication, integrations, server operations, and deployment. For a client, that means fewer handoffs and fewer situations where one part of the product lives separately from another. CONCLUSION A good product does not end at the moment when everything simply “works”. It should be enjoyable to use today, easy to evolve tomorrow, and not something you want to rebuild completely a year from now. That is the result I try to bring every project to. Technologies React Next.js TypeScript React Native NestJS PostgreSQL Firebase Docker Discuss a project Development services for businesses Choose the direction that matches your task: a website, custom CRM system, or mobile app. Website development CRM development Mobile app development Web application development Business automation E-commerce development MVP development SaaS development Website redesign Website maintenance Technical SEO audit Website performance optimization
+
+### Блоки основного текста
+- **h1** Website, CRM and Mobile App Development for Businesses
+- **p** I create digital products for businesses: websites, CRM systems, and mobile apps from structure and design to backend, integrations, and launch.
+- **p** Technologies I work with
+- **h2** What I create
+- **p** From the first idea to a ready digital product — I create solutions that help businesses work more effectively.
+- **h3** Websites and web applications
+- **p** Modern websites and digital products for businesses, experts, and personal brands.
+- **h3** CRM systems and internal workspaces
+- **p** Digital tools for bookings, clients, payments, tasks, and internal processes.
+- **h3** Mobile applications
+- **p** Thoughtful mobile products for iOS and Android with a considered user experience.
+- **h3** Backend and infrastructure
+- **p** APIs, databases, authentication, deployment, and reliable digital products.
+- **h2** Selected projects
+- **p** Real digital products for business — from CRM systems and websites to mobile applications
+- **h3** CRM systems
+- **button** VetScanCT — veterinary clinic CRM A veterinary clinic CRM for booking owners and animals through a calendar, keeping patient treatment histories, tracking payments, sending SMS reminders, and managing staff roles.
+- **button** Beauty Master — CRM system A working CRM for beauty professionals: appointments, visit tracking, reminders, and real payment control.
+- **button** Sport Base CRM — fitness studio system A CRM system for fitness studios, trainers, clients, training schedules, and progress in one workspace.
+- **button** Auto Service CRM — automotive service system An automotive service CRM for work orders, mechanic assignments, labour and parts tracking, inventory control, and payout calculations.
+- **button** CRM systems
+- **button** Websites
+- **button** Mobile apps
+- **button** VetScanCT
+- **button** Beauty Master
+- **button** Sport Base
+- **button** Auto Service
+- **h3** Websites and landing pages
+- **button** Chinese tea and gift sets A presentation e-commerce website for Chinese tea and gift sets, with a product catalog, tea formats, and gift selection.
+- **button** Luxury Travel — premium travel website A premium travel agency website with trip filters, ready-made routes, and a request form for personalized travel planning.
+- **button** VetScanCT — diagnostic center website A veterinary diagnostic center website for pet owners, veterinarians, and clinics, with services, pricing, and a request form for contacting a manager.
+- **button** Olive Oil — premium website A premium presentation website for the Greek olive oil brand Olymp, focused on natural character, quality, and the producer’s heritage.
+- **button** Children’s parties — colorful website A colorful website for parents, event organizers, and children’s centers, with themed programs, entertainers, decoration, and a party request form.
+- **button** Modular Houses — website A modular house factory website for turnkey resorts, investment projects, and complete construction solutions.
+- **button** IDENTO — recruitment agency website A website for an international recruitment agency with services, vacancies, team information, and guidance for candidates and businesses.
+- **button** Diamant — natural cosmetics website A natural cosmetics website with an Irish character, product catalog, and a considered brand presentation.
+- **button** Boostify — product strategy website A product agency website about strategy, growth planning, and scaling products.
+- **button** Chinese tea and gift sets
+- **button** Luxury Travel
+- **button** VetScanCT
+- **button** Olive Oil
+- **button** Children's Party
+- **button** Modular House
+- **button** Idento
+- **button** Diamant
+- **button** Boostify
+- **h3** Mobile applications
+- **p** Thoughtful mobile products for iOS and Android with a considered user experience.
+- **button** MedScanner — mobile app A mobile app for scanning medications, managing a home medicine cabinet, receiving reminders, and tracking health metrics.
+- **button** Mobile App — for Trainers and Clients A mobile app synced with a CRM: clients, training plans, attendance, and progress in one place.
+- **button** Air Scanner — mobile app A mobile app for scanning flight tickets, receiving flight reminders, and checking in online.
+- **button** SwipeShot — mobile app An iPhone app built with Swift for quickly cleaning photos, videos, and screenshots with swipes.
+- **button** MedScanner
+- **button** Sports CRM
+- **button** Air Scanner
+- **button** SwipeShot
+- **p** My approach
+- **h2** From an idea to a product people want to use
+- **p** It has never been enough for me to simply write code and make it work. Before I start, I try to understand the logic of the product: how people will use it, where unnecessary steps can be removed, what should be automated, and how to make the system clear before users have to figure it out themselves.
+- **p** I create websites, CRM systems, and mobile applications, and can take a project almost end to end: from structure and interface to frontend, backend, databases, integrations, and launch.
+- **h3** Websites
+- **p** I like websites without accidental details. When typography, spacing, motion, and content work together instead of merely looking good in isolation.
+- **p** I build landing pages, corporate websites, and web platforms. I pay close attention to responsiveness, speed, interface behavior, and how easily a user can understand where to go next.
+- **h3** CRM and business systems
+- **p** I build CRM and internal systems around the real processes of a specific business.
+- **p** That can include clients, bookings, payments, staff, access roles, reporting, analytics, reminders, or internal process automation.
+- **p** It is not enough to move an existing business process into an interface. The system should genuinely make the work easier afterwards.
+- **h3** Mobile applications
+- **p** I create iOS and Android applications, from small services to products with their own server-side logic.
+- **p** Authentication, accounts, subscriptions, push notifications, camera and document workflows, APIs, and data synchronization. Complex functionality should not feel complex to someone holding the phone in their hand.
+- **h3** Design and details
+- **p** A good product should be functional and visually coherent. I pay close attention to composition, typography, proportions, motion, and the overall feeling of an interface.
+- **p** I am a perfectionist about details and do not like leaving decisions at “good enough”. If something can be made cleaner, more precise, or more expressive, I keep working until it is a result I want to show.
+- **p** That is why design is not a separate stage for me, but part of the whole product.
+- **h3** Frontend + Backend
+- **p** I can take ownership of the full technical side of a project, not only a separate frontend or backend.
+- **p** Interface, server logic, databases, APIs, authentication, integrations, server operations, and deployment. For a client, that means fewer handoffs and fewer situations where one part of the product lives separately from another.
+- **p** CONCLUSION
+- **p** A good product does not end at the moment when everything simply “works”. It should be enjoyable to use today, easy to evolve tomorrow, and not something you want to rebuild completely a year from now.
+- **p** That is the result I try to bring every project to.
+- **p** Technologies
+- **button** Discuss a project
+- **h2** Development services for businesses
+- **p** Choose the direction that matches your task: a website, custom CRM system, or mobile app.
+
+## https://117m.com.ua/portfolio
+- Язык: `uk`; тип: `portfolio_index`; статус build HTML: `200`
+- Источник production HTML: `.next/server/app/portfolio.html`
+- Title: Портфоліо: сайти, CRM-системи та мобільні застосунки | AU Studio
+- Meta Description: Портфоліо цифрових продуктів для бізнесу: сайти, CRM-системи, внутрішні кабінети та мобільні застосунки.
+- Canonical: https://117m.com.ua/portfolio
+- H1: Продукти, які вирішують реальні задачі
+- H2: Портфоліо; Polehenko.vibe — китайський чай та подарункові набори; Є задача, яку час спростити?
+- H3: —
+- Основной ключ: не назначен в SEO Page Map
+- Дополнительные ключи: —
+- CTA: Обговорити подібний проєкт; Обговорити проєкт ↗; Обговорити проєкт; Контакти
+- Structured data: ProfessionalService, WebSite
+- Source files: `app/(uk)/portfolio/page.tsx`, `app/[locale]/portfolio/page.tsx`, `components/PortfolioPageContent/PortfolioPageContent.tsx`, `lib/portfolio-projects.ts`, `lib/portfolio-case-content.ts`, `components/SiteHeader/SiteHeader.tsx`, `components/SiteFooter/SiteFooter.tsx`, `components/ProjectInquiry/ProjectInquiry.tsx`
+
+### Внутренние ссылки
+- [AU — на головну](/) — header
+- [Головна](/) — header
+- [Портфоліо](/portfolio) — header
+- [Про мене](/about) — header
+- [Контакти](/portfolio#contacts) — header
+- [AU — на головну](/) — footer
+- [Розробка сайтів](/services/web-development) — footer
+- [Розробка CRM-систем](/services/crm-development) — footer
+- [Розробка мобільних застосунків](/services/mobile-app-development) — footer
+- [Розробка вебзастосунків](/services/web-application-development) — footer
+- [Автоматизація бізнесу](/services/business-automation) — footer
+- [Розробка інтернет-магазинів](/services/ecommerce-development) — footer
+- [Розробка MVP](/services/mvp-development) — footer
+- [Розробка SaaS-продуктів](/services/saas-development) — footer
+- [Редизайн сайтів](/services/website-redesign) — footer
+- [Підтримка сайтів](/services/website-maintenance) — footer
+- [Технічний SEO-аудит](/services/technical-seo) — footer
+- [Оптимізація швидкості сайтів](/services/website-optimization) — footer
+- [Інсайти](/insights) — footer
+
+### ALT изображений
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fpolehenko-vibe-uk.webp&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel-preview-card.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscanct-site-preview-card-ua.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fchildrens-party-preview-card.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Folive-oil-preview-card.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmodular-house-preview-card.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fdiamant-ukr-card.png&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fidento-presentation-dark-preview.webp&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fboostify-ukr-card.png&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel.webp&w=3840&q=65` — Преміумсайт туристичної агенції Luxury Travel
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscanct-crm.webp&w=3840&q=65` — VetScanCT для керування записами, пацієнтами, платежами та персоналом
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fbeauty-master-crm.webp&w=3840&q=65` — Beauty Master CRM для керування записами, клієнтами та оплатами
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/site-assets/assets/0060-badge-gdpr.BEZxU5Ip_1Km20W-5977f7086e.svg` — Відповідає GDPR
+- `/_next/image?url=%2Fassets%2Fbadges%2Ffull-stack-development.png&w=256&q=75` — Full-stack development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fsecure-api.png&w=256&q=75` — Secure API
+- `/_next/image?url=%2Fassets%2Fbadges%2Fresponsive-design.png&w=256&q=75` — Responsive design
+- `/_next/image?url=%2Fassets%2Fbadges%2Fios-android-development.png&w=256&q=75` — iOS and Android development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fproduction-deployment.png&w=256&q=75` — Production deployment
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+
+### FAQ и вопросы
+- Є задача, яку час спростити?
+
+### Оценка и проблемы
+- Итоговая внутренняя оценка: **85.2/100**
+- primaryKeyword: 7/10
+- secondaryKeywords: 7/10
+- searchIntent: 9/10
+- topicCompleteness: 8.2/10
+- metadata: 10/10
+- headings: 9/10
+- language: 10/10
+- uniqueness: 10/10
+- expertise: 4/10
+- commercialValue: 8/10
+- internalLinks: 10/10
+- noSpamCannibalization: 10/10
+- Проблема: Есть изображения без ALT
+- Рекомендация: Проверить ALT изображений и описывать только видимое содержимое
+
+### Полный видимый основной текст
+ВИБРАНІ РОБОТИ Добірка цифрових рішень, у яких я працював із логікою продукту, інтерфейсом і технічною реалізацією. Портфоліо 01 / 09 Polehenko.vibe — китайський чай та подарункові набори Презентаційний інтернет-магазин китайського чаю та подарункових наборів із каталогом, форматами чаю та підбором подарунків. Обговорити подібний проєкт Сайти CRM-системи Мобільні застосунки Прокрутіть, щоб переглянути весь проєкт Обговорити подібний проєкт Наступний проєкт Є задача, яку час спростити? Розкажіть, що потрібно створити — сайт, CRM чи мобільний застосунок. Я запропоную зрозуміле рішення під вашу задачу. Обговорити проєкт Сайт · CRM · Мобільний застосунок Luxury Travel Сайти Дизайн · Frontend · Backend Готовий продукт 01 / 03 VetScanCT CRM-системи Дизайн · Frontend · Backend Готовий продукт 02 / 03 Beauty Master CRM CRM-системи Дизайн · Frontend · Backend Готовий продукт 03 / 03
+
+### Блоки основного текста
+- **h1** Продукти, які вирішують реальні задачі
+- **p** Добірка цифрових рішень, у яких я працював із логікою продукту, інтерфейсом і технічною реалізацією.
+- **h2** Портфоліо
+- **h2** Polehenko.vibe — китайський чай та подарункові набори
+- **p** Презентаційний інтернет-магазин китайського чаю та подарункових наборів із каталогом, форматами чаю та підбором подарунків.
+- **button** Обговорити подібний проєкт
+- **button** Сайти
+- **button** CRM-системи
+- **button** Мобільні застосунки
+- **button** Обговорити подібний проєкт
+- **p** Наступний проєкт
+- **h2** Є задача, яку час спростити?
+- **p** Розкажіть, що потрібно створити — сайт, CRM чи мобільний застосунок. Я запропоную зрозуміле рішення під вашу задачу.
+- **button** Обговорити проєкт ↗
+- **p** Сайт · CRM · Мобільний застосунок
+- **button** Luxury Travel Сайти Дизайн · Frontend · Backend Готовий продукт 01 / 03
+- **button** VetScanCT CRM-системи Дизайн · Frontend · Backend Готовий продукт 02 / 03
+- **button** Beauty Master CRM CRM-системи Дизайн · Frontend · Backend Готовий продукт 03 / 03
+
+## https://117m.com.ua/ru/portfolio
+- Язык: `ru`; тип: `portfolio_index`; статус build HTML: `200`
+- Источник production HTML: `.next/server/app/ru/portfolio.html`
+- Title: Портфолио: сайты, CRM-системы и мобильные приложения | AU Studio
+- Meta Description: Портфолио цифровых продуктов для бизнеса: сайты, CRM-системы, внутренние кабинеты и мобильные приложения.
+- Canonical: https://117m.com.ua/ru/portfolio
+- H1: Продукты, которые решают реальные задачи
+- H2: Портфолио; Polehenko.vibe — китайский чай и подарочные наборы; Есть задача, которую пора упростить?
+- H3: —
+- Основной ключ: не назначен в SEO Page Map
+- Дополнительные ключи: —
+- CTA: Обсудить похожий проект; Обсудить проект ↗; Обсудить проект; Контакты
+- Structured data: ProfessionalService, WebSite
+- Source files: `app/(uk)/portfolio/page.tsx`, `app/[locale]/portfolio/page.tsx`, `components/PortfolioPageContent/PortfolioPageContent.tsx`, `lib/portfolio-projects.ts`, `lib/portfolio-case-content.ts`, `components/SiteHeader/SiteHeader.tsx`, `components/SiteFooter/SiteFooter.tsx`, `components/ProjectInquiry/ProjectInquiry.tsx`
+
+### Внутренние ссылки
+- [AU — на главную](/ru) — header
+- [Главная](/ru) — header
+- [Портфолио](/ru/portfolio) — header
+- [Обо мне](/ru/about) — header
+- [Контакты](/ru/portfolio#contacts) — header
+- [AU — на главную](/ru) — footer
+- [Разработка сайтов](/ru/services/web-development) — footer
+- [Разработка CRM-систем](/ru/services/crm-development) — footer
+- [Разработка мобильных приложений](/ru/services/mobile-app-development) — footer
+- [Разработка веб-приложений](/ru/services/web-application-development) — footer
+- [Автоматизация бизнеса](/ru/services/business-automation) — footer
+- [Разработка интернет-магазинов](/ru/services/ecommerce-development) — footer
+- [Разработка MVP](/ru/services/mvp-development) — footer
+- [Разработка SaaS-продуктов](/ru/services/saas-development) — footer
+- [Редизайн сайтов](/ru/services/website-redesign) — footer
+- [Поддержка сайтов](/ru/services/website-maintenance) — footer
+- [Технический SEO-аудит](/ru/services/technical-seo) — footer
+- [Оптимизация скорости сайтов](/ru/services/website-optimization) — footer
+- [Инсайты](/ru/insights) — footer
+
+### ALT изображений
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fpolehenko-vibe-uk.webp&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel-preview-card.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscanct-site-preview-card-ua.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fchildrens-party-preview-card.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Folive-oil-preview-card.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmodular-house-preview-card.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fdiamant-ukr-card.png&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fidento-presentation-dark-preview.webp&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fboostify-ukr-card.png&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel.webp&w=3840&q=65` — Премиум-сайт туристического агентства Luxury Travel
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscanct-crm.webp&w=3840&q=65` — VetScanCT для управления записями, пациентами, платежами и персоналом
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fbeauty-master-crm.webp&w=3840&q=65` — Beauty Master CRM для управления записями, клиентами и оплатами
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/site-assets/assets/0060-badge-gdpr.BEZxU5Ip_1Km20W-5977f7086e.svg` — Соответствует GDPR
+- `/_next/image?url=%2Fassets%2Fbadges%2Ffull-stack-development.png&w=256&q=75` — Full-stack development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fsecure-api.png&w=256&q=75` — Secure API
+- `/_next/image?url=%2Fassets%2Fbadges%2Fresponsive-design.png&w=256&q=75` — Responsive design
+- `/_next/image?url=%2Fassets%2Fbadges%2Fios-android-development.png&w=256&q=75` — iOS and Android development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fproduction-deployment.png&w=256&q=75` — Production deployment
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+
+### FAQ и вопросы
+- Есть задача, которую пора упростить?
+
+### Оценка и проблемы
+- Итоговая внутренняя оценка: **85.2/100**
+- primaryKeyword: 7/10
+- secondaryKeywords: 7/10
+- searchIntent: 9/10
+- topicCompleteness: 8.2/10
+- metadata: 10/10
+- headings: 9/10
+- language: 10/10
+- uniqueness: 10/10
+- expertise: 4/10
+- commercialValue: 8/10
+- internalLinks: 10/10
+- noSpamCannibalization: 10/10
+- Проблема: Есть изображения без ALT
+- Рекомендация: Проверить ALT изображений и описывать только видимое содержимое
+
+### Полный видимый основной текст
+ИЗБРАННЫЕ РАБОТЫ Подборка цифровых решений, в которых я работал с логикой продукта, интерфейсом и технической реализацией. Портфолио 01 / 09 Polehenko.vibe — китайский чай и подарочные наборы Презентационный интернет-магазин китайского чая и подарочных наборов с каталогом, форматами чая и подбором подарков. Обсудить похожий проект Сайты CRM-системы Мобильные приложения Прокрутите, чтобы посмотреть весь проект Обсудить похожий проект Следующий проект Есть задача, которую пора упростить? Расскажите, что нужно создать — сайт, CRM или мобильное приложение. Я предложу понятное решение для вашей задачи. Обсудить проект Сайт · CRM · Мобильное приложение Luxury Travel Сайты Дизайн · Frontend · Backend Готовый продукт 01 / 03 VetScanCT CRM-системы Дизайн · Frontend · Backend Готовый продукт 02 / 03 Beauty Master CRM CRM-системы Дизайн · Frontend · Backend Готовый продукт 03 / 03
+
+### Блоки основного текста
+- **h1** Продукты, которые решают реальные задачи
+- **p** Подборка цифровых решений, в которых я работал с логикой продукта, интерфейсом и технической реализацией.
+- **h2** Портфолио
+- **h2** Polehenko.vibe — китайский чай и подарочные наборы
+- **p** Презентационный интернет-магазин китайского чая и подарочных наборов с каталогом, форматами чая и подбором подарков.
+- **button** Обсудить похожий проект
+- **button** Сайты
+- **button** CRM-системы
+- **button** Мобильные приложения
+- **button** Обсудить похожий проект
+- **p** Следующий проект
+- **h2** Есть задача, которую пора упростить?
+- **p** Расскажите, что нужно создать — сайт, CRM или мобильное приложение. Я предложу понятное решение для вашей задачи.
+- **button** Обсудить проект ↗
+- **p** Сайт · CRM · Мобильное приложение
+- **button** Luxury Travel Сайты Дизайн · Frontend · Backend Готовый продукт 01 / 03
+- **button** VetScanCT CRM-системы Дизайн · Frontend · Backend Готовый продукт 02 / 03
+- **button** Beauty Master CRM CRM-системы Дизайн · Frontend · Backend Готовый продукт 03 / 03
+
+## https://117m.com.ua/en/portfolio
+- Язык: `en`; тип: `portfolio_index`; статус build HTML: `200`
+- Источник production HTML: `.next/server/app/en/portfolio.html`
+- Title: Portfolio: Websites, CRM Systems and Mobile Apps | AU Studio
+- Meta Description: A portfolio of digital products for businesses: websites, CRM systems, internal workspaces, and mobile applications.
+- Canonical: https://117m.com.ua/en/portfolio
+- H1: Products built around real problems
+- H2: Portfolio; Polehenko.vibe — Chinese tea and gift sets; Got a task that deserves to be simpler?
+- H3: —
+- Основной ключ: не назначен в SEO Page Map
+- Дополнительные ключи: —
+- CTA: Discuss a similar project; Discuss a project ↗; Discuss a project; Contact
+- Structured data: ProfessionalService, WebSite
+- Source files: `app/(uk)/portfolio/page.tsx`, `app/[locale]/portfolio/page.tsx`, `components/PortfolioPageContent/PortfolioPageContent.tsx`, `lib/portfolio-projects.ts`, `lib/portfolio-case-content.ts`, `components/SiteHeader/SiteHeader.tsx`, `components/SiteFooter/SiteFooter.tsx`, `components/ProjectInquiry/ProjectInquiry.tsx`
+
+### Внутренние ссылки
+- [AU home](/en) — header
+- [Home](/en) — header
+- [Portfolio](/en/portfolio) — header
+- [About me](/en/about) — header
+- [Contact](/en/portfolio#contacts) — header
+- [AU home](/en) — footer
+- [Website development](/en/services/web-development) — footer
+- [CRM development](/en/services/crm-development) — footer
+- [Mobile app development](/en/services/mobile-app-development) — footer
+- [Web application development](/en/services/web-application-development) — footer
+- [Business automation](/en/services/business-automation) — footer
+- [E-commerce development](/en/services/ecommerce-development) — footer
+- [MVP development](/en/services/mvp-development) — footer
+- [SaaS development](/en/services/saas-development) — footer
+- [Website redesign](/en/services/website-redesign) — footer
+- [Website maintenance](/en/services/website-maintenance) — footer
+- [Technical SEO audit](/en/services/technical-seo) — footer
+- [Website performance optimization](/en/services/website-optimization) — footer
+- [Insights](/en/insights) — footer
+
+### ALT изображений
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fpolehenko-vibe-en.webp&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel-preview-card.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscanct-site-preview-card-ua.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fchildrens-party-preview-card.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Folive-oil-preview-card.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fmodular-house-preview-card.jpg&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fdiamant-natural-cosmetics-ad-en-3d.png&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fidento-presentation-dark-preview.webp&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fboostify-advertising-cover-en-strict-3d.png&w=3840&q=60` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fluxury-travel.webp&w=3840&q=65` — Luxury Travel premium travel agency website
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fvetscanct-crm.webp&w=3840&q=65` — VetScanCT for appointments, patient records, payments, and staff management
+- `/_next/image?url=%2Fassets%2Fportfolio%2Fbeauty-master-crm.webp&w=3840&q=65` — Beauty Master CRM for appointments, clients, and payments
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/site-assets/assets/0060-badge-gdpr.BEZxU5Ip_1Km20W-5977f7086e.svg` — GDPR compliant
+- `/_next/image?url=%2Fassets%2Fbadges%2Ffull-stack-development.png&w=256&q=75` — Full-stack development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fsecure-api.png&w=256&q=75` — Secure API
+- `/_next/image?url=%2Fassets%2Fbadges%2Fresponsive-design.png&w=256&q=75` — Responsive design
+- `/_next/image?url=%2Fassets%2Fbadges%2Fios-android-development.png&w=256&q=75` — iOS and Android development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fproduction-deployment.png&w=256&q=75` — Production deployment
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+
+### FAQ и вопросы
+- Got a task that deserves to be simpler?
+
+### Оценка и проблемы
+- Итоговая внутренняя оценка: **83.8/100**
+- primaryKeyword: 7/10
+- secondaryKeywords: 7/10
+- searchIntent: 9/10
+- topicCompleteness: 6.5/10
+- metadata: 10/10
+- headings: 9/10
+- language: 10/10
+- uniqueness: 10/10
+- expertise: 4/10
+- commercialValue: 8/10
+- internalLinks: 10/10
+- noSpamCannibalization: 10/10
+- Проблема: Есть изображения без ALT
+- Рекомендация: Проверить ALT изображений и описывать только видимое содержимое
+
+### Полный видимый основной текст
+SELECTED WORK A selection of digital products where I worked across product logic, interface design, and technical implementation. Portfolio 01 / 09 Polehenko.vibe — Chinese tea and gift sets A presentation e-commerce website for Chinese tea and gift sets, with a product catalog, tea formats, and gift selection. Discuss a similar project Websites CRM systems Mobile apps Scroll to explore the full project Discuss a similar project Next project Got a task that deserves to be simpler? Tell me what you need to build — a website, CRM, or mobile app. I will propose a clear solution for your task. Discuss a project Website · CRM · Mobile app Luxury Travel Websites Design · Frontend · Backend Finished product 01 / 03 VetScanCT CRM systems Design · Frontend · Backend Finished product 02 / 03 Beauty Master CRM CRM systems Design · Frontend · Backend Finished product 03 / 03
+
+### Блоки основного текста
+- **h1** Products built around real problems
+- **p** A selection of digital products where I worked across product logic, interface design, and technical implementation.
+- **h2** Portfolio
+- **h2** Polehenko.vibe — Chinese tea and gift sets
+- **p** A presentation e-commerce website for Chinese tea and gift sets, with a product catalog, tea formats, and gift selection.
+- **button** Discuss a similar project
+- **button** Websites
+- **button** CRM systems
+- **button** Mobile apps
+- **button** Discuss a similar project
+- **p** Next project
+- **h2** Got a task that deserves to be simpler?
+- **p** Tell me what you need to build — a website, CRM, or mobile app. I will propose a clear solution for your task.
+- **button** Discuss a project ↗
+- **p** Website · CRM · Mobile app
+- **button** Luxury Travel Websites Design · Frontend · Backend Finished product 01 / 03
+- **button** VetScanCT CRM systems Design · Frontend · Backend Finished product 02 / 03
+- **button** Beauty Master CRM CRM systems Design · Frontend · Backend Finished product 03 / 03
+
+## https://117m.com.ua/about
+- Язык: `uk`; тип: `about`; статус build HTML: `200`
+- Источник production HTML: `.next/server/app/about.html`
+- Title: Full-stack розробник: сайти, CRM і мобільні застосунки | AU Studio
+- Meta Description: Full-stack розробник, який створює сайти, CRM-системи та мобільні застосунки від структури й дизайну до backend, інтеграцій і запуску.
+- Canonical: https://117m.com.ua/about
+- H1: Про мене
+- H2: Які задачі я допомагаю вирішувати; Як я працюю; Розробка й дизайн; Технічний досвід; Досвід роботи; Освіта; Тренерська діяльність у спорті — пауерліфтинг; Професійні сертифікати; Якщо вам потрібен не просто «ще один такий самий продукт»; Є задача, але ще немає готового ТЗ?
+- H3: Національний технічний університет України; «Київський політехнічний інститут імені Ігоря Сікорського»; Національний університет фізичного виховання і спорту України; AWS Certified Developer – Associate, 2021; EDB Certified Associate – PostgreSQL 13, 2023; Meta React Native Specialization, 2023; Microsoft Certified: Power Platform Developer Associate, 2025
+- Основной ключ: не назначен в SEO Page Map
+- Дополнительные ключи: —
+- CTA: Обговорити проєкт; Контакти
+- Structured data: ProfessionalService, WebSite
+- Source files: `app/(uk)/about/page.tsx`, `app/[locale]/about/page.tsx`, `components/AboutLongform/AboutLongform.tsx`, `lib/about-content.ts`, `components/SiteHeader/SiteHeader.tsx`, `components/SiteFooter/SiteFooter.tsx`, `components/ProjectInquiry/ProjectInquiry.tsx`
+
+### Внутренние ссылки
+- [AU — на головну](/) — header
+- [Головна](/) — header
+- [Портфоліо](/portfolio) — header
+- [Про мене](/about) — header
+- [Контакти](/about#contacts) — header
+- [AU — на головну](/) — footer
+- [Розробка сайтів](/services/web-development) — footer
+- [Розробка CRM-систем](/services/crm-development) — footer
+- [Розробка мобільних застосунків](/services/mobile-app-development) — footer
+- [Розробка вебзастосунків](/services/web-application-development) — footer
+- [Автоматизація бізнесу](/services/business-automation) — footer
+- [Розробка інтернет-магазинів](/services/ecommerce-development) — footer
+- [Розробка MVP](/services/mvp-development) — footer
+- [Розробка SaaS-продуктів](/services/saas-development) — footer
+- [Редизайн сайтів](/services/website-redesign) — footer
+- [Підтримка сайтів](/services/website-maintenance) — footer
+- [Технічний SEO-аудит](/services/technical-seo) — footer
+- [Оптимізація швидкості сайтів](/services/website-optimization) — footer
+- [Інсайти](/insights) — footer
+
+### ALT изображений
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Ffounder-avatar.png%3Fv%3D20260926-2&w=3840&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fabout%2Faws-certified-developer-associate-2021.jpeg&w=3840&q=75` — AWS Certified Developer – Associate, 2021
+- `/_next/image?url=%2Fassets%2Fabout%2Fedb-certified-associate-postgresql-13-2023.jpeg&w=3840&q=75` — EDB Certified Associate – PostgreSQL 13, 2023
+- `/_next/image?url=%2Fassets%2Fabout%2Fmeta-react-native-specialization-2023.jpeg&w=3840&q=75` — Meta React Native Specialization, 2023
+- `/_next/image?url=%2Fassets%2Fabout%2Fmicrosoft-power-platform-developer-associate-2025.jpeg&w=3840&q=75` — Microsoft Certified: Power Platform Developer Associate, 2025
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/site-assets/assets/0060-badge-gdpr.BEZxU5Ip_1Km20W-5977f7086e.svg` — Відповідає GDPR
+- `/_next/image?url=%2Fassets%2Fbadges%2Ffull-stack-development.png&w=256&q=75` — Full-stack development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fsecure-api.png&w=256&q=75` — Secure API
+- `/_next/image?url=%2Fassets%2Fbadges%2Fresponsive-design.png&w=256&q=75` — Responsive design
+- `/_next/image?url=%2Fassets%2Fbadges%2Fios-android-development.png&w=256&q=75` — iOS and Android development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fproduction-deployment.png&w=256&q=75` — Production deployment
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+
+### FAQ и вопросы
+- Є задача, але ще немає готового ТЗ?
+
+### Оценка и проблемы
+- Итоговая внутренняя оценка: **88.5/100**
+- primaryKeyword: 7/10
+- secondaryKeywords: 7/10
+- searchIntent: 9/10
+- topicCompleteness: 8.2/10
+- metadata: 10/10
+- headings: 10/10
+- language: 10/10
+- uniqueness: 10/10
+- expertise: 7/10
+- commercialValue: 8/10
+- internalLinks: 10/10
+- noSpamCannibalization: 10/10
+- Проблема: Есть изображения без ALT
+- Рекомендация: Проверить ALT изображений и описывать только видимое содержимое
+
+### Полный видимый основной текст
+PEOPLE IDEAS PRODUCTS Про мене Я Full-Stack Developer із Києва. Створюю цифрові продукти для ситуацій, коли бізнесу потрібно запустити новий сервіс, автоматизувати ручну роботу, перенести процеси в онлайн, зробити зручний інструмент для команди або реалізувати ідею нового продукту. Це може бути сайт, web-сервіс, CRM, внутрішня система, мобільний застосунок для iOS та Android або desktop-рішення. У професійній розробці з 2019 року. Можу пройти з проєктом весь шлях: від розуміння задачі та структури до дизайну, frontend, backend, бази даних, інтеграцій, deployment і запуску. Для мене важливо не просто реалізувати список функцій. Важливо зрозуміти, для чого створюється продукт і що має змінитися після його запуску. Які задачі я допомагаю вирішувати Іноді бізнесу потрібен сайт, щоб зрозуміло представити послугу й отримувати звернення. Іноді CRM, щоб перестати вести клієнтів, записи, оплату та звітність у таблицях і месенджерах. В іншому випадку потрібен мобільний застосунок, щоб користувач міг працювати з сервісом у будь-який момент. Тому я не починаю з питання «який функціонал потрібно написати». Спочатку намагаюся зрозуміти, яку роботу продукт повинен виконувати для бізнесу або користувача . Я розробляю корпоративні та сервісні сайти, web-платформи, CRM і внутрішні системи, особисті кабінети, мобільні застосунки для iOS та Android, backend-сервіси та desktop-рішення. Можу створити продукт з нуля або підключитися до вже існуючого: переробити незручний інтерфейс, додати новий функціонал, автоматизувати процес, інтегрувати сторонні сервіси або продовжити розвиток системи. Як я працюю Перед початком роботи мені важливо зрозуміти не лише те, що потрібно зробити, а й чому це потрібно . Хто буде користуватися продуктом? Що зараз займає занадто багато часу? Де виникають помилки? Яку дію користувач повинен виконувати простіше? Що має змінитися для бізнесу після запуску? Іноді після такого розбору виявляється, що частина запланованих функцій взагалі не потрібна, а задачу можна вирішити простіше. Обговорюємо задачу, користувачів і бажаний результат. Визначаємо основний сценарій продукту та необхідний функціонал. Формую структуру, дизайн і логіку взаємодії. Розробляю web, mobile або frontend-частину продукту. За потреби створюю backend, базу даних, API та інтеграції. Перевіряю основні сценарії, адаптивність і роботу на потрібних пристроях. Готую продукт до deployment, публікації або запуску. На ключових етапах ви бачите результат і можете вносити зміни ще в процесі роботи. Тому не потрібно чекати фіналу, щоб зрозуміти, чи вирішує продукт саме ту задачу, заради якої він створювався. Розробка й дизайн Дизайну я приділяю багато часу, тому що саме через інтерфейс користувач взаємодіє з продуктом. Навіть хороша функціональність втрачає цінність, якщо людині складно зрозуміти, куди натиснути, де знайти потрібну інформацію або що робити далі. Тому я продумую не лише зовнішній вигляд, а й структуру екранів, навігацію, типографіку, відступи, адаптивність, анімації та поведінку елементів. Часто повертаюся до вже готових рішень і доопрацьовую їх, якщо бачу, що взаємодію можна зробити простішою або візуально сильнішою. Мені важливо, щоб продукт не просто працював, а виглядав сучасно, цілісно й професійно. Хороший продукт має не тільки працювати. Ним має хотітися користуватися. Технічний досвід Технології для мене є інструментом, а не метою проєкту. Клієнту потрібен не React, PostgreSQL або Swift самі по собі. Йому потрібен продукт, який стабільно працює, може розвиватися й не створює проблем через кілька місяців після запуску. Web-розробка React · Next.js · TypeScript · JavaScript Mobile React Native · Expo · Swift · SwiftUI · iOS · Android Backend та дані NestJS · Node.js · PostgreSQL · Firebase · REST API Інфраструктура Docker · VPS · сторонні API та сервіси Desktop Tauri · macOS Стек підбираю під конкретну задачу, масштаб продукту, подальшу підтримку та можливість розвитку. Досвід роботи У професійній розробці я з 2019 року. За цей час працював над різними задачами: від сайтів і мобільних застосунків до CRM, внутрішніх бізнес-систем та продуктів, де потрібно було об'єднати frontend, backend, базу даних і сторонні сервіси в одну систему. Працюю як незалежний Full-Stack Developer, а також маю досвід роботи в професійних IT-командах. Співпрацював із клієнтами з України, США, Великої Британії, Німеччини, Об’єднаних Арабських Еміратів та Греції. Для мене хороший результат проєкту — це не кількість написаного коду. Це ситуація, коли продукт реально починають використовувати для тієї задачі, заради якої його створювали. Освіта Національний технічний університет України «Київський політехнічний інститут імені Ігоря Сікорського» Software Engineering 2012–2015 Освіта дала мені фундаментальне розуміння програмування, структури програмних систем та принципів розробки, яке сьогодні доповнюю практичним досвідом роботи над реальними продуктами. Тренерська діяльність у спорті — пауерліфтинг Національний університет фізичного виховання і спорту України 1995–2000 До IT значну частину мого життя займав професійний спорт. Я професійно займався пауерліфтингом, отримав звання майстра спорту міжнародного класу та маю багаторічний досвід тренерської роботи. Думаю, саме спорт багато в чому сформував мій підхід до роботи: дисципліну, системність, увагу до прогресу та звичку доводити довгі проєкти до результату. Професійні сертифікати Окрім практичного досвіду, я продовжую розвивати технічну кваліфікацію та підтверджувати знання професійними сертифікаціями. AWS Certified Developer – Associate, 2021 Сертифікація AWS з розробки та супроводу застосунків у хмарній інфраструктурі AWS: сервіси AWS, API, deployment, моніторинг і cloud-based архітектура. EDB Certified Associate – PostgreSQL 13, 2023 Сертифікація з PostgreSQL: реляційні бази даних, SQL, структура даних, адміністрування та основні можливості PostgreSQL. Meta React Native Specialization, 2023 Спеціалізація Meta з мобільної розробки: JavaScript, React, React Native, робота з даними, version control, основи UX/UI та створення мобільних застосунків. Microsoft Certified: Power Platform Developer Associate, 2025 Сертифікація Microsoft з розробки бізнес-рішень на Power Platform: застосунки, автоматизація процесів, інтеграція даних і створення компонентів для корпоративних систем. Якщо вам потрібен не просто «ще один такий самий продукт» Мені особливо цікаві проєкти, де стандартного рішення недостатньо. Коли сайт, сервіс або застосунок має не просто виконувати функцію, а створювати певне враження, відрізнятися від конкурентів, мати власний характер або пропонувати незвичайний спосіб взаємодії з користувачем. У таких проєктах я люблю шукати рішення в дизайні, анімації, структурі, логіці роботи та дрібних деталях, які в результаті формують відчуття від продукту. При цьому нестандартність не повинна існувати заради ефекту. Якщо якесь рішення не допомагає користувачу або бізнесу, воно не потрібне. Створімо продукт, який матиме власний характер і не загубиться серед десятків схожих рішень. Є задача, але ще немає готового ТЗ? Це нормально. Достатньо розповісти, що ви хочете змінити, спростити або створити. Наприклад: перестати вести роботу вручну, запустити новий сервіс, зробити мобільний продукт, переробити існуючий сайт або реалізувати ідею, якої ще немає у готовому вигляді. Я допоможу розібрати задачу, визначити, що дійсно потрібно продукту, і запропоную варіант реалізації. Ви приносите задачу. Я допомагаю перетворити її на продукт, яким можна користуватися. Обговорити проєкт
+
+### Блоки основного текста
+- **p** PEOPLE IDEAS PRODUCTS
+- **h1** Про мене
+- **p** Я Full-Stack Developer із Києва. Створюю цифрові продукти для ситуацій, коли бізнесу потрібно запустити новий сервіс, автоматизувати ручну роботу, перенести процеси в онлайн, зробити зручний інструмент для команди або реалізувати ідею нового продукту.
+- **p** Це може бути сайт, web-сервіс, CRM, внутрішня система, мобільний застосунок для iOS та Android або desktop-рішення.
+- **p** У професійній розробці з 2019 року. Можу пройти з проєктом весь шлях: від розуміння задачі та структури до дизайну, frontend, backend, бази даних, інтеграцій, deployment і запуску.
+- **p** Для мене важливо не просто реалізувати список функцій. Важливо зрозуміти, для чого створюється продукт і що має змінитися після його запуску.
+- **h2** Які задачі я допомагаю вирішувати
+- **p** Іноді бізнесу потрібен сайт, щоб зрозуміло представити послугу й отримувати звернення. Іноді CRM, щоб перестати вести клієнтів, записи, оплату та звітність у таблицях і месенджерах. В іншому випадку потрібен мобільний застосунок, щоб користувач міг працювати з сервісом у будь-який момент.
+- **p** Тому я не починаю з питання «який функціонал потрібно написати». Спочатку намагаюся зрозуміти, яку роботу продукт повинен виконувати для бізнесу або користувача .
+- **p** Я розробляю корпоративні та сервісні сайти, web-платформи, CRM і внутрішні системи, особисті кабінети, мобільні застосунки для iOS та Android, backend-сервіси та desktop-рішення.
+- **p** Можу створити продукт з нуля або підключитися до вже існуючого: переробити незручний інтерфейс, додати новий функціонал, автоматизувати процес, інтегрувати сторонні сервіси або продовжити розвиток системи.
+- **h2** Як я працюю
+- **p** Перед початком роботи мені важливо зрозуміти не лише те, що потрібно зробити, а й чому це потрібно .
+- **p** Хто буде користуватися продуктом? Що зараз займає занадто багато часу? Де виникають помилки? Яку дію користувач повинен виконувати простіше? Що має змінитися для бізнесу після запуску?
+- **p** Іноді після такого розбору виявляється, що частина запланованих функцій взагалі не потрібна, а задачу можна вирішити простіше.
+- **li** Обговорюємо задачу, користувачів і бажаний результат.
+- **li** Визначаємо основний сценарій продукту та необхідний функціонал.
+- **li** Формую структуру, дизайн і логіку взаємодії.
+- **li** Розробляю web, mobile або frontend-частину продукту.
+- **li** За потреби створюю backend, базу даних, API та інтеграції.
+- **li** Перевіряю основні сценарії, адаптивність і роботу на потрібних пристроях.
+- **li** Готую продукт до deployment, публікації або запуску.
+- **p** На ключових етапах ви бачите результат і можете вносити зміни ще в процесі роботи. Тому не потрібно чекати фіналу, щоб зрозуміти, чи вирішує продукт саме ту задачу, заради якої він створювався.
+- **h2** Розробка й дизайн
+- **p** Дизайну я приділяю багато часу, тому що саме через інтерфейс користувач взаємодіє з продуктом.
+- **p** Навіть хороша функціональність втрачає цінність, якщо людині складно зрозуміти, куди натиснути, де знайти потрібну інформацію або що робити далі.
+- **p** Тому я продумую не лише зовнішній вигляд, а й структуру екранів, навігацію, типографіку, відступи, адаптивність, анімації та поведінку елементів. Часто повертаюся до вже готових рішень і доопрацьовую їх, якщо бачу, що взаємодію можна зробити простішою або візуально сильнішою.
+- **p** Мені важливо, щоб продукт не просто працював, а виглядав сучасно, цілісно й професійно.
+- **p** Хороший продукт має не тільки працювати. Ним має хотітися користуватися.
+- **h2** Технічний досвід
+- **p** Технології для мене є інструментом, а не метою проєкту. Клієнту потрібен не React, PostgreSQL або Swift самі по собі. Йому потрібен продукт, який стабільно працює, може розвиватися й не створює проблем через кілька місяців після запуску.
+- **p** Стек підбираю під конкретну задачу, масштаб продукту, подальшу підтримку та можливість розвитку.
+- **h2** Досвід роботи
+- **p** У професійній розробці я з 2019 року.
+- **p** За цей час працював над різними задачами: від сайтів і мобільних застосунків до CRM, внутрішніх бізнес-систем та продуктів, де потрібно було об'єднати frontend, backend, базу даних і сторонні сервіси в одну систему.
+- **p** Працюю як незалежний Full-Stack Developer, а також маю досвід роботи в професійних IT-командах. Співпрацював із клієнтами з України, США, Великої Британії, Німеччини, Об’єднаних Арабських Еміратів та Греції.
+- **p** Для мене хороший результат проєкту — це не кількість написаного коду. Це ситуація, коли продукт реально починають використовувати для тієї задачі, заради якої його створювали.
+- **h2** Освіта
+- **h3** Національний технічний університет України
+- **h3** «Київський політехнічний інститут імені Ігоря Сікорського»
+- **p** Освіта дала мені фундаментальне розуміння програмування, структури програмних систем та принципів розробки, яке сьогодні доповнюю практичним досвідом роботи над реальними продуктами.
+- **h2** Тренерська діяльність у спорті — пауерліфтинг
+- **h3** Національний університет фізичного виховання і спорту України
+- **p** До IT значну частину мого життя займав професійний спорт.
+- **p** Я професійно займався пауерліфтингом, отримав звання майстра спорту міжнародного класу та маю багаторічний досвід тренерської роботи.
+- **p** Думаю, саме спорт багато в чому сформував мій підхід до роботи: дисципліну, системність, увагу до прогресу та звичку доводити довгі проєкти до результату.
+- **h2** Професійні сертифікати
+- **p** Окрім практичного досвіду, я продовжую розвивати технічну кваліфікацію та підтверджувати знання професійними сертифікаціями.
+- **h3** AWS Certified Developer – Associate, 2021
+- **p** Сертифікація AWS з розробки та супроводу застосунків у хмарній інфраструктурі AWS: сервіси AWS, API, deployment, моніторинг і cloud-based архітектура.
+- **h3** EDB Certified Associate – PostgreSQL 13, 2023
+- **p** Сертифікація з PostgreSQL: реляційні бази даних, SQL, структура даних, адміністрування та основні можливості PostgreSQL.
+- **h3** Meta React Native Specialization, 2023
+- **p** Спеціалізація Meta з мобільної розробки: JavaScript, React, React Native, робота з даними, version control, основи UX/UI та створення мобільних застосунків.
+- **h3** Microsoft Certified: Power Platform Developer Associate, 2025
+- **p** Сертифікація Microsoft з розробки бізнес-рішень на Power Platform: застосунки, автоматизація процесів, інтеграція даних і створення компонентів для корпоративних систем.
+- **h2** Якщо вам потрібен не просто «ще один такий самий продукт»
+- **p** Мені особливо цікаві проєкти, де стандартного рішення недостатньо.
+- **p** Коли сайт, сервіс або застосунок має не просто виконувати функцію, а створювати певне враження, відрізнятися від конкурентів, мати власний характер або пропонувати незвичайний спосіб взаємодії з користувачем.
+- **p** У таких проєктах я люблю шукати рішення в дизайні, анімації, структурі, логіці роботи та дрібних деталях, які в результаті формують відчуття від продукту.
+- **p** При цьому нестандартність не повинна існувати заради ефекту. Якщо якесь рішення не допомагає користувачу або бізнесу, воно не потрібне.
+- **p** Створімо продукт, який матиме власний характер і не загубиться серед десятків схожих рішень.
+- **h2** Є задача, але ще немає готового ТЗ?
+- **p** Це нормально.
+- **p** Достатньо розповісти, що ви хочете змінити, спростити або створити. Наприклад: перестати вести роботу вручну, запустити новий сервіс, зробити мобільний продукт, переробити існуючий сайт або реалізувати ідею, якої ще немає у готовому вигляді.
+- **p** Я допоможу розібрати задачу, визначити, що дійсно потрібно продукту, і запропоную варіант реалізації.
+- **p** Ви приносите задачу. Я допомагаю перетворити її на продукт, яким можна користуватися.
+- **button** Обговорити проєкт
+
+## https://117m.com.ua/ru/about
+- Язык: `ru`; тип: `about`; статус build HTML: `200`
+- Источник production HTML: `.next/server/app/ru/about.html`
+- Title: Full-stack разработчик: сайты, CRM и мобильные приложения | AU Studio
+- Meta Description: Full-stack разработчик, который создаёт сайты, CRM-системы и мобильные приложения от структуры и дизайна до backend, интеграций и запуска.
+- Canonical: https://117m.com.ua/ru/about
+- H1: Обо мне
+- H2: Какие задачи я помогаю решать; Как я работаю; Разработка и дизайн; Технический опыт; Опыт работы; Образование; Тренерская деятельность в спорте — пауэрлифтинг; Профессиональные сертификаты; Если вам нужен не просто «ещё один такой же продукт»; Есть задача, но ещё нет готового ТЗ?
+- H3: Национальный технический университет Украины; «Киевский политехнический институт имени Игоря Сикорского»; Национальный университет физического воспитания и спорта Украины; AWS Certified Developer – Associate, 2021; EDB Certified Associate – PostgreSQL 13, 2023; Meta React Native Specialization, 2023; Microsoft Certified: Power Platform Developer Associate, 2025
+- Основной ключ: не назначен в SEO Page Map
+- Дополнительные ключи: —
+- CTA: Обсудить проект; Контакты
+- Structured data: ProfessionalService, WebSite
+- Source files: `app/(uk)/about/page.tsx`, `app/[locale]/about/page.tsx`, `components/AboutLongform/AboutLongform.tsx`, `lib/about-content.ts`, `components/SiteHeader/SiteHeader.tsx`, `components/SiteFooter/SiteFooter.tsx`, `components/ProjectInquiry/ProjectInquiry.tsx`
+
+### Внутренние ссылки
+- [AU — на главную](/ru) — header
+- [Главная](/ru) — header
+- [Портфолио](/ru/portfolio) — header
+- [Обо мне](/ru/about) — header
+- [Контакты](/ru/about#contacts) — header
+- [AU — на главную](/ru) — footer
+- [Разработка сайтов](/ru/services/web-development) — footer
+- [Разработка CRM-систем](/ru/services/crm-development) — footer
+- [Разработка мобильных приложений](/ru/services/mobile-app-development) — footer
+- [Разработка веб-приложений](/ru/services/web-application-development) — footer
+- [Автоматизация бизнеса](/ru/services/business-automation) — footer
+- [Разработка интернет-магазинов](/ru/services/ecommerce-development) — footer
+- [Разработка MVP](/ru/services/mvp-development) — footer
+- [Разработка SaaS-продуктов](/ru/services/saas-development) — footer
+- [Редизайн сайтов](/ru/services/website-redesign) — footer
+- [Поддержка сайтов](/ru/services/website-maintenance) — footer
+- [Технический SEO-аудит](/ru/services/technical-seo) — footer
+- [Оптимизация скорости сайтов](/ru/services/website-optimization) — footer
+- [Инсайты](/ru/insights) — footer
+
+### ALT изображений
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Ffounder-avatar.png%3Fv%3D20260926-2&w=3840&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fabout%2Faws-certified-developer-associate-2021.jpeg&w=3840&q=75` — AWS Certified Developer – Associate, 2021
+- `/_next/image?url=%2Fassets%2Fabout%2Fedb-certified-associate-postgresql-13-2023.jpeg&w=3840&q=75` — EDB Certified Associate – PostgreSQL 13, 2023
+- `/_next/image?url=%2Fassets%2Fabout%2Fmeta-react-native-specialization-2023.jpeg&w=3840&q=75` — Meta React Native Specialization, 2023
+- `/_next/image?url=%2Fassets%2Fabout%2Fmicrosoft-power-platform-developer-associate-2025.jpeg&w=3840&q=75` — Microsoft Certified: Power Platform Developer Associate, 2025
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/site-assets/assets/0060-badge-gdpr.BEZxU5Ip_1Km20W-5977f7086e.svg` — Соответствует GDPR
+- `/_next/image?url=%2Fassets%2Fbadges%2Ffull-stack-development.png&w=256&q=75` — Full-stack development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fsecure-api.png&w=256&q=75` — Secure API
+- `/_next/image?url=%2Fassets%2Fbadges%2Fresponsive-design.png&w=256&q=75` — Responsive design
+- `/_next/image?url=%2Fassets%2Fbadges%2Fios-android-development.png&w=256&q=75` — iOS and Android development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fproduction-deployment.png&w=256&q=75` — Production deployment
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+
+### FAQ и вопросы
+- Есть задача, но ещё нет готового ТЗ?
+
+### Оценка и проблемы
+- Итоговая внутренняя оценка: **89.3/100**
+- primaryKeyword: 7/10
+- secondaryKeywords: 7/10
+- searchIntent: 9/10
+- topicCompleteness: 8.2/10
+- metadata: 10/10
+- headings: 10/10
+- language: 10/10
+- uniqueness: 10/10
+- expertise: 8/10
+- commercialValue: 8/10
+- internalLinks: 10/10
+- noSpamCannibalization: 10/10
+- Проблема: Есть изображения без ALT
+- Рекомендация: Проверить ALT изображений и описывать только видимое содержимое
+
+### Полный видимый основной текст
+PEOPLE IDEAS PRODUCTS Обо мне Я Full-Stack Developer из Киева. Создаю цифровые продукты для ситуаций, когда бизнесу нужно запустить новый сервис, автоматизировать ручную работу, перенести процессы в онлайн, сделать удобный инструмент для команды или реализовать идею нового продукта. Это может быть сайт, web-сервис, CRM, внутренняя система, мобильное приложение для iOS и Android или desktop-решение. В профессиональной разработке с 2019 года. Могу пройти с проектом весь путь: от понимания задачи и структуры до дизайна, frontend, backend, базы данных, интеграций, deployment и запуска. Для меня важно не просто реализовать список функций. Важно понять, для чего создаётся продукт и что должно измениться после его запуска. Какие задачи я помогаю решать Иногда бизнесу нужен сайт, чтобы понятно представить услугу и получать обращения. Иногда CRM, чтобы перестать вести клиентов, записи, оплату и отчётность в таблицах и мессенджерах. В другом случае нужно мобильное приложение, чтобы пользователь мог работать с сервисом в любой момент. Поэтому я не начинаю с вопроса «какой функционал нужно написать». Сначала стараюсь понять, какую работу продукт должен выполнять для бизнеса или пользователя . Я разрабатываю корпоративные и сервисные сайты, web-платформы, CRM и внутренние системы, личные кабинеты, мобильные приложения для iOS и Android, backend-сервисы и desktop-решения. Могу создать продукт с нуля или подключиться к уже существующему: переделать неудобный интерфейс, добавить новый функционал, автоматизировать процесс, интегрировать сторонние сервисы или продолжить развитие системы. Как я работаю Перед началом работы мне важно понять не только, что нужно сделать, но и зачем это нужно . Кто будет пользоваться продуктом? Что сейчас занимает слишком много времени? Где возникают ошибки? Какое действие пользователь должен выполнять проще? Что должно измениться для бизнеса после запуска? Иногда после такого разбора оказывается, что часть запланированных функций вообще не нужна, а задачу можно решить проще. Обсуждаем задачу, пользователей и желаемый результат. Определяем основной сценарий продукта и необходимый функционал. Формирую структуру, дизайн и логику взаимодействия. Разрабатываю web-, mobile- или frontend-часть продукта. При необходимости создаю backend, базу данных, API и интеграции. Проверяю основные сценарии, адаптивность и работу на нужных устройствах. Готовлю продукт к deployment, публикации или запуску. На ключевых этапах вы видите результат и можете вносить изменения ещё в процессе работы. Поэтому не нужно ждать финала, чтобы понять, решает ли продукт именно ту задачу, ради которой он создавался. Разработка и дизайн Дизайну я уделяю много времени, потому что именно через интерфейс пользователь взаимодействует с продуктом. Даже хорошая функциональность теряет ценность, если человеку сложно понять, куда нажать, где найти нужную информацию или что делать дальше. Поэтому я продумываю не только внешний вид, но и структуру экранов, навигацию, типографику, отступы, адаптивность, анимации и поведение элементов. Часто возвращаюсь к уже готовым решениям и дорабатываю их, если вижу, что взаимодействие можно сделать проще или визуально сильнее. Мне важно, чтобы продукт не просто работал, а выглядел современно, целостно и профессионально. Хороший продукт должен не только работать. Им должно хотеться пользоваться. Технический опыт Технологии для меня — инструмент, а не цель проекта. Клиенту нужен не React, PostgreSQL или Swift сами по себе. Ему нужен продукт, который стабильно работает, может развиваться и не создаёт проблем через несколько месяцев после запуска. Web-разработка React · Next.js · TypeScript · JavaScript Mobile React Native · Expo · Swift · SwiftUI · iOS · Android Backend и данные NestJS · Node.js · PostgreSQL · Firebase · REST API Инфраструктура Docker · VPS · сторонние API и сервисы Desktop Tauri · macOS Стек подбираю под конкретную задачу, масштаб продукта, дальнейшую поддержку и возможность развития. Опыт работы В профессиональной разработке я с 2019 года. За это время я работал над разными задачами: от сайтов и мобильных приложений до CRM, внутренних бизнес-систем и продуктов, где нужно было объединить frontend, backend, базу данных и сторонние сервисы в единую систему. Работаю как независимый Full-Stack Developer, а также имею опыт работы в профессиональных IT-командах. Сотрудничал с клиентами из Украины, США, Великобритании, Германии, Объединённых Арабских Эмиратов и Греции. Для меня хороший результат проекта — это не количество написанного кода. Это ситуация, когда продукт действительно начинают использовать для той задачи, ради которой его создавали. Образование Национальный технический университет Украины «Киевский политехнический институт имени Игоря Сикорского» Software Engineering 2012–2015 Образование дало мне фундаментальное понимание программирования, структуры программных систем и принципов разработки, которое сегодня дополняю практическим опытом работы над реальными продуктами. Тренерская деятельность в спорте — пауэрлифтинг Национальный университет физического воспитания и спорта Украины 1995–2000 До IT значительную часть моей жизни занимал профессиональный спорт. Я профессионально занимался пауэрлифтингом, получил звание мастера спорта международного класса и имею многолетний опыт тренерской работы. Думаю, именно спорт во многом сформировал мой подход к работе: дисциплину, системность, внимание к прогрессу и привычку доводить долгие проекты до результата. Профессиональные сертификаты Помимо практического опыта, я продолжаю развивать техническую квалификацию и подтверждать знания профессиональными сертификациями. AWS Certified Developer – Associate, 2021 Сертификация AWS по разработке и сопровождению приложений в облачной инфраструктуре AWS: сервисы AWS, API, deployment, мониторинг и cloud-based архитектура. EDB Certified Associate – PostgreSQL 13, 2023 Сертификация по PostgreSQL: реляционные базы данных, SQL, структура данных, администрирование и основные возможности PostgreSQL. Meta React Native Specialization, 2023 Специализация Meta по мобильной разработке: JavaScript, React, React Native, работа с данными, version control, основы UX/UI и создание мобильных приложений. Microsoft Certified: Power Platform Developer Associate, 2025 Сертификация Microsoft по разработке бизнес-решений на Power Platform: приложения, автоматизация процессов, интеграция данных и создание компонентов для корпоративных систем. Если вам нужен не просто «ещё один такой же продукт» Мне особенно интересны проекты, где стандартного решения недостаточно. Когда сайт, сервис или приложение должны не просто выполнять функцию, а создавать определённое впечатление, отличаться от конкурентов, иметь собственный характер или предлагать необычный способ взаимодействия с пользователем. В таких проектах мне нравится искать решения в дизайне, анимации, структуре, логике работы и мелких деталях, которые в итоге формируют ощущение от продукта. При этом нестандартность не должна существовать ради эффекта. Если какое-то решение не помогает пользователю или бизнесу, оно не нужно. Создадим продукт, у которого будет собственный характер и который не затеряется среди десятков похожих решений. Есть задача, но ещё нет готового ТЗ? Это нормально. Достаточно рассказать, что вы хотите изменить, упростить или создать. Например: перестать вести работу вручную, запустить новый сервис, сделать мобильный продукт, переработать существующий сайт или реализовать идею, которой ещё нет в готовом виде. Я помогу разобраться в задаче, определить, что действительно нужно продукту, и предложу вариант реализации. Вы приносите задачу. Я помогаю превратить её в продукт, которым можно пользоваться. Обсудить проект
+
+### Блоки основного текста
+- **p** PEOPLE IDEAS PRODUCTS
+- **h1** Обо мне
+- **p** Я Full-Stack Developer из Киева. Создаю цифровые продукты для ситуаций, когда бизнесу нужно запустить новый сервис, автоматизировать ручную работу, перенести процессы в онлайн, сделать удобный инструмент для команды или реализовать идею нового продукта.
+- **p** Это может быть сайт, web-сервис, CRM, внутренняя система, мобильное приложение для iOS и Android или desktop-решение.
+- **p** В профессиональной разработке с 2019 года. Могу пройти с проектом весь путь: от понимания задачи и структуры до дизайна, frontend, backend, базы данных, интеграций, deployment и запуска.
+- **p** Для меня важно не просто реализовать список функций. Важно понять, для чего создаётся продукт и что должно измениться после его запуска.
+- **h2** Какие задачи я помогаю решать
+- **p** Иногда бизнесу нужен сайт, чтобы понятно представить услугу и получать обращения. Иногда CRM, чтобы перестать вести клиентов, записи, оплату и отчётность в таблицах и мессенджерах. В другом случае нужно мобильное приложение, чтобы пользователь мог работать с сервисом в любой момент.
+- **p** Поэтому я не начинаю с вопроса «какой функционал нужно написать». Сначала стараюсь понять, какую работу продукт должен выполнять для бизнеса или пользователя .
+- **p** Я разрабатываю корпоративные и сервисные сайты, web-платформы, CRM и внутренние системы, личные кабинеты, мобильные приложения для iOS и Android, backend-сервисы и desktop-решения.
+- **p** Могу создать продукт с нуля или подключиться к уже существующему: переделать неудобный интерфейс, добавить новый функционал, автоматизировать процесс, интегрировать сторонние сервисы или продолжить развитие системы.
+- **h2** Как я работаю
+- **p** Перед началом работы мне важно понять не только, что нужно сделать, но и зачем это нужно .
+- **p** Кто будет пользоваться продуктом? Что сейчас занимает слишком много времени? Где возникают ошибки? Какое действие пользователь должен выполнять проще? Что должно измениться для бизнеса после запуска?
+- **p** Иногда после такого разбора оказывается, что часть запланированных функций вообще не нужна, а задачу можно решить проще.
+- **li** Обсуждаем задачу, пользователей и желаемый результат.
+- **li** Определяем основной сценарий продукта и необходимый функционал.
+- **li** Формирую структуру, дизайн и логику взаимодействия.
+- **li** Разрабатываю web-, mobile- или frontend-часть продукта.
+- **li** При необходимости создаю backend, базу данных, API и интеграции.
+- **li** Проверяю основные сценарии, адаптивность и работу на нужных устройствах.
+- **li** Готовлю продукт к deployment, публикации или запуску.
+- **p** На ключевых этапах вы видите результат и можете вносить изменения ещё в процессе работы. Поэтому не нужно ждать финала, чтобы понять, решает ли продукт именно ту задачу, ради которой он создавался.
+- **h2** Разработка и дизайн
+- **p** Дизайну я уделяю много времени, потому что именно через интерфейс пользователь взаимодействует с продуктом.
+- **p** Даже хорошая функциональность теряет ценность, если человеку сложно понять, куда нажать, где найти нужную информацию или что делать дальше.
+- **p** Поэтому я продумываю не только внешний вид, но и структуру экранов, навигацию, типографику, отступы, адаптивность, анимации и поведение элементов. Часто возвращаюсь к уже готовым решениям и дорабатываю их, если вижу, что взаимодействие можно сделать проще или визуально сильнее.
+- **p** Мне важно, чтобы продукт не просто работал, а выглядел современно, целостно и профессионально.
+- **p** Хороший продукт должен не только работать. Им должно хотеться пользоваться.
+- **h2** Технический опыт
+- **p** Технологии для меня — инструмент, а не цель проекта. Клиенту нужен не React, PostgreSQL или Swift сами по себе. Ему нужен продукт, который стабильно работает, может развиваться и не создаёт проблем через несколько месяцев после запуска.
+- **p** Стек подбираю под конкретную задачу, масштаб продукта, дальнейшую поддержку и возможность развития.
+- **h2** Опыт работы
+- **p** В профессиональной разработке я с 2019 года.
+- **p** За это время я работал над разными задачами: от сайтов и мобильных приложений до CRM, внутренних бизнес-систем и продуктов, где нужно было объединить frontend, backend, базу данных и сторонние сервисы в единую систему.
+- **p** Работаю как независимый Full-Stack Developer, а также имею опыт работы в профессиональных IT-командах. Сотрудничал с клиентами из Украины, США, Великобритании, Германии, Объединённых Арабских Эмиратов и Греции.
+- **p** Для меня хороший результат проекта — это не количество написанного кода. Это ситуация, когда продукт действительно начинают использовать для той задачи, ради которой его создавали.
+- **h2** Образование
+- **h3** Национальный технический университет Украины
+- **h3** «Киевский политехнический институт имени Игоря Сикорского»
+- **p** Образование дало мне фундаментальное понимание программирования, структуры программных систем и принципов разработки, которое сегодня дополняю практическим опытом работы над реальными продуктами.
+- **h2** Тренерская деятельность в спорте — пауэрлифтинг
+- **h3** Национальный университет физического воспитания и спорта Украины
+- **p** До IT значительную часть моей жизни занимал профессиональный спорт.
+- **p** Я профессионально занимался пауэрлифтингом, получил звание мастера спорта международного класса и имею многолетний опыт тренерской работы.
+- **p** Думаю, именно спорт во многом сформировал мой подход к работе: дисциплину, системность, внимание к прогрессу и привычку доводить долгие проекты до результата.
+- **h2** Профессиональные сертификаты
+- **p** Помимо практического опыта, я продолжаю развивать техническую квалификацию и подтверждать знания профессиональными сертификациями.
+- **h3** AWS Certified Developer – Associate, 2021
+- **p** Сертификация AWS по разработке и сопровождению приложений в облачной инфраструктуре AWS: сервисы AWS, API, deployment, мониторинг и cloud-based архитектура.
+- **h3** EDB Certified Associate – PostgreSQL 13, 2023
+- **p** Сертификация по PostgreSQL: реляционные базы данных, SQL, структура данных, администрирование и основные возможности PostgreSQL.
+- **h3** Meta React Native Specialization, 2023
+- **p** Специализация Meta по мобильной разработке: JavaScript, React, React Native, работа с данными, version control, основы UX/UI и создание мобильных приложений.
+- **h3** Microsoft Certified: Power Platform Developer Associate, 2025
+- **p** Сертификация Microsoft по разработке бизнес-решений на Power Platform: приложения, автоматизация процессов, интеграция данных и создание компонентов для корпоративных систем.
+- **h2** Если вам нужен не просто «ещё один такой же продукт»
+- **p** Мне особенно интересны проекты, где стандартного решения недостаточно.
+- **p** Когда сайт, сервис или приложение должны не просто выполнять функцию, а создавать определённое впечатление, отличаться от конкурентов, иметь собственный характер или предлагать необычный способ взаимодействия с пользователем.
+- **p** В таких проектах мне нравится искать решения в дизайне, анимации, структуре, логике работы и мелких деталях, которые в итоге формируют ощущение от продукта.
+- **p** При этом нестандартность не должна существовать ради эффекта. Если какое-то решение не помогает пользователю или бизнесу, оно не нужно.
+- **p** Создадим продукт, у которого будет собственный характер и который не затеряется среди десятков похожих решений.
+- **h2** Есть задача, но ещё нет готового ТЗ?
+- **p** Это нормально.
+- **p** Достаточно рассказать, что вы хотите изменить, упростить или создать. Например: перестать вести работу вручную, запустить новый сервис, сделать мобильный продукт, переработать существующий сайт или реализовать идею, которой ещё нет в готовом виде.
+- **p** Я помогу разобраться в задаче, определить, что действительно нужно продукту, и предложу вариант реализации.
+- **p** Вы приносите задачу. Я помогаю превратить её в продукт, которым можно пользоваться.
+- **button** Обсудить проект
+
+## https://117m.com.ua/en/about
+- Язык: `en`; тип: `about`; статус build HTML: `200`
+- Источник production HTML: `.next/server/app/en/about.html`
+- Title: Full-stack Developer: Websites, CRM and Mobile Apps | AU Studio
+- Meta Description: A full-stack developer creating websites, CRM systems, and mobile apps from structure and design to backend, integrations, and launch.
+- Canonical: https://117m.com.ua/en/about
+- H1: About me
+- H2: What problems I help solve; How I work; Development and design; Technical experience; Work experience; Education; Coaching in sport — powerlifting; Professional certificates; If you need more than “just another product like the rest”; Do you have a task but no finished specification yet?
+- H3: National Technical University of Ukraine; “Kyiv Polytechnic Institute named after Igor Sikorsky”; National University of Physical Education and Sport of Ukraine; AWS Certified Developer – Associate, 2021; EDB Certified Associate – PostgreSQL 13, 2023; Meta React Native Specialization, 2023; Microsoft Certified: Power Platform Developer Associate, 2025
+- Основной ключ: не назначен в SEO Page Map
+- Дополнительные ключи: —
+- CTA: Discuss a project; Contact
+- Structured data: ProfessionalService, WebSite
+- Source files: `app/(uk)/about/page.tsx`, `app/[locale]/about/page.tsx`, `components/AboutLongform/AboutLongform.tsx`, `lib/about-content.ts`, `components/SiteHeader/SiteHeader.tsx`, `components/SiteFooter/SiteFooter.tsx`, `components/ProjectInquiry/ProjectInquiry.tsx`
+
+### Внутренние ссылки
+- [AU home](/en) — header
+- [Home](/en) — header
+- [Portfolio](/en/portfolio) — header
+- [About me](/en/about) — header
+- [Contact](/en/about#contacts) — header
+- [AU home](/en) — footer
+- [Website development](/en/services/web-development) — footer
+- [CRM development](/en/services/crm-development) — footer
+- [Mobile app development](/en/services/mobile-app-development) — footer
+- [Web application development](/en/services/web-application-development) — footer
+- [Business automation](/en/services/business-automation) — footer
+- [E-commerce development](/en/services/ecommerce-development) — footer
+- [MVP development](/en/services/mvp-development) — footer
+- [SaaS development](/en/services/saas-development) — footer
+- [Website redesign](/en/services/website-redesign) — footer
+- [Website maintenance](/en/services/website-maintenance) — footer
+- [Technical SEO audit](/en/services/technical-seo) — footer
+- [Website performance optimization](/en/services/website-optimization) — footer
+- [Insights](/en/insights) — footer
+
+### ALT изображений
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Ffounder-avatar.png%3Fv%3D20260926-2&w=3840&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fabout%2Faws-certified-developer-associate-2021.jpeg&w=3840&q=75` — AWS Certified Developer – Associate, 2021
+- `/_next/image?url=%2Fassets%2Fabout%2Fedb-certified-associate-postgresql-13-2023.jpeg&w=3840&q=75` — EDB Certified Associate – PostgreSQL 13, 2023
+- `/_next/image?url=%2Fassets%2Fabout%2Fmeta-react-native-specialization-2023.jpeg&w=3840&q=75` — Meta React Native Specialization, 2023
+- `/_next/image?url=%2Fassets%2Fabout%2Fmicrosoft-power-platform-developer-associate-2025.jpeg&w=3840&q=75` — Microsoft Certified: Power Platform Developer Associate, 2025
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/site-assets/assets/0060-badge-gdpr.BEZxU5Ip_1Km20W-5977f7086e.svg` — GDPR compliant
+- `/_next/image?url=%2Fassets%2Fbadges%2Ffull-stack-development.png&w=256&q=75` — Full-stack development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fsecure-api.png&w=256&q=75` — Secure API
+- `/_next/image?url=%2Fassets%2Fbadges%2Fresponsive-design.png&w=256&q=75` — Responsive design
+- `/_next/image?url=%2Fassets%2Fbadges%2Fios-android-development.png&w=256&q=75` — iOS and Android development
+- `/_next/image?url=%2Fassets%2Fbadges%2Fproduction-deployment.png&w=256&q=75` — Production deployment
+- `/_next/image?url=%2Fassets%2Fau-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+- `/_next/image?url=%2Fassets%2Fstudio-logo-transparent.png&w=1920&q=75` — ALT отсутствует
+
+### FAQ и вопросы
+- Do you have a task but no finished specification yet?
+
+### Оценка и проблемы
+- Итоговая внутренняя оценка: **88.5/100**
+- primaryKeyword: 7/10
+- secondaryKeywords: 7/10
+- searchIntent: 9/10
+- topicCompleteness: 8.2/10
+- metadata: 10/10
+- headings: 10/10
+- language: 10/10
+- uniqueness: 10/10
+- expertise: 7/10
+- commercialValue: 8/10
+- internalLinks: 10/10
+- noSpamCannibalization: 10/10
+- Проблема: Есть изображения без ALT
+- Рекомендация: Проверить ALT изображений и описывать только видимое содержимое
+
+### Полный видимый основной текст
+PEOPLE IDEAS PRODUCTS About me I am a Full-Stack Developer from Kyiv. I create digital products for situations where a business needs to launch a new service, automate manual work, move processes online, build a convenient tool for its team, or bring a new product idea to life. This may be a website, web service, CRM, internal system, mobile app for iOS and Android, or a desktop solution. I have been working professionally in development since 2019. I can take a project through the entire journey: from understanding the task and defining the structure to design, frontend, backend, database, integrations, deployment, and launch. For me, it is important not just to implement a list of features. It is important to understand why the product is being created and what should change after it launches. What problems I help solve Sometimes a business needs a website to present its service clearly and generate inquiries. Sometimes it needs a CRM to stop managing clients, appointments, payments, and reporting in spreadsheets and messengers. In other cases, it needs a mobile app so users can work with the service at any time. That is why I do not start with the question, “What functionality needs to be built?” First, I try to understand what work the product should perform for the business or the user . I develop corporate and service websites, web platforms, CRMs and internal systems, client portals, mobile apps for iOS and Android, backend services, and desktop solutions. I can create a product from scratch or join an existing one: redesign an inconvenient interface, add new functionality, automate a process, integrate third-party services, or continue developing the system. How I work Before work begins, it is important for me to understand not only what needs to be done, but also why it needs to be done . Who will use the product? What currently takes too much time? Where do errors occur? Which action should the user be able to perform more easily? What should change for the business after launch? Sometimes this analysis shows that some of the planned features are not needed at all and that the task can be solved more simply. Discuss the task, users, and desired outcome. Define the product’s core user flow and required functionality. Shape the structure, design, and interaction logic. Develop the web, mobile, or frontend part of the product. When needed, build the backend, database, API, and integrations. Check the main user flows, responsiveness, and operation on the required devices. Prepare the product for deployment, publication, or launch. At key stages, you see the result and can make changes while the work is still in progress. This means you do not have to wait until the end to understand whether the product solves the very problem it was created to solve. Development and design I spend a lot of time on design because the interface is where users interact with the product. Even strong functionality loses its value if it is difficult for people to understand where to click, where to find the information they need, or what to do next. That is why I think through not only the visual appearance, but also the structure of screens, navigation, typography, spacing, responsiveness, animations, and element behaviour. I often return to finished solutions and refine them when I see that the interaction can be made simpler or visually stronger. It is important to me that a product does not just work, but looks modern, cohesive, and professional. A good product should not only work. People should want to use it. Technical experience Technology is a tool for me, not the goal of a project. A client does not need React, PostgreSQL, or Swift for their own sake. They need a product that works reliably, can evolve, and does not create problems a few months after launch. Web development React · Next.js · TypeScript · JavaScript Mobile React Native · Expo · Swift · SwiftUI · iOS · Android Backend & data NestJS · Node.js · PostgreSQL · Firebase · REST API Infrastructure Docker · VPS · third-party APIs and services Desktop Tauri · macOS I choose the stack based on the specific task, product scale, future maintenance, and room for growth. Work experience I have been working in professional development since 2019. During that time, I have worked on a range of tasks: from websites and mobile applications to CRMs, internal business systems, and products that required bringing the frontend, backend, database, and third-party services together into one system. I work as an independent Full-Stack Developer and also have experience working in professional IT teams. I have collaborated with clients from Ukraine, the United States, the United Kingdom, Germany, the United Arab Emirates, and Greece. For me, a good project outcome is not measured by the amount of code written. It is when people actually start using the product for the task it was created to solve. Education National Technical University of Ukraine “Kyiv Polytechnic Institute named after Igor Sikorsky” Software Engineering 2012–2015 My education gave me a fundamental understanding of programming, software system structures, and development principles, which I now complement with practical experience working on real-world products. Coaching in sport — powerlifting National University of Physical Education and Sport of Ukraine 1995–2000 Before IT, professional sport occupied a significant part of my life. I trained in powerlifting professionally, earned the title of Master of Sport of International Class, and have many years of coaching experience. I believe sport shaped my approach to work in many ways: discipline, systematic thinking, attention to progress, and the habit of seeing long-term projects through to the result. Professional certificates In addition to practical experience, I continue to develop my technical qualifications and confirm my knowledge through professional certifications. AWS Certified Developer – Associate, 2021 AWS certification in developing and maintaining applications in AWS cloud infrastructure: AWS services, APIs, deployment, monitoring, and cloud-based architecture. EDB Certified Associate – PostgreSQL 13, 2023 PostgreSQL certification: relational databases, SQL, data structure, administration, and core PostgreSQL capabilities. Meta React Native Specialization, 2023 Meta specialisation in mobile development: JavaScript, React, React Native, working with data, version control, UX/UI fundamentals, and creating mobile applications. Microsoft Certified: Power Platform Developer Associate, 2025 Microsoft certification in developing business solutions on Power Platform: applications, process automation, data integration, and creating components for enterprise systems. If you need more than “just another product like the rest” I am especially interested in projects where a standard solution is not enough. When a website, service, or app needs to do more than perform a function: it should create a certain impression, stand out from competitors, have its own character, or offer an unusual way for users to interact with it. In these projects, I enjoy looking for solutions in design, animation, structure, logic, and the small details that ultimately shape how the product feels. At the same time, unconventional ideas should not exist for effect alone. If a solution does not help the user or the business, it is not needed. Let’s create a product with its own character — one that will not get lost among dozens of similar solutions. Do you have a task but no finished specification yet? That is normal. It is enough to explain what you want to change, simplify, or create. For example: stop managing work manually, launch a new service, build a mobile product, redesign an existing website, or bring an idea to life before it has taken a finished form. I will help break down the task, define what the product truly needs, and suggest an implementation approach. You bring the task. I help turn it into a product people can use. Discuss a project
+
+### Блоки основного текста
+- **p** PEOPLE IDEAS PRODUCTS
+- **h1** About me
+- **p** I am a Full-Stack Developer from Kyiv. I create digital products for situations where a business needs to launch a new service, automate manual work, move processes online, build a convenient tool for its team, or bring a new product idea to life.
+- **p** This may be a website, web service, CRM, internal system, mobile app for iOS and Android, or a desktop solution.
+- **p** I have been working professionally in development since 2019. I can take a project through the entire journey: from understanding the task and defining the structure to design, frontend, backend, database, integrations, deployment, and launch.
+- **p** For me, it is important not just to implement a list of features. It is important to understand why the product is being created and what should change after it launches.
+- **h2** What problems I help solve
+- **p** Sometimes a business needs a website to present its service clearly and generate inquiries. Sometimes it needs a CRM to stop managing clients, appointments, payments, and reporting in spreadsheets and messengers. In other cases, it needs a mobile app so users can work with the service at any time.
+- **p** That is why I do not start with the question, “What functionality needs to be built?” First, I try to understand what work the product should perform for the business or the user .
+- **p** I develop corporate and service websites, web platforms, CRMs and internal systems, client portals, mobile apps for iOS and Android, backend services, and desktop solutions.
+- **p** I can create a product from scratch or join an existing one: redesign an inconvenient interface, add new functionality, automate a process, integrate third-party services, or continue developing the system.
+- **h2** How I work
+- **p** Before work begins, it is important for me to understand not only what needs to be done, but also why it needs to be done .
+- **p** Who will use the product? What currently takes too much time? Where do errors occur? Which action should the user be able to perform more easily? What should change for the business after launch?
+- **p** Sometimes this analysis shows that some of the planned features are not needed at all and that the task can be solved more simply.
+- **li** Discuss the task, users, and desired outcome.
+- **li** Define the product’s core user flow and required functionality.
+- **li** Shape the structure, design, and interaction logic.
+- **li** Develop the web, mobile, or frontend part of the product.
+- **li** When needed, build the backend, database, API, and integrations.
+- **li** Check the main user flows, responsiveness, and operation on the required devices.
+- **li** Prepare the product for deployment, publication, or launch.
+- **p** At key stages, you see the result and can make changes while the work is still in progress. This means you do not have to wait until the end to understand whether the product solves the very problem it was created to solve.
+- **h2** Development and design
+- **p** I spend a lot of time on design because the interface is where users interact with the product.
+- **p** Even strong functionality loses its value if it is difficult for people to understand where to click, where to find the information they need, or what to do next.
+- **p** That is why I think through not only the visual appearance, but also the structure of screens, navigation, typography, spacing, responsiveness, animations, and element behaviour. I often return to finished solutions and refine them when I see that the interaction can be made simpler or visually stronger.
+- **p** It is important to me that a product does not just work, but looks modern, cohesive, and professional.
+- **p** A good product should not only work. People should want to use it.
+- **h2** Technical experience
+- **p** Technology is a tool for me, not the goal of a project. A client does not need React, PostgreSQL, or Swift for their own sake. They need a product that works reliably, can evolve, and does not create problems a few months after launch.
+- **p** I choose the stack based on the specific task, product scale, future maintenance, and room for growth.
+- **h2** Work experience
+- **p** I have been working in professional development since 2019.
+- **p** During that time, I have worked on a range of tasks: from websites and mobile applications to CRMs, internal business systems, and products that required bringing the frontend, backend, database, and third-party services together into one system.
+- **p** I work as an independent Full-Stack Developer and also have experience working in professional IT teams. I have collaborated with clients from Ukraine, the United States, the United Kingdom, Germany, the United Arab Emirates, and Greece.
+- **p** For me, a good project outcome is not measured by the amount of code written. It is when people actually start using the product for the task it was created to solve.
+- **h2** Education
+- **h3** National Technical University of Ukraine
+- **h3** “Kyiv Polytechnic Institute named after Igor Sikorsky”
+- **p** My education gave me a fundamental understanding of programming, software system structures, and development principles, which I now complement with practical experience working on real-world products.
+- **h2** Coaching in sport — powerlifting
+- **h3** National University of Physical Education and Sport of Ukraine
+- **p** Before IT, professional sport occupied a significant part of my life.
+- **p** I trained in powerlifting professionally, earned the title of Master of Sport of International Class, and have many years of coaching experience.
+- **p** I believe sport shaped my approach to work in many ways: discipline, systematic thinking, attention to progress, and the habit of seeing long-term projects through to the result.
+- **h2** Professional certificates
+- **p** In addition to practical experience, I continue to develop my technical qualifications and confirm my knowledge through professional certifications.
+- **h3** AWS Certified Developer – Associate, 2021
+- **p** AWS certification in developing and maintaining applications in AWS cloud infrastructure: AWS services, APIs, deployment, monitoring, and cloud-based architecture.
+- **h3** EDB Certified Associate – PostgreSQL 13, 2023
+- **p** PostgreSQL certification: relational databases, SQL, data structure, administration, and core PostgreSQL capabilities.
+- **h3** Meta React Native Specialization, 2023
+- **p** Meta specialisation in mobile development: JavaScript, React, React Native, working with data, version control, UX/UI fundamentals, and creating mobile applications.
+- **h3** Microsoft Certified: Power Platform Developer Associate, 2025
+- **p** Microsoft certification in developing business solutions on Power Platform: applications, process automation, data integration, and creating components for enterprise systems.
+- **h2** If you need more than “just another product like the rest”
+- **p** I am especially interested in projects where a standard solution is not enough.
+- **p** When a website, service, or app needs to do more than perform a function: it should create a certain impression, stand out from competitors, have its own character, or offer an unusual way for users to interact with it.
+- **p** In these projects, I enjoy looking for solutions in design, animation, structure, logic, and the small details that ultimately shape how the product feels.
+- **p** At the same time, unconventional ideas should not exist for effect alone. If a solution does not help the user or the business, it is not needed.
+- **p** Let’s create a product with its own character — one that will not get lost among dozens of similar solutions.
+- **h2** Do you have a task but no finished specification yet?
+- **p** That is normal.
+- **p** It is enough to explain what you want to change, simplify, or create. For example: stop managing work manually, launch a new service, build a mobile product, redesign an existing website, or bring an idea to life before it has taken a finished form.
+- **p** I will help break down the task, define what the product truly needs, and suggest an implementation approach.
+- **p** You bring the task. I help turn it into a product people can use.
+- **button** Discuss a project

@@ -35,6 +35,7 @@ type FormValues = {
   name: string
   email: string
   message: string
+  website: string
 }
 
 type FormErrors = Partial<Record<keyof FormValues, string>>
@@ -46,6 +47,14 @@ const invalidNameCharacters = /[^\p{L}\p{M}\s'’ʼ-]/gu
 const invalidEmailCharacters = /[^A-Za-z0-9._%+@-]/g
 const whatsappNumber = '380673276040'
 const contactEmail = 'ustik72@gmail.com'
+
+function createRequestId() {
+  if (typeof crypto !== 'undefined' && 'randomUUID' in crypto) {
+    return crypto.randomUUID()
+  }
+
+  return `${Date.now()}-${Math.random().toString(36).slice(2)}`
+}
 
 function capitalizeFirstLetter(value: string, locale: Locale) {
   return value.replace(/\p{L}/u, letter => letter.toLocaleUpperCase(locale))
@@ -60,7 +69,8 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
   const firstInputRef = useRef<HTMLInputElement>(null)
   const closeButtonRef = useRef<HTMLButtonElement>(null)
   const messageFieldRef = useRef<HTMLLabelElement>(null)
-  const [values, setValues] = useState<FormValues>({ name: '', email: '', message: '' })
+  const requestIdRef = useRef<string | null>(null)
+  const [values, setValues] = useState<FormValues>({ name: '', email: '', message: '', website: '' })
   const [fieldErrors, setFieldErrors] = useState<FormErrors>({})
   const [deliveryStatus, setDeliveryStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle')
   const [deliveryChannel, setDeliveryChannel] = useState<ContactChannel | null>(null)
@@ -68,8 +78,12 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
   const [scrollIndicatorOffset, setScrollIndicatorOffset] = useState(0)
 
   useEffect(() => {
-    if (!open) return
+    if (!open) {
+      requestIdRef.current = null
+      return
+    }
 
+    requestIdRef.current = createRequestId()
     const previousOverflow = document.body.style.overflow
     document.body.style.overflow = 'hidden'
     setDeliveryStatus('idle')
@@ -139,14 +153,29 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
       const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ channel, ...values }),
+        body: JSON.stringify({ channel, ...values, requestId: requestIdRef.current }),
       })
+
+      const result = await response.json().catch(() => null) as { ignored?: boolean; status?: string } | null
+
+      if (response.status === 409 && result?.status === 'duplicate') {
+        setDeliveryOutcome('sent')
+        setDeliveryStatus('success')
+        return
+      }
+
+      if (response.status === 429 || response.status === 503) {
+        setDeliveryStatus('error')
+        return
+      }
 
       if (!response.ok) throw new Error('Contact delivery failed')
 
       setDeliveryOutcome('sent')
       setDeliveryStatus('success')
-      trackEvent('generate_lead', { method: channel, location: 'inquiry_modal' })
+      if (!result?.ignored) {
+        trackEvent('generate_lead', { method: channel, location: 'inquiry_modal' })
+      }
     } catch {
       const text = [
         'Новая заявка с сайта',
@@ -244,6 +273,16 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
         <p className={styles.signature}>{t('contact.modalSignature')}</p>
 
         <form className={styles.form} noValidate onSubmit={handleSubmit}>
+          <input
+            className={styles.honeypot}
+            type="text"
+            name="website"
+            tabIndex={-1}
+            autoComplete="off"
+            aria-hidden="true"
+            value={values.website}
+            onChange={event => setValues(current => ({ ...current, website: event.target.value }))}
+          />
           <label>
             <span>{t('contact.nameLabel')}</span>
             <input ref={firstInputRef} required minLength={2} maxLength={80} autoComplete="name" autoCapitalize="words" inputMode="text" lang={locale} value={values.name} onChange={event => handleNameChange(event.target.value)} placeholder={t('contact.namePlaceholder')} aria-invalid={Boolean(fieldErrors.name)} />

@@ -36,12 +36,26 @@ export default function SiteHeader() {
   ]
 
   useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 50)
+    let frameId: number | null = null
 
-    handleScroll()
+    const updateScrolledState = () => {
+      frameId = null
+      const nextScrolled = window.scrollY > 50
+      setScrolled(currentScrolled => currentScrolled === nextScrolled ? currentScrolled : nextScrolled)
+    }
+
+    const handleScroll = () => {
+      if (frameId !== null) return
+      frameId = window.requestAnimationFrame(updateScrolledState)
+    }
+
+    updateScrolledState()
     window.addEventListener('scroll', handleScroll, { passive: true })
 
-    return () => window.removeEventListener('scroll', handleScroll)
+    return () => {
+      window.removeEventListener('scroll', handleScroll)
+      if (frameId !== null) window.cancelAnimationFrame(frameId)
+    }
   }, [])
 
   useEffect(() => {

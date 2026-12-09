@@ -164,7 +164,7 @@
   display: grid;
   max-width: 400px;
   grid-template-rows: 0fr;
-  color: rgb(var(--color-text-rgb) / 0.42);
+  color: rgb(var(--color-text-rgb) / 0.58);
   font-size: 14px;
   line-height: 20px;
   opacity: 0;

@@ -3,6 +3,8 @@ import Link from 'next/link'
 import { localizePath } from '../../lib/locale-routing'
 import type { PortfolioCaseContent } from '../../lib/portfolio-case-content'
 import PortfolioCaseStructuredData from '../PortfolioCaseStructuredData/PortfolioCaseStructuredData'
+import PortfolioCaseInquiryButton from '../PortfolioCaseInquiryButton/PortfolioCaseInquiryButton'
+import PortfolioCaseViewer from '../PortfolioCaseViewer/PortfolioCaseViewer'
 import styles from './PortfolioCasePage.module.css'
 
 export default function PortfolioCasePage({ content }: { content: PortfolioCaseContent }) {
@@ -29,7 +31,7 @@ export default function PortfolioCasePage({ content }: { content: PortfolioCaseC
             <p className={styles.heroDescription}>{content.description}</p>
             <div className={styles.heroLinks}>
               <Link className={styles.primaryLink} href={servicePath}>{content.relatedServiceLabel}</Link>
-              <a className={styles.secondaryLink} href="#contacts">{content.ctaAction}</a>
+              <PortfolioCaseInquiryButton className={styles.secondaryLink}>{content.ctaAction}</PortfolioCaseInquiryButton>
             </div>
           </div>
 
@@ -43,6 +45,10 @@ export default function PortfolioCasePage({ content }: { content: PortfolioCaseC
             />
           </figure>
         </section>
+
+        <div className={styles.viewer}>
+          <PortfolioCaseViewer locale={content.locale} project={content.slug} />
+        </div>
 
         <section className={styles.contentSection}>
           <div className={styles.details}>
@@ -62,7 +68,7 @@ export default function PortfolioCasePage({ content }: { content: PortfolioCaseC
           <h2 className={styles.ctaTitle}>{content.ctaTitle}</h2>
           <div>
             <p className={styles.ctaDescription}>{content.ctaDescription}</p>
-            <a className={styles.primaryLink} href="#contacts">{content.ctaAction}</a>
+            <PortfolioCaseInquiryButton className={styles.primaryLink}>{content.ctaAction}</PortfolioCaseInquiryButton>
           </div>
         </section>
       </div>

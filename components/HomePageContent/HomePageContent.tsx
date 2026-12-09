@@ -1,18 +1,39 @@
-'use client'
-
-import { useI18n } from '../../lib/i18n'
+import Link from 'next/link'
+import dynamic from 'next/dynamic'
+import { getLocaleTranslator } from '../../lib/i18n-messages'
+import { localizePath, type Locale } from '../../lib/locale-routing'
 import { asset, homeCapabilities, homeTechnologies, type CapabilityItem, type FeatureItem } from '../../lib/page-data'
-import CapabilitiesEssay from '../CapabilitiesEssay/CapabilitiesEssay'
-import CapabilityShowcase from '../CapabilityShowcase/CapabilityShowcase'
-import FeatureSlider from '../FeatureSlider/FeatureSlider'
 import MarketingHero from '../MarketingHero/MarketingHero'
 import PageSection from '../PageSection/PageSection'
 import SectionHeading from '../SectionHeading/SectionHeading'
 import TechnologyMarquee from '../TechnologyMarquee/TechnologyMarquee'
 import styles from '../MarketingPages/MarketingPages.module.css'
 
-export default function HomePageContent() {
-  const { locale, localize, t } = useI18n()
+const CapabilityShowcase = dynamic(() => import('../CapabilityShowcase/CapabilityShowcase'))
+const FeatureSlider = dynamic(() => import('../FeatureSlider/FeatureSlider'))
+const CapabilitiesEssay = dynamic(() => import('../CapabilitiesEssay/CapabilitiesEssay'))
+
+const homeServiceLinks = [
+  { path: '/services/web-development', labelKey: 'footer.webDevelopment' },
+  { path: '/services/crm-development', labelKey: 'footer.crmDevelopment' },
+  { path: '/services/mobile-app-development', labelKey: 'footer.mobileAppDevelopment' },
+  { path: '/services/web-application-development', labelKey: 'footer.webApplicationDevelopment' },
+  { path: '/services/business-automation', labelKey: 'footer.businessAutomation' },
+  { path: '/services/ecommerce-development', labelKey: 'footer.ecommerceDevelopment' },
+  { path: '/services/mvp-development', labelKey: 'footer.mvpDevelopment' },
+  { path: '/services/saas-development', labelKey: 'footer.saasDevelopment' },
+  { path: '/services/website-redesign', labelKey: 'footer.websiteRedesign' },
+  { path: '/services/website-maintenance', labelKey: 'footer.websiteMaintenance' },
+  { path: '/services/technical-seo', labelKey: 'footer.technicalSeo' },
+  { path: '/services/website-optimization', labelKey: 'footer.websiteOptimization' },
+] as const
+
+type HomePageContentProps = {
+  locale: Locale
+}
+
+export default function HomePageContent({ locale }: HomePageContentProps) {
+  const { localize, t } = getLocaleTranslator(locale)
 
   const homeSlides: FeatureItem[] = [
     {
@@ -266,9 +287,10 @@ export default function HomePageContent() {
   return (
     <main className={styles.main}>
       <MarketingHero
+        locale={locale}
         variant="home"
-        title={localize('Розробка сайтів і цифрових продуктів для бізнесу')}
-        description={localize('Full-stack розробник. Сайти, CRM-системи та мобільні застосунки для реальних бізнес-завдань')}
+        title={t('home.heroTitle')}
+        description={t('home.heroDescription')}
         actionLabel={localize('Переглянути роботи')}
         actionHref="/portfolio"
         image={asset(locale === 'en' ? 'vetscanct-dashboard-anna-14-uniform-en.png' : 'vetscanct-dashboard-anna-14-uniform.png')}
@@ -311,6 +333,17 @@ export default function HomePageContent() {
       </PageSection>
       <PageSection id="capabilities" className={styles.capabilitiesSection}>
         <CapabilitiesEssay />
+      </PageSection>
+      <PageSection className={styles.homeServicesSection}>
+        <SectionHeading title={t('home.servicesTitle')} description={t('home.servicesDescription')} />
+        <nav className={styles.homeServiceLinks} aria-label={t('home.servicesNavigation')}>
+          {homeServiceLinks.map(service => (
+            <Link className={styles.homeServiceLink} key={service.path} href={localizePath(locale, service.path)}>
+              <span>{t(service.labelKey)}</span>
+              <span aria-hidden="true">↗</span>
+            </Link>
+          ))}
+        </nav>
       </PageSection>
     </main>
   )

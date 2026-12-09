@@ -21,6 +21,7 @@ import {
   WebGLRenderer,
 } from 'three'
 import styles from './EarthGlobe.module.css'
+import { GlobePosterImage } from './GlobePoster'
 import { createProjectNetwork } from './projectNetwork'
 import { applyStoneMaterial, createStoneCanvas, createStoneTexture } from './stoneMaterial'
 
@@ -265,9 +266,7 @@ export default function EarthGlobe() {
 
     const compactNetwork = window.matchMedia('(max-width: 820px)').matches
     const useMobileLandTexture = window.matchMedia('(max-width: 820px) and (pointer: coarse)').matches
-    const projectNetwork = createProjectNetwork(EARTH_RADIUS, compactNetwork, ROTATION_SPEED)
-    projectNetwork.group.rotation.y = -0.2
-    axialGroup.add(projectNetwork.group)
+    let projectNetwork: ReturnType<typeof createProjectNetwork> | null = null
 
     const landMaterial = new MeshStandardMaterial({
       color: '#ffffff',
@@ -304,7 +303,27 @@ export default function EarthGlobe() {
     let landTexture: CanvasTexture | null = null
     let stoneTexture: CanvasTexture | null = null
     let disposed = false
+    let networkIdleCallback: number | null = null
+    let networkTimeout: number | null = null
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+    const initializeProjectNetwork = () => {
+      if (disposed || projectNetwork) return
+
+      projectNetwork = createProjectNetwork(EARTH_RADIUS, compactNetwork, ROTATION_SPEED)
+      projectNetwork.group.rotation.y = -0.2
+      axialGroup.add(projectNetwork.group)
+    }
+
+    const requestIdle = (window as unknown as {
+      requestIdleCallback?: (callback: () => void, options?: { timeout: number }) => number
+    }).requestIdleCallback
+
+    if (requestIdle) {
+      networkIdleCallback = requestIdle(initializeProjectNetwork, { timeout: 1800 })
+    } else {
+      networkTimeout = window.setTimeout(initializeProjectNetwork, 900)
+    }
 
     Promise.all([
       fetch(LAND_DATA).then((response) => {
@@ -364,8 +383,10 @@ export default function EarthGlobe() {
       earth.rotation.y -= elapsed * ROTATION_SPEED
       landSurface.rotation.y -= elapsed * ROTATION_SPEED
       gridGroup.rotation.y -= elapsed * ROTATION_SPEED
-      projectNetwork.group.rotation.y -= elapsed * ROTATION_SPEED
-      projectNetwork.update(elapsed)
+      if (projectNetwork) {
+        projectNetwork.group.rotation.y -= elapsed * ROTATION_SPEED
+        projectNetwork.update(elapsed)
+      }
       renderer.render(scene, camera)
       animationFrame = window.requestAnimationFrame(render)
     }
@@ -412,12 +433,16 @@ export default function EarthGlobe() {
     return () => {
       disposed = true
       stopAnimation()
+      if (networkIdleCallback !== null) window.cancelIdleCallback(networkIdleCallback)
+      if (networkTimeout !== null) window.clearTimeout(networkTimeout)
       canvas.removeEventListener('webglcontextlost', handleContextLost)
       document.removeEventListener('visibilitychange', handleVisibilityChange)
       intersectionObserver.disconnect()
       resizeObserver.disconnect()
-      axialGroup.remove(projectNetwork.group)
-      projectNetwork.dispose()
+      if (projectNetwork) {
+        axialGroup.remove(projectNetwork.group)
+        projectNetwork.dispose()
+      }
       disposeObject(axialGroup)
       gridMaterial.dispose()
       landTexture?.dispose()
@@ -429,11 +454,11 @@ export default function EarthGlobe() {
   }, [])
 
   return (
-    <div className={styles.globe} aria-label={t('globe.label')}>
+    <div className={styles.globe} role="img" aria-label={t('globe.label')}>
       <canvas ref={canvasRef} className={`${styles.canvas} ${webglAvailable === false ? styles.hiddenCanvas : ''}`} aria-hidden="true" />
       {webglAvailable === false ? (
-        <div className={styles.fallback} aria-hidden="true">
-          <span className={styles.fallbackLand} />
+        <div className={styles.posterFrame} aria-hidden="true">
+          <GlobePosterImage />
         </div>
       ) : null}
     </div>

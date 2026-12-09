@@ -29,11 +29,11 @@ export async function generateMetadata({ params }: LocalizedPageProps): Promise<
 }
 
 export default async function LocalizedHomePage({ params }: LocalizedPageProps) {
-  resolveLocale((await params).locale)
+  const locale = resolveLocale((await params).locale)
 
   return (
     <SiteShell>
-      <HomePageContent />
+      <HomePageContent locale={locale} />
     </SiteShell>
   )
 }

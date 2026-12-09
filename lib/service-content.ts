@@ -1,6 +1,29 @@
 import type { Locale } from './locale-routing'
+import { p1ServiceContent } from './service-content-p1'
+import { p2ServiceContent } from './service-content-p2'
 
-export type ServiceSlug = 'crm-development' | 'web-development' | 'mobile-app-development'
+export type CoreServiceSlug = 'crm-development' | 'web-development' | 'mobile-app-development'
+
+export type P1ServiceSlug = 'web-application-development' | 'business-automation' | 'ecommerce-development' | 'mvp-development'
+
+export type P2ServiceSlug = 'saas-development' | 'website-redesign' | 'website-maintenance' | 'technical-seo' | 'website-optimization'
+
+export type ServiceSlug = CoreServiceSlug | P1ServiceSlug | P2ServiceSlug
+
+export const serviceSlugs: readonly ServiceSlug[] = [
+  'crm-development',
+  'web-development',
+  'mobile-app-development',
+  'web-application-development',
+  'business-automation',
+  'ecommerce-development',
+  'mvp-development',
+  'saas-development',
+  'website-redesign',
+  'website-maintenance',
+  'technical-seo',
+  'website-optimization',
+]
 
 export type ServicePortfolioCategory = 'crm' | 'sites' | 'mobile'
 
@@ -9,7 +32,7 @@ type ServiceDetailItem = {
   description: string
 }
 
-type ServiceDetails = {
+export type ServiceDetails = {
   optionsTitle: string
   optionsDescription: string
   options: ServiceDetailItem[]
@@ -389,7 +412,7 @@ const extendedDetails: Record<Locale, Record<ExtendedServiceSlug, ServiceDetails
         { title: 'A customer app', description: 'Let customers book, order, view data, receive notifications, and return to the service from their phone.' },
         { title: 'An app for the team', description: 'Bring tasks, statuses, scanning, documents, or field operations into a mobile workflow for employees.' },
         { title: 'An MVP for idea validation', description: 'Launch the most important screens and actions to test the product with real users without unnecessary complexity.' },
-        { title: 'A full mobile product', description: 'Combine authentication, profiles, payments, synchronisation, push notifications, and other recurring user flows.' },
+        { title: 'A full mobile product', description: 'Combine authentication, profiles, payments, synchronization, push notifications, and other recurring user flows.' },
       ],
       includedTitle: 'What is included in mobile app development',
       includedDescription: 'We take the product from the idea and user flows through testing, store preparation, and access handover.',
@@ -397,9 +420,9 @@ const extendedDetails: Record<Locale, Record<ExtendedServiceSlug, ServiceDetails
         { title: 'Product analysis and MVP', description: 'We define the audience, core problem, first product version, and the criteria for evaluating the launch.' },
         { title: 'UX/UI design', description: 'We plan navigation, screens, states, errors, and interactions so the app is clear to use.' },
         { title: 'Mobile frontend development', description: 'We build the interface for iOS, Android, or both platforms around the agreed architecture.' },
-        { title: 'Backend and APIs', description: 'We connect authentication, profiles, data, synchronisation, and the server logic required by the product.' },
+        { title: 'Backend and APIs', description: 'We connect authentication, profiles, data, synchronization, and the server logic required by the product.' },
         { title: 'Integrations and notifications', description: 'When needed, we add CRM, payments, push notifications, scanning, media files, and external services.' },
-        { title: 'Device adaptation', description: 'We check screens, gestures, keyboard behaviour, different sizes, and supported device scenarios.' },
+        { title: 'Device adaptation', description: 'We check screens, gestures, keyboard behavior, different sizes, and supported device scenarios.' },
         { title: 'Testing', description: 'We test key flows, performance, data exchange, and error states before preparing the release.' },
         { title: 'Store preparation', description: 'We prepare the technical materials, access, and main steps for the App Store and Google Play within the agreed scope.' },
       ],
@@ -407,6 +430,7 @@ const extendedDetails: Record<Locale, Record<ExtendedServiceSlug, ServiceDetails
       technologyParagraphs: [
         'A mobile product needs to account for user habits, screen size, speed of interaction, and the situation in which someone opens the app. That is why one generic template cannot fit every idea.',
         'React Native or Expo may be used for cross-platform development, while selected flows may require native iOS or Android technologies. The backend, database, and APIs are chosen around the product needs.',
+        'For businesses comparing cross-platform app development services, React Native can share product logic between iOS and Android. It is also a practical basis for cross-platform mobile app development services when the product needs a common flow with a few native modules.',
         'This lets us start with the important flows and keep a technical foundation for new screens, roles, integrations, and future versions.',
       ],
       outcomesTitle: 'What you receive after the app is developed',
@@ -414,7 +438,7 @@ const extendedDetails: Record<Locale, Record<ExtendedServiceSlug, ServiceDetails
       outcomes: [
         { title: 'A ready mobile product', description: 'An app with agreed screens and flows that solves a specific user problem.' },
         { title: 'Support for the required platforms', description: 'iOS, Android, or a cross-platform approach based on the audience and project requirements.' },
-        { title: 'Authentication and data flows', description: 'Profiles, roles, synchronisation, APIs, and the other product functions agreed for the release.' },
+        { title: 'Authentication and data flows', description: 'Profiles, roles, synchronization, APIs, and the other product functions agreed for the release.' },
         { title: 'Integrations and notifications', description: 'Connected CRM, payments, push notifications, or external services within the agreed scope.' },
         { title: 'Store release preparation', description: 'Key flows checked and the main steps prepared for transferring the product to the stores.' },
         { title: 'Room for further development', description: 'A technical foundation for new features, screens, integrations, and future versions.' },
@@ -422,7 +446,7 @@ const extendedDetails: Record<Locale, Record<ExtendedServiceSlug, ServiceDetails
       developerTitle: 'Direct communication with the developer',
       developerParagraphs: [
         'You discuss the idea and technical decisions directly with the developer who designs the flows and builds the product. This reduces the gap between the original idea and the finished screen.',
-        'I explain what is needed for the first version, which features can wait, how synchronisation will work, and which constraints are important to consider early.',
+        'I explain what is needed for the first version, which features can wait, how synchronization will work, and which constraints are important to consider early.',
         'You can explore the related development services and learn more about my experience below.',
       ],
       relatedLinksTitle: 'Related services',
@@ -447,7 +471,7 @@ const extendedDetails: Record<Locale, Record<ExtendedServiceSlug, ServiceDetails
   },
 }
 
-const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
+const content: Record<Locale, Record<CoreServiceSlug, ServiceContent>> = {
   uk: {
     'crm-development': {
       slug: 'crm-development',
@@ -457,10 +481,10 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
     breadcrumbHome: 'Головна',
     breadcrumbCurrent: 'Розробка CRM-систем',
     eyebrow: 'CRM ДЛЯ БІЗНЕСУ',
-    title: 'Розробка CRM-систем під ваші бізнес-процеси',
-    description: 'Проєктую та розробляю CRM-системи, які об’єднують клієнтів, заявки, записи, оплати, ролі та звіти в одному робочому просторі.',
-    introTitle: 'CRM, яка працює за логікою вашої команди',
-    intro: 'Готова CRM не завжди відповідає тому, як насправді працює бізнес. Я розбираюся в процесах, проєктую зрозумілий інтерфейс і створюю систему під конкретні сценарії команди — від першої заявки до звіту та повторного контакту з клієнтом.',
+    title: 'Розробка CRM-систем на замовлення для бізнесу',
+    description: 'Розробляю CRM-системи на замовлення: клієнти, заявки, записи, оплати, ролі, звіти та інтеграції в одному робочому просторі.',
+    introTitle: 'CRM-система під ваші бізнес-процеси',
+    intro: 'Розробка CRM-системи на замовлення починається з розуміння того, як насправді працює бізнес. Я проєктую зрозумілий інтерфейс і створюю систему під конкретні сценарії команди — від першої заявки до звіту та повторного контакту з клієнтом.',
     introParagraphs: [
       'Готова CRM не завжди відповідає тому, як насправді працює бізнес. Я розбираюся в процесах, проєктую зрозумілий інтерфейс і створюю систему під конкретні сценарії команди — від першої заявки до звіту та повторного контакту з клієнтом.',
       'CRM допомагає не просто зберігати контакти. Вона показує, на якому етапі перебуває кожна заявка, хто відповідає за наступну дію, які дані вже зібрані та що потрібно зробити далі.',
@@ -496,6 +520,7 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       { title: 'VetScanCT', description: 'Клієнти, тварини, прийоми, оплати та ролі працівників ветеринарної клініки.', project: 'vetscanct' },
       { title: 'Auto Service CRM', description: 'Замовлення-наряди, механіки, запчастини, склад і виплати автосервісу.', project: 'auto-service-crm' },
       { title: 'Beauty Master CRM', description: 'Записи клієнтів, календар, нагадування, оплати та історія візитів.', project: 'beauty-master-crm' },
+      { title: 'Sport Base CRM', description: 'CRM для фітнес-залу, тренерів, клієнтів, планів тренувань і прогресу.', project: 'sport-base-crm' },
     ],
     faqTitle: 'Поширені запитання',
     faq: [
@@ -522,10 +547,10 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
     breadcrumbHome: 'Головна',
     breadcrumbCurrent: 'Розробка сайтів',
     eyebrow: 'РОЗРОБКА САЙТІВ ДЛЯ БІЗНЕСУ В УКРАЇНІ',
-    title: 'Розробка сайтів під ключ для бізнесу в Україні',
-    description: 'Створюю корпоративні сайти, лендинги та інтернет-магазини для бізнесу. Індивідуальний дизайн, розробка, інтеграції й запуск.',
-    introTitle: 'Сайт, який допомагає бізнесу отримувати заявки',
-    intro: 'Сайт — це не просто сторінка з інформацією про компанію. Це інструмент, за допомогою якого потенційний клієнт знайомиться з послугами, оцінює пропозицію та приймає рішення звернутися до бізнесу.',
+    title: 'Розробка сайтів під ключ',
+    description: 'Розробляю сайти під ключ для бізнесу: корпоративні сайти, лендинги та інтернет-магазини з індивідуальним дизайном, інтеграціями й запуском.',
+    introTitle: 'Розробка сайту, який допомагає бізнесу отримувати заявки',
+    intro: 'Розробка сайту під ключ починається не з шаблону, а з розуміння пропозиції, аудиторії та наступної дії для клієнта. Я створюю структуру, дизайн і функціональність, які допомагають бізнесу пояснити свою цінність та отримувати звернення.',
     introParagraphs: [
       'Сайт — це не просто сторінка з інформацією про компанію. Це інструмент, за допомогою якого потенційний клієнт знайомиться з послугами, оцінює пропозицію та приймає рішення звернутися до бізнесу.',
       'Під час розробки я враховую не лише зовнішній вигляд сайту, а й те, як користувач буде ним користуватися: де знайде потрібну інформацію, як перегляне послуги, залишить заявку або здійснить покупку.',
@@ -625,6 +650,12 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       { title: 'Сайт ветеринарного діагностичного центру', description: 'Структура послуг, ціни, відповіді на запитання та форма заявки для клієнтів діагностичного центру.', project: 'vetscanct-site' },
       { title: 'Сайт туристичної агенції', description: 'Преміальний сайт із готовими маршрутами та можливістю звернутися за індивідуальним підбором подорожі.', project: 'luxury-travel' },
       { title: 'Сайт міжнародної рекрутингової агенції', description: 'Цифрова презентація послуг агенції для кандидатів і компаній, які шукають спеціалістів.', project: 'idento' },
+      { title: 'Інтернет-магазин китайського чаю', description: 'Каталог китайського чаю, наборів та аксесуарів із шляхом до покупки.', project: 'polehenko-vibe' },
+      { title: 'Сайт бренду оливкової олії', description: 'Презентація бренду, продукції та виробничої історії для міжнародної аудиторії.', project: 'olive-oil' },
+      { title: 'Сайт для дитячих свят', description: 'Тематики свят, аніматори, галерея та форма заявки для батьків.', project: 'childrens-party' },
+      { title: 'Сайт фабрики модульних будинків', description: 'Модульні будинки, курортні комплекси та рішення під ключ.', project: 'modular-house' },
+      { title: 'Сайт натуральної косметики', description: 'Каталог продуктів, презентація бренду та контент про догляд.', project: 'diamant' },
+      { title: 'Сайт продуктового агентства', description: 'Презентація послуг зі стратегії, розвитку та масштабування цифрових продуктів.', project: 'boostify' },
     ],
     faqTitle: 'Поширені запитання про розробку сайтів',
     faq: [
@@ -632,6 +663,8 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       { question: 'Який сайт можна розробити під ключ?', answer: 'Корпоративний сайт, лендинг, каталог, презентаційний сайт бренду або складнішу вебплатформу — залежно від задачі та сценаріїв користувачів.' },
       { question: 'Немає готового технічного завдання — це проблема?', answer: 'Ні. Можна почати з ідеї, опису бізнесу та бажаного результату. Разом сформуємо структуру сторінок, перелік функцій і зрозумілий план робіт.' },
       { question: 'Чи можна розробити інтернет-магазин?', answer: 'Так. Можна спроєктувати каталог, картки товарів, фільтри, кошик, оформлення замовлення, оплату та інтеграції, які потрібні саме вашому бізнесу.' },
+      { question: 'Чи можна замовити сайт у Києві?', answer: 'Так. Я працюю з бізнесом у Києві та по всій Україні віддалено: узгоджуємо задачу, етапи, обсяг і передачу доступів онлайн.' },
+      { question: 'Що входить у створення сайтів на замовлення?', answer: 'Структура, UX/UI, адаптивна розробка, потрібні інтеграції, базова SEO-підготовка, тестування та запуск у погодженому обсязі.' },
       { question: 'Чи допоможете зі структурою та контентом?', answer: 'Так. На старті визначаємо аудиторію, пропозицію, сторінки та логіку подачі інформації. Це допомагає не перетворити сайт на набір випадкових блоків.' },
       { question: 'Чи буде сайт адаптивним?', answer: 'Так, інтерфейс проєктується для різних розмірів екрана, а ключові сценарії перевіряються на мобільних і desktop-пристроях.' },
       { question: 'Чи можна підключити форму або CRM?', answer: 'Так, сайт можна поєднати з CRM, email, Telegram, платіжними сервісами та іншими системами, якщо це відповідає задачі.' },
@@ -655,10 +688,10 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       breadcrumbHome: 'Головна',
       breadcrumbCurrent: 'Розробка мобільних застосунків',
       eyebrow: 'МОБІЛЬНІ ЗАСТОСУНКИ ДЛЯ БІЗНЕСУ',
-      title: 'Розробка мобільних застосунків для iOS та Android',
-      description: 'Створюю мобільні застосунки для бізнесу — від ідеї та MVP до стабільного продукту з авторизацією, API, push-сповіщеннями та аналітикою.',
-      introTitle: 'Мобільний продукт, яким зручно користуватися щодня',
-      intro: 'Мобільний застосунок має вирішувати конкретну задачу користувача, а не просто бути ще однією іконкою на екрані. Я допомагаю структурувати ідею, спроєктувати ключові сценарії та реалізувати застосунок, який можна розвивати разом із бізнесом.',
+      title: 'Розробка мобільних застосунків на замовлення для iOS та Android',
+      description: 'Розробляю мобільні застосунки на замовлення для бізнесу — від ідеї та MVP до стабільного продукту з авторизацією, API, push-сповіщеннями й аналітикою.',
+      introTitle: 'Розробка мобільного застосунку під задачу бізнесу',
+      intro: 'Розробка мобільного застосунку починається з конкретної задачі користувача, а не з переліку екранів. Допомагаю структурувати ідею, спроєктувати ключові сценарії та реалізувати застосунок, який можна розвивати разом із бізнесом.',
       introParagraphs: [
         'Мобільний застосунок має вирішувати конкретну задачу користувача, а не просто бути ще однією іконкою на екрані. Я допомагаю структурувати ідею, спроєктувати ключові сценарії та реалізувати застосунок, який можна розвивати разом із бізнесом.',
         'Користувач відкриває застосунок, коли хоче швидко виконати дію: записатися, зробити замовлення, перевірити дані, отримати повідомлення або працювати з сервісом у дорозі.',
@@ -700,6 +733,7 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       faq: [
         { question: 'Для яких платформ можна створити застосунок?', answer: 'Для iOS, Android або обох платформ. Варіант розробки визначаємо за аудиторією, функціями, бюджетом і планом розвитку продукту.' },
         { question: 'Чи можна почати з MVP?', answer: 'Так. Спочатку виділяємо найважливіші сценарії, запускаємо першу версію та перевіряємо продукт на реальних користувачах.' },
+        { question: 'Чи можна замовити мобільний додаток, якщо є лише ідея?', answer: 'Так. Починаємо з задачі, аудиторії та головного сценарію, а потім визначаємо першу версію мобільного продукту.' },
         { question: 'Чи можна підключити власний backend або CRM?', answer: 'Так, мобільний застосунок можна синхронізувати з API, CRM, особистим кабінетом, платежами та іншими сервісами.' },
         { question: 'Чи допоможете з публікацією в App Store і Google Play?', answer: 'Так, підготую продукт до публікації, перевірю технічні вимоги та допоможу пройти необхідні кроки релізу.' },
         { question: 'Чим відрізняються iOS, Android і кросплатформна розробка?', answer: 'Вибір залежить від аудиторії, функцій, бюджету та плану розвитку. Після аналізу задачі можна визначити, який підхід буде практичним для першої версії.' },
@@ -723,10 +757,10 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
     breadcrumbHome: 'Главная',
     breadcrumbCurrent: 'Разработка CRM-систем',
     eyebrow: 'CRM ДЛЯ БИЗНЕСА',
-    title: 'Разработка CRM-систем под ваши бизнес-процессы',
-    description: 'Проектирую и разрабатываю CRM-системы, которые объединяют клиентов, заявки, записи, оплаты, роли и отчёты в одном рабочем пространстве.',
-    introTitle: 'CRM, которая работает по логике вашей команды',
-    intro: 'Готовая CRM не всегда подходит под то, как действительно работает бизнес. Я разбираюсь в процессах, проектирую понятный интерфейс и создаю систему под конкретные сценарии команды — от первой заявки до отчёта и повторного контакта с клиентом.',
+    title: 'Разработка CRM-систем на заказ для бизнеса',
+    description: 'Разрабатываю CRM-системы на заказ: клиенты, заявки, записи, оплаты, роли, отчёты и интеграции в одном рабочем пространстве.',
+    introTitle: 'CRM-система под ваши бизнес-процессы',
+    intro: 'Разработка CRM-системы на заказ начинается с понимания того, как действительно работает бизнес. Я проектирую понятный интерфейс и создаю систему под конкретные сценарии команды — от первой заявки до отчёта и повторного контакта с клиентом.',
     introParagraphs: [
       'Готовая CRM не всегда подходит под то, как действительно работает бизнес. Я разбираюсь в процессах, проектирую понятный интерфейс и создаю систему под конкретные сценарии команды — от первой заявки до отчёта и повторного контакта с клиентом.',
       'CRM нужна не только для хранения контактов. Она показывает, на каком этапе находится каждая заявка, кто отвечает за следующее действие, какие данные уже собраны и что нужно сделать дальше.',
@@ -762,6 +796,7 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       { title: 'VetScanCT', description: 'Клиенты, животные, приёмы, оплаты и роли сотрудников ветеринарной клиники.', project: 'vetscanct' },
       { title: 'Auto Service CRM', description: 'Заказ-наряды, механики, запчасти, склад и выплаты автосервиса.', project: 'auto-service-crm' },
       { title: 'Beauty Master CRM', description: 'Записи клиентов, календарь, напоминания, оплаты и история визитов.', project: 'beauty-master-crm' },
+      { title: 'Sport Base CRM', description: 'CRM для фитнес-зала, тренеров, клиентов, планов тренировок и прогресса.', project: 'sport-base-crm' },
     ],
     faqTitle: 'Частые вопросы',
     faq: [
@@ -788,10 +823,10 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
     breadcrumbHome: 'Главная',
     breadcrumbCurrent: 'Разработка сайтов',
     eyebrow: 'РАЗРАБОТКА САЙТОВ ДЛЯ БИЗНЕСА В УКРАИНЕ',
-    title: 'Разработка сайтов под ключ для бизнеса в Украине',
-    description: 'Создаю корпоративные сайты, лендинги и интернет-магазины для бизнеса. Индивидуальный дизайн, разработка, интеграции и запуск.',
-    introTitle: 'Сайт, который помогает бизнесу получать заявки',
-    intro: 'Сайт — это не просто страница с информацией о компании. Это инструмент, с помощью которого потенциальный клиент знакомится с услугами, оценивает предложение и принимает решение обратиться в бизнес.',
+    title: 'Разработка сайтов под ключ',
+    description: 'Разрабатываю сайты под ключ для бизнеса: корпоративные сайты, лендинги и интернет-магазины с индивидуальным дизайном, интеграциями и запуском.',
+    introTitle: 'Разработка сайта, который помогает бизнесу получать заявки',
+    intro: 'Разработка сайта под ключ начинается не с шаблона, а с понимания предложения, аудитории и следующего действия для клиента. Я создаю структуру, дизайн и функциональность, которые помогают бизнесу объяснить свою ценность и получать обращения.',
     introParagraphs: [
       'Сайт — это не просто страница с информацией о компании. Это инструмент, с помощью которого потенциальный клиент знакомится с услугами, оценивает предложение и принимает решение обратиться в бизнес.',
       'Во время разработки я учитываю не только внешний вид сайта, но и то, как пользователь будет им пользоваться: где найдёт нужную информацию, как посмотрит услуги, оставит заявку или оформит покупку.',
@@ -891,6 +926,12 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       { title: 'Сайт ветеринарного диагностического центра', description: 'Структура услуг, цены, ответы на вопросы и форма заявки для клиентов диагностического центра.', project: 'vetscanct-site' },
       { title: 'Сайт туристического агентства', description: 'Премиальный сайт с готовыми маршрутами и возможностью обратиться за индивидуальным подбором путешествия.', project: 'luxury-travel' },
       { title: 'Сайт международного рекрутингового агентства', description: 'Цифровая презентация услуг агентства для кандидатов и компаний, которые ищут специалистов.', project: 'idento' },
+      { title: 'Интернет-магазин китайского чая', description: 'Каталог китайского чая, наборов и аксессуаров с понятным путём к покупке.', project: 'polehenko-vibe' },
+      { title: 'Сайт бренда оливкового масла', description: 'Презентация бренда, продукции и производственной истории для международной аудитории.', project: 'olive-oil' },
+      { title: 'Сайт для детских праздников', description: 'Тематики праздников, аниматоры, галерея и форма заявки для родителей.', project: 'childrens-party' },
+      { title: 'Сайт фабрики модульных домов', description: 'Модульные дома, курортные комплексы и решения под ключ.', project: 'modular-house' },
+      { title: 'Сайт натуральной косметики', description: 'Каталог продуктов, презентация бренда и контент об уходе.', project: 'diamant' },
+      { title: 'Сайт продуктового агентства', description: 'Презентация услуг по стратегии, развитию и масштабированию цифровых продуктов.', project: 'boostify' },
     ],
     faqTitle: 'Частые вопросы о разработке сайтов',
     faq: [
@@ -921,10 +962,10 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       breadcrumbHome: 'Главная',
       breadcrumbCurrent: 'Разработка мобильных приложений',
       eyebrow: 'МОБИЛЬНЫЕ ПРИЛОЖЕНИЯ ДЛЯ БИЗНЕСА',
-      title: 'Разработка мобильных приложений для iOS и Android',
-      description: 'Создаю мобильные приложения для бизнеса — от идеи и MVP до стабильного продукта с авторизацией, API, push-уведомлениями и аналитикой.',
-      introTitle: 'Мобильный продукт, которым удобно пользоваться каждый день',
-      intro: 'Мобильное приложение должно решать конкретную задачу пользователя, а не просто быть ещё одной иконкой на экране. Я помогаю структурировать идею, спроектировать ключевые сценарии и реализовать приложение, которое можно развивать вместе с бизнесом.',
+      title: 'Разработка мобильных приложений на заказ для iOS и Android',
+      description: 'Разрабатываю мобильные приложения на заказ для бизнеса — от идеи и MVP до стабильного продукта с авторизацией, API, push-уведомлениями и аналитикой.',
+      introTitle: 'Разработка мобильного приложения под задачу бизнеса',
+      intro: 'Разработка мобильного приложения начинается с конкретной задачи пользователя, а не со списка экранов. Помогаю структурировать идею, спроектировать ключевые сценарии и реализовать приложение, которое можно развивать вместе с бизнесом.',
       introParagraphs: [
         'Мобильное приложение должно решать конкретную задачу пользователя, а не просто быть ещё одной иконкой на экране. Я помогаю структурировать идею, спроектировать ключевые сценарии и реализовать приложение, которое можно развивать вместе с бизнесом.',
         'Пользователь открывает приложение, когда хочет быстро выполнить действие: записаться, сделать заказ, проверить данные, получить уведомление или работать с сервисом в дороге.',
@@ -989,10 +1030,10 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
     breadcrumbHome: 'Home',
     breadcrumbCurrent: 'CRM development',
     eyebrow: 'CRM FOR BUSINESS',
-    title: 'Custom CRM development for your business processes',
-    description: 'I design and develop CRM systems that bring customers, leads, appointments, payments, roles, and reporting into one workspace.',
-    introTitle: 'A CRM built around how your team works',
-    intro: 'Off-the-shelf CRM does not always match the way a business actually operates. I map the processes, design a clear interface, and build a system around the team’s real scenarios — from the first lead to reporting and the next customer conversation.',
+    title: 'Custom CRM Development Services for Business Processes',
+    description: 'I provide custom CRM development services that bring customers, leads, appointments, payments, roles, and reporting into one workspace.',
+    introTitle: 'Custom CRM development around your workflows',
+    intro: 'Custom CRM development starts with understanding how the business actually works. I map the processes, design a clear interface, and build a system around the team’s real scenarios — from the first lead to reporting and the next customer conversation.',
     introParagraphs: [
       'Off-the-shelf CRM does not always match the way a business actually operates. I map the processes, design a clear interface, and build a system around the team’s real scenarios — from the first lead to reporting and the next customer conversation.',
       'A CRM is not only a place to store contacts. It should show where each lead stands, who owns the next action, which information is already available, and what the team needs to do next.',
@@ -1028,6 +1069,7 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       { title: 'VetScanCT', description: 'Clients, animals, appointments, payments, and staff roles for a veterinary clinic.', project: 'vetscanct' },
       { title: 'Auto Service CRM', description: 'Work orders, mechanics, parts, inventory, and payouts for an auto service.', project: 'auto-service-crm' },
       { title: 'Beauty Master CRM', description: 'Client bookings, calendar, reminders, payments, and visit history.', project: 'beauty-master-crm' },
+      { title: 'Sport Base CRM', description: 'A CRM for a fitness club, trainers, clients, training plans, and progress.', project: 'sport-base-crm' },
     ],
     faqTitle: 'Frequently asked questions',
     faq: [
@@ -1054,13 +1096,13 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
     breadcrumbHome: 'Home',
     breadcrumbCurrent: 'Website development',
     eyebrow: 'GLOBAL WEB DEVELOPMENT',
-    title: 'Custom Website and Web Application Development Worldwide',
-    description: 'I create corporate websites, landing pages, online stores, and web applications for businesses worldwide. Custom design, development, integrations, and launch support.',
-    introTitle: 'A website that helps your business generate enquiries',
-    intro: 'A website is not just a page with information about a company. It is a tool that helps a potential client understand your services, evaluate the offer, and decide whether to contact the business.',
+    title: 'Custom Website Development Services',
+    description: 'Custom website development services for businesses worldwide: corporate websites, landing pages, online stores, integrations, and launch support.',
+    introTitle: 'Custom website development that supports enquiries',
+    intro: 'Custom website development starts with the business offer, audience, and action a visitor should take. I create the structure, design, and functionality that help a business explain its value and generate enquiries.',
     introParagraphs: [
       'A website is not just a page with information about a company. It is a tool that helps a potential client understand your services, evaluate the offer, and decide whether to contact the business.',
-      'During development, I consider more than the visual appearance. I think through how people will use the website: where they will find the right information, explore services, send an enquiry, or complete a purchase.',
+      'During development, I consider more than the visual appearance. I think through how people will use the website: where they will find the right information, explore services, send an inquiry, or complete a purchase.',
       'That is why the work starts with understanding the business problem and then moves into structure, design, and engineering.',
     ],
     details: {
@@ -1069,7 +1111,7 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       options: [
         { title: 'A corporate website', description: 'Presents the company, services, team, and experience so a potential client can understand the offer and know how to get in touch.' },
         { title: 'A landing page', description: 'A focused one-page website for a specific service, product, campaign, or launch where the structure leads to one main action.' },
-        { title: 'An online store', description: 'A product catalogue with product pages, filters, a cart, checkout, payments, and the integrations your business needs.' },
+        { title: 'An online store', description: 'A product catalog with product pages, filters, a cart, checkout, payments, and the integrations your business needs.' },
         { title: 'A web application or client portal', description: 'A solution for authentication, user data, orders, documents, roles, internal workflows, and online actions.' },
       ],
       includedTitle: 'What is included in end-to-end website development',
@@ -1081,7 +1123,7 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
         { title: 'Backend and database', description: 'When needed, we add server logic, data storage, authentication, roles, and other product functionality.' },
         { title: 'Admin panel', description: 'If the project requires it, we create a practical place to manage pages, products, enquiries, users, or other data.' },
         { title: 'Integrations and automation', description: 'We connect CRM, forms, email, Telegram, payments, external APIs, and the data flows between services.' },
-        { title: 'Responsive behaviour', description: 'We check that pages, navigation, forms, and key actions remain clear and usable across screen sizes.' },
+        { title: 'Responsive behavior', description: 'We check that pages, navigation, forms, and key actions remain clear and usable across screen sizes.' },
         { title: 'SEO preparation', description: 'We build a logical page structure, headings, metadata, indexing basics, and a technical foundation for future search work.' },
         { title: 'Testing and launch', description: 'We test key flows, responsiveness, forms, and integrations, then deploy the website to the agreed domain and hosting.' },
       ],
@@ -1096,7 +1138,7 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       outcomes: [
         { title: 'A ready business website', description: 'A public digital product that explains your offer and helps the client take the next step.' },
         { title: 'A responsive interface', description: 'Pages that people can use comfortably on a phone, tablet, or computer.' },
-        { title: 'Functionality and integrations', description: 'The agreed forms, portals, catalogues, payments, CRM, or other connected services.' },
+        { title: 'Functionality and integrations', description: 'The agreed forms, portals, catalogs, payments, CRM, or other connected services.' },
         { title: 'A technical SEO foundation', description: 'Structure, metadata, and technical settings that can support future search visibility work.' },
         { title: 'Control over the website', description: 'Agreed access to the website, domain, hosting, and connected services after launch.' },
         { title: 'Room for further development', description: 'A foundation for new pages, features, integrations, and future stages of work.' },
@@ -1129,7 +1171,7 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
     problemsTitle: 'What a well-designed website solves',
     problems: [
       { title: 'Clients struggle to understand your offer', description: 'We explain the service or product through clear structure, copy, examples, and a logical user journey.' },
-      { title: 'The website does not turn visitors into clients', description: 'We plan calls to action, forms, contact paths, and other scenarios that move people from browsing to an enquiry or purchase.' },
+      { title: 'The website does not turn visitors into clients', description: 'We plan calls to action, forms, contact paths, and other scenarios that move people from browsing to an inquiry or purchase.' },
       { title: 'The website is difficult to manage and grow', description: 'We create a clear technical foundation so content, leads, integrations, and new features do not depend on improvised manual work.' },
     ],
     capabilitiesTitle: 'Core website capabilities',
@@ -1154,15 +1196,21 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
     casesTitle: 'Examples of developed websites',
     casesDescription: 'See how different business goals are solved through website structure, design, engineering, and thoughtful user journeys.',
     cases: [
-      { title: 'Veterinary diagnostic centre website', description: 'A service structure, pricing, answers to common questions, and an enquiry form for diagnostic centre clients.', project: 'vetscanct-site' },
+      { title: 'Veterinary diagnostic center website', description: 'A service structure, pricing, answers to common questions, and an inquiry form for diagnostic center clients.', project: 'vetscanct-site' },
       { title: 'Travel agency website', description: 'A premium website with ready-made routes and a way to request an individually selected trip.', project: 'luxury-travel' },
       { title: 'International recruitment agency website', description: 'A digital presentation of recruitment services for candidates and companies looking for specialists.', project: 'idento' },
+      { title: 'Chinese tea online store', description: 'A catalog of Chinese tea, sets, and accessories with a clear path to purchase.', project: 'polehenko-vibe' },
+      { title: 'Olive oil brand website', description: 'A presentation of the brand, products, and production story for an international audience.', project: 'olive-oil' },
+      { title: 'Children’s party website', description: 'Party themes, entertainers, a gallery, and an inquiry form for parents.', project: 'childrens-party' },
+      { title: 'Modular house factory website', description: 'Modular homes, resort complexes, and end-to-end solutions.', project: 'modular-house' },
+      { title: 'Natural cosmetics website', description: 'A product catalog, brand presentation, and educational care content.', project: 'diamant' },
+      { title: 'Product agency website', description: 'A presentation of strategy, product development, and digital scaling services.', project: 'boostify' },
     ],
     faqTitle: 'Frequently asked questions about website development',
     faq: [
-      { question: 'What kind of website can you build?', answer: 'A corporate website, landing page, catalogue, product presentation site, or a more complex web platform, depending on the goals and user scenarios.' },
+      { question: 'What kind of website can you build?', answer: 'A corporate website, landing page, catalog, product presentation site, or a more complex web platform, depending on the goals and user scenarios.' },
       { question: 'I do not have a finished technical specification. Is that a problem?', answer: 'No. We can start with the idea, the business context, and the desired result. Together we will shape the page structure, feature list, and a clear work plan.' },
-      { question: 'Can you build an online store?', answer: 'Yes. We can plan a catalogue, product pages, filters, cart, checkout, payments, and the integrations your business needs.' },
+      { question: 'Can you build an online store?', answer: 'Yes. We can plan a catalog, product pages, filters, cart, checkout, payments, and the integrations your business needs.' },
       { question: 'Can you help with structure and content?', answer: 'Yes. We define the audience, offer, pages, and information flow at the start. This keeps the website from becoming a collection of disconnected blocks.' },
       { question: 'Will the website be responsive?', answer: 'Yes. The interface is designed for different screen sizes, and key user scenarios are checked on mobile and desktop devices.' },
       { question: 'Can the website connect to a form or CRM?', answer: 'Yes. A website can connect to a CRM, email, Telegram, payment services, and other systems when that supports the business goal.' },
@@ -1187,10 +1235,10 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       breadcrumbHome: 'Home',
       breadcrumbCurrent: 'Mobile app development',
       eyebrow: 'MOBILE APPS FOR BUSINESS',
-      title: 'Mobile app development for iOS and Android',
-      description: 'I build mobile apps for businesses — from an idea and MVP to a stable product with authentication, APIs, push notifications, and analytics.',
-      introTitle: 'A mobile product people can use every day',
-      intro: 'A mobile app should solve a clear user problem instead of becoming another icon on a screen. I help structure the idea, design the key flows, and build an app that can grow with the business.',
+      title: 'Custom Mobile App Development Services',
+      description: 'Custom mobile app development services for businesses: iOS, Android, cross-platform products, APIs, push notifications, and launch preparation.',
+      introTitle: 'Mobile app development around a clear business problem',
+      intro: 'Custom mobile app development starts with a clear user problem instead of a list of screens. I help structure the idea, design the key flows, and build an app that can grow with the business.',
       introParagraphs: [
         'A mobile app should solve a clear user problem instead of becoming another icon on a screen. I help structure the idea, design the key flows, and build an app that can grow with the business.',
         'People open an app when they want to complete an action quickly: book, order, check information, receive an update, or use a service while away from a desk.',
@@ -1200,7 +1248,7 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       problemsTitle: 'What a mobile app can solve',
       problems: [
         { title: 'Customers find it hard to return to the service', description: 'We create a fast mobile flow for repeat actions, bookings, orders, or work with a personal account.' },
-        { title: 'Processes stop outside the office', description: 'We bring the right functions to the phone: data, statuses, notifications, scanning, and synchronisation.' },
+        { title: 'Processes stop outside the office', description: 'We bring the right functions to the phone: data, statuses, notifications, scanning, and synchronization.' },
         { title: 'The idea needs validation without unnecessary cost', description: 'We define an MVP, launch the most important flows, and keep a technical foundation for future versions.' },
       ],
       capabilitiesTitle: 'What the app can include',
@@ -1208,7 +1256,7 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
         'Apps for iOS and Android',
         'MVPs, prototyping, and product development',
         'Authentication, profiles, and user roles',
-        'APIs, data synchronisation, and offline workflows',
+        'APIs, data synchronization, and offline workflows',
         'Push notifications, scanning, and media files',
         'Analytics, testing, and store release preparation',
       ],
@@ -1232,7 +1280,7 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
       faq: [
         { question: 'Which platforms can you build for?', answer: 'iOS, Android, or both. The right approach depends on the audience, features, budget, and product roadmap.' },
         { question: 'Can we start with an MVP?', answer: 'Yes. We identify the most important flows, launch the first version, and validate the product with real users.' },
-        { question: 'Can the app connect to our backend or CRM?', answer: 'Yes. A mobile app can synchronise with an API, CRM, personal account, payment service, and other systems.' },
+        { question: 'Can the app connect to our backend or CRM?', answer: 'Yes. A mobile app can synchronize with an API, CRM, personal account, payment service, and other systems.' },
         { question: 'Can you help publish to the App Store and Google Play?', answer: 'Yes. I prepare the product for release, check the technical requirements, and help complete the necessary launch steps.' },
         { question: 'What is the difference between iOS, Android, and cross-platform development?', answer: 'The choice depends on the audience, features, budget, and product roadmap. After reviewing the task, we can choose a practical approach for the first release.' },
         { question: 'Can you add payments and push notifications?', answer: 'Yes, when they support the product flows. Integrations are defined around the requirements, platforms, and capabilities of the external services.' },
@@ -1249,7 +1297,9 @@ const content: Record<Locale, Record<ServiceSlug, ServiceContent>> = {
 }
 
 export function getServiceContent(locale: Locale, slug: ServiceSlug): ServiceContent {
-  const service = content[locale][slug]
+  const service = content[locale][slug as CoreServiceSlug]
+    ?? p1ServiceContent[locale][slug as P1ServiceSlug]
+    ?? p2ServiceContent[locale][slug as P2ServiceSlug]
 
   if (!service) {
     throw new Error(`Unknown service: ${slug}`)

@@ -7,6 +7,11 @@
   gap: 8px;
   flex: 0 0 auto;
 }
+
+.categoryTabsSingle {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .categoryTabIndicator {
   position: absolute;
   z-index: 0;

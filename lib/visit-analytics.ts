@@ -5,12 +5,11 @@ import { redisCommand } from './redis'
 export const allowedPages = new Set(['home', 'portfolio', 'about'])
 
 const analyticsEventsKey = 'person-site:analytics:events'
-const ownerEventsKey = 'person-site:analytics:owner-events'
 const botEventsKey = 'person-site:analytics:bot-events'
 const analyticsRetentionSeconds = 60 * 60 * 24 * 90
 const maxStoredEvents = 2000
 
-type VisitKind = 'human' | 'owner' | 'bot'
+type VisitKind = 'human' | 'bot'
 type DeviceType = 'mobile' | 'tablet' | 'desktop'
 
 export type VisitClientPayload = {
@@ -241,48 +240,8 @@ export function createVisitEvent({
 }
 
 export async function recordVisitEvent(event: VisitEvent, kind: VisitKind) {
-  const key = kind === 'bot' ? botEventsKey : kind === 'owner' ? ownerEventsKey : analyticsEventsKey
+  const key = kind === 'bot' ? botEventsKey : analyticsEventsKey
   await redisCommand(['LPUSH', key, JSON.stringify(event)])
   await redisCommand(['LTRIM', key, '0', String(maxStoredEvents - 1)])
   await redisCommand(['EXPIRE', key, String(analyticsRetentionSeconds)])
-}
-
-function parseEvents(value: unknown) {
-  if (!Array.isArray(value)) {
-    return []
-  }
-
-  return value.flatMap(item => {
-    if (typeof item !== 'string') {
-      return []
-    }
-
-    try {
-      return [JSON.parse(item) as VisitEvent]
-    } catch {
-      return []
-    }
-  })
-}
-
-export async function getAnalyticsSnapshot() {
-  const [rawHumanEvents, rawOwnerEvents, rawBotEvents, homeCount, portfolioCount, aboutCount] = await Promise.all([
-    redisCommand(['LRANGE', analyticsEventsKey, '0', '199']),
-    redisCommand(['LRANGE', ownerEventsKey, '0', '199']),
-    redisCommand(['LRANGE', botEventsKey, '0', '49']),
-    redisCommand(['GET', 'person-site:human-count:home']),
-    redisCommand(['GET', 'person-site:human-count:portfolio']),
-    redisCommand(['GET', 'person-site:human-count:about']),
-  ])
-
-  return {
-    pageCounts: {
-      home: Number(homeCount) || 0,
-      portfolio: Number(portfolioCount) || 0,
-      about: Number(aboutCount) || 0,
-    },
-    humanEvents: parseEvents(rawHumanEvents),
-    ownerEvents: parseEvents(rawOwnerEvents),
-    botEvents: parseEvents(rawBotEvents),
-  }
 }

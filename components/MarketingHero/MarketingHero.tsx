@@ -1,19 +1,12 @@
-'use client'
-
 import Image from 'next/image'
 import Link from 'next/link'
-import dynamic from 'next/dynamic'
 import { Fragment, type CSSProperties, type ReactNode } from 'react'
-import { useI18n } from '../../lib/i18n'
-import { localizePath } from '../../lib/locale-routing'
+import { localizePath, type Locale } from '../../lib/locale-routing'
+import DeferredEarthGlobe from '../EarthGlobe/DeferredEarthGlobe'
 import styles from './MarketingHero.module.css'
 
-const EarthGlobe = dynamic(() => import('../EarthGlobe/EarthGlobe'), {
-  ssr: false,
-  loading: () => <span className={styles.globePlaceholder} aria-hidden="true" />,
-})
-
 type MarketingHeroProps = {
+  locale: Locale
   eyebrow?: string
   title: string
   description: string
@@ -30,6 +23,7 @@ type MarketingHeroProps = {
 }
 
 export default function MarketingHero({
+  locale,
   eyebrow,
   title,
   description,
@@ -44,18 +38,19 @@ export default function MarketingHero({
   compact = false,
   variant = 'default',
 }: MarketingHeroProps) {
-  const { locale, t } = useI18n()
   const words = title.split(' ')
   const isFounderRock = rightImage?.includes('hero-founder-transparent')
-  const resolvedActionLabel = actionLabel === undefined ? t('common.getStartedFree') : actionLabel
+  const heroImageSizes = variant === 'home'
+    ? '(max-width: 424px) 280px, (max-width: 760px) 360px, min(58vw, 988px)'
+    : 'min(100vw, 1000px)'
 
   return (
     <section className={`${styles.hero} ${compact ? styles.compact : ''} ${variant === 'home' ? styles.homeHero : ''} ${variant === 'portfolio' ? styles.portfolioHero : ''}`}>
       <div className={styles.backgroundGlow} aria-hidden="true" />
-      {showEarthGlobe ? <div className={styles.globeFrame}><EarthGlobe /></div> : null}
-      {leftImage ? <div className={`${styles.rockFrame} ${styles.leftRock}`}><Image className={styles.rock} src={leftImage} alt="" fill sizes="42vw" priority /></div> : null}
-      {rightImage ? <div className={`${styles.rockFrame} ${styles.rightRock} ${isFounderRock ? styles.founderRock : ''}`}><Image className={styles.rock} src={rightImage} alt="" fill sizes="42vw" priority /></div> : null}
-      {image ? <div className={styles.heroImageFrame}><Image className={styles.heroImage} src={image} alt={imageAlt} fill sizes="min(100vw, 1000px)" priority /></div> : null}
+      {showEarthGlobe ? <div className={styles.globeFrame}><DeferredEarthGlobe /></div> : null}
+      {leftImage ? <div className={`${styles.rockFrame} ${styles.leftRock}`}><Image className={styles.rock} src={leftImage} alt="" fill sizes="42vw" /></div> : null}
+      {rightImage ? <div className={`${styles.rockFrame} ${styles.rightRock} ${isFounderRock ? styles.founderRock : ''}`}><Image className={styles.rock} src={rightImage} alt="" fill sizes="42vw" /></div> : null}
+      {image ? <div className={styles.heroImageFrame}><Image className={styles.heroImage} src={image} alt={imageAlt} fill sizes={heroImageSizes} priority fetchPriority="high" /></div> : null}
 
       <div className={styles.content}>
         {eyebrow ? <span className={styles.eyebrow}>{eyebrow}</span> : null}
@@ -74,9 +69,9 @@ export default function MarketingHero({
           ))}
         </h1>
         <p className={styles.description}>{description}</p>
-        {resolvedActionLabel ? (
+        {actionLabel ? (
           <Link className={styles.action} href={actionHref.startsWith('/') ? localizePath(locale, actionHref) : actionHref}>
-            <span className={styles.actionLabel}>{resolvedActionLabel}</span>
+            <span className={styles.actionLabel}>{actionLabel}</span>
           </Link>
         ) : null}
         {children}

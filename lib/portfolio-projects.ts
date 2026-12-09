@@ -36,6 +36,7 @@ export function createPortfolioProjects(locale: Locale, t: Translate): FeatureIt
       imageWidth: 1400,
       imageHeight: 10198,
       category: 'sites',
+      portfolioProject: 'polehenko-vibe',
       imageAlt: t('portfolio.projectTeaAlt'),
     },
     {

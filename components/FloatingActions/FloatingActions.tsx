@@ -12,12 +12,26 @@ export default function FloatingActions() {
   const [showScrollButton, setShowScrollButton] = useState(false)
 
   useEffect(() => {
-    const handleScroll = () => setShowScrollButton(window.scrollY > 240)
+    let frameId: number | null = null
 
-    handleScroll()
+    const updateScrollButtonState = () => {
+      frameId = null
+      const nextVisible = window.scrollY > 240
+      setShowScrollButton(currentVisible => currentVisible === nextVisible ? currentVisible : nextVisible)
+    }
+
+    const handleScroll = () => {
+      if (frameId !== null) return
+      frameId = window.requestAnimationFrame(updateScrollButtonState)
+    }
+
+    updateScrollButtonState()
     window.addEventListener('scroll', handleScroll, { passive: true })
 
-    return () => window.removeEventListener('scroll', handleScroll)
+    return () => {
+      window.removeEventListener('scroll', handleScroll)
+      if (frameId !== null) window.cancelAnimationFrame(frameId)
+    }
   }, [])
 
   const scrollToTop = () => {

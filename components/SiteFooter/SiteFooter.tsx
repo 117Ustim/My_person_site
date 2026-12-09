@@ -36,6 +36,16 @@ const serviceLinks = [
   { path: '/services/web-development', labelKey: 'footer.webDevelopment' },
   { path: '/services/crm-development', labelKey: 'footer.crmDevelopment' },
   { path: '/services/mobile-app-development', labelKey: 'footer.mobileAppDevelopment' },
+  { path: '/services/web-application-development', labelKey: 'footer.webApplicationDevelopment' },
+  { path: '/services/business-automation', labelKey: 'footer.businessAutomation' },
+  { path: '/services/ecommerce-development', labelKey: 'footer.ecommerceDevelopment' },
+  { path: '/services/mvp-development', labelKey: 'footer.mvpDevelopment' },
+  { path: '/services/saas-development', labelKey: 'footer.saasDevelopment' },
+  { path: '/services/website-redesign', labelKey: 'footer.websiteRedesign' },
+  { path: '/services/website-maintenance', labelKey: 'footer.websiteMaintenance' },
+  { path: '/services/technical-seo', labelKey: 'footer.technicalSeo' },
+  { path: '/services/website-optimization', labelKey: 'footer.websiteOptimization' },
+  { path: '/insights', labelKey: 'footer.insights' },
 ] as const
 
 export default function SiteFooter() {
@@ -85,11 +95,11 @@ export default function SiteFooter() {
                 className={styles.contactLink}
                 type="button"
                 onClick={handleCopyEmail}
-                aria-label={t('footer.copyEmail')}
                 title={t('footer.copyEmail')}
               >
                 <span className={styles.contactLinkLabel}>{t('footer.email')}</span>
                 <span>{emailAddress}</span>
+                <span className={styles.visuallyHidden}>{t('footer.copyEmail')}</span>
                 {isEmailCopied ? (
                   <span
                     className={styles.copyStatus}
@@ -128,18 +138,6 @@ export default function SiteFooter() {
                 <span>{t('footer.whatsapp')}</span>
               </a>
             </div>
-            <nav className={styles.serviceNavigation} aria-labelledby="footer-services-title">
-              <p id="footer-services-title" className={styles.serviceNavigationTitle}>{t('footer.services')}</p>
-              <ul className={styles.serviceNavigationList}>
-                {serviceLinks.map(service => (
-                  <li key={service.path}>
-                    <Link className={styles.serviceNavigationLink} href={localizePath(locale, service.path)}>
-                      {t(service.labelKey)}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </nav>
           </div>
           <div className={styles.badges}>
             {badges.map(badge => {
@@ -160,6 +158,19 @@ export default function SiteFooter() {
         </div>
 
         <FooterProcess />
+
+        <nav className={styles.serviceNavigation} aria-labelledby="footer-services-title">
+          <p id="footer-services-title" className={styles.serviceNavigationTitle}>{t('footer.services')}</p>
+          <ul className={styles.serviceNavigationList}>
+            {serviceLinks.map(service => (
+              <li key={service.path}>
+                <Link className={styles.serviceNavigationLink} href={localizePath(locale, service.path)}>
+                  {t(service.labelKey)}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </div>
 
       <div className={styles.footerBottom}>

@@ -14,6 +14,7 @@ import styles from './PortfolioCarousel.module.css'
 
 export default function PortfolioCarousel({
   projects,
+  mediaOnly = false,
   categoryOptions,
   heading,
   actionLabel,
@@ -389,12 +390,12 @@ export default function PortfolioCarousel({
   return (
     <section
       ref={carouselRef}
-      className={styles.carousel}
+      className={`${styles.carousel} ${mediaOnly ? styles.carouselMediaOnly : ''}`}
       aria-label={heading}
       tabIndex={0}
       onKeyDown={handleKeyDown}
     >
-      <div className={styles.imageFrame}>
+      <div className={`${styles.imageFrame} ${mediaOnly ? styles.imageFrameMediaOnly : ''}`}>
         <div className={styles.content}>
           <div className={styles.projectCopy}>
             <div className={styles.projectTopAction}>
@@ -463,16 +464,18 @@ export default function PortfolioCarousel({
         </div>
 
         <div className={styles.mediaColumn}>
-          <PortfolioCategoryTabs
-            categoryOptions={categoryOptions}
-            activeCategory={activeCategory}
-            heading={heading}
-            categoryTabsRef={categoryTabsRef}
-            categoryTabRefs={categoryTabRefs}
-            selectCategory={selectCategory}
-            handleTabPointerMove={handleTabPointerMove}
-            resetTabPointer={resetTabPointer}
-          />
+          {!mediaOnly ? (
+            <PortfolioCategoryTabs
+              categoryOptions={categoryOptions}
+              activeCategory={activeCategory}
+              heading={heading}
+              categoryTabsRef={categoryTabsRef}
+              categoryTabRefs={categoryTabRefs}
+              selectCategory={selectCategory}
+              handleTabPointerMove={handleTabPointerMove}
+              resetTabPointer={resetTabPointer}
+            />
+          ) : null}
 
           <div
             className={styles.mainMediaFrame}
@@ -489,7 +492,20 @@ export default function PortfolioCarousel({
               }
             }}
           >
-          <span className={styles.mediaFullscreenHint} aria-hidden="true">⛶</span>
+          {!mediaOnly ? <span className={styles.mediaFullscreenHint} aria-hidden="true">⛶</span> : null}
+          {mediaOnly && activeProject.liveUrl ? (
+            <a
+              className={`${styles.liveSiteAction} ${styles.mediaOnlyLiveSiteAction}`}
+              href={activeProject.liveUrl}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={activeProject.category === 'mobile' ? appStoreLabel : liveSiteLabel}
+              data-tooltip={activeProject.category === 'mobile' ? appStoreLabel : liveSiteLabel}
+              onClick={event => event.stopPropagation()}
+            >
+              <ExternalLink size={18} strokeWidth={1.8} aria-hidden="true" />
+            </a>
+          ) : null}
           <div
             ref={mediaViewportRef}
             className={`${styles.mediaViewport} ${activeProject.scrollable ? styles.scrollableViewport : ''}`}
@@ -561,18 +577,20 @@ export default function PortfolioCarousel({
           </div>
         </div>
 
-        <PortfolioPreviewRail
-          projects={categoryProjects}
-          activeIndex={activeIndex}
-          heading={heading}
-          selectProjectLabel={selectProjectLabel}
-          previewRailRef={previewRailRef}
-          previewRailAtEnd={previewRailAtEnd}
-          previewRailScrollable={previewRailScrollable}
-          changeProject={changeProject}
-          handlePreviewRailScroll={handlePreviewRailScroll}
-          handlePreviewRailWheel={handlePreviewRailWheel}
-        />
+        {!mediaOnly ? (
+          <PortfolioPreviewRail
+            projects={categoryProjects}
+            activeIndex={activeIndex}
+            heading={heading}
+            selectProjectLabel={selectProjectLabel}
+            previewRailRef={previewRailRef}
+            previewRailAtEnd={previewRailAtEnd}
+            previewRailScrollable={previewRailScrollable}
+            changeProject={changeProject}
+            handlePreviewRailScroll={handlePreviewRailScroll}
+            handlePreviewRailWheel={handlePreviewRailWheel}
+          />
+        ) : null}
       </div>
 
       <button className={`${styles.action} ${styles.mobileAction}`} type="button" onClick={openInquiry}>
@@ -601,7 +619,9 @@ export default function PortfolioCarousel({
         closeProjectDetails={closeProjectDetails}
       />
 
-      <PortfolioControls heading={heading} previousLabel={previousLabel} nextLabel={nextLabel} move={move} />
+      {!mediaOnly && categoryProjects.length > 1 ? (
+        <PortfolioControls heading={heading} previousLabel={previousLabel} nextLabel={nextLabel} move={move} />
+      ) : null}
     </section>
   )
 }

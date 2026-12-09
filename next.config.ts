@@ -1,5 +1,7 @@
 import type { NextConfig } from 'next'
 
+const isVercelPreview = process.env.VERCEL_ENV === 'preview'
+
 const securityHeaders = [
   {
     key: 'Content-Security-Policy-Report-Only',
@@ -30,6 +32,9 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   distDir: process.env.NEXT_DIST_DIR ?? '.next',
   poweredByHeader: false,
+  env: {
+    NEXT_PUBLIC_VERCEL_ENV: process.env.VERCEL_ENV ?? 'development',
+  },
   images: {
     minimumCacheTTL: 31536000,
     qualities: [60, 65, 70, 75],
@@ -38,7 +43,15 @@ const nextConfig: NextConfig = {
     return [
       {
         source: '/:path*',
-        headers: securityHeaders,
+        headers: isVercelPreview
+          ? [
+              ...securityHeaders,
+              {
+                key: 'X-Robots-Tag',
+                value: 'noindex, nofollow, noarchive',
+              },
+            ]
+          : securityHeaders,
       },
       {
         source: '/site-assets/assets/:path*',

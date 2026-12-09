@@ -31,7 +31,12 @@ export function PortfolioCategoryTabs({
   resetTabPointer,
 }: CategoryTabsProps) {
   return (
-    <div ref={categoryTabsRef} className={styles.categoryTabs} role="tablist" aria-label={heading}>
+    <div
+      ref={categoryTabsRef}
+      className={`${styles.categoryTabs} ${categoryOptions.length === 1 ? styles.categoryTabsSingle : ''}`}
+      role="tablist"
+      aria-label={heading}
+    >
       <span className={styles.categoryTabIndicator} aria-hidden="true" />
       {categoryOptions.map(option => (
         <button

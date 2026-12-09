@@ -1,19 +1,22 @@
-'use client'
-
-import { useI18n } from '../../lib/i18n'
+import { getLocaleTranslator } from '../../lib/i18n-messages'
+import type { Locale } from '../../lib/locale-routing'
 import { createPortfolioProjects, preparePortfolioProjects } from '../../lib/portfolio-projects'
 import MarketingHero from '../MarketingHero/MarketingHero'
 import PortfolioCarousel from '../PortfolioCarousel/PortfolioCarousel'
 import PortfolioCta from '../PortfolioCta/PortfolioCta'
 import styles from '../MarketingPages/MarketingPages.module.css'
 
-export default function PortfolioPageContent() {
-  const { locale, t } = useI18n()
+type PortfolioPageContentProps = {
+  locale: Locale
+}
+
+export default function PortfolioPageContent({ locale }: PortfolioPageContentProps) {
+  const { t } = getLocaleTranslator(locale)
   const projects = preparePortfolioProjects(createPortfolioProjects(locale, t))
 
   return (
     <main className={styles.main}>
-      <MarketingHero compact variant="portfolio" eyebrow={t('portfolio.eyebrow')} title={t('portfolio.title')} description={t('portfolio.description')} actionLabel="" />
+      <MarketingHero locale={locale} compact variant="portfolio" eyebrow={t('portfolio.eyebrow')} title={t('portfolio.title')} description={t('portfolio.description')} actionLabel="" />
       <PortfolioCarousel
         projects={projects}
         heading={t('portfolio.sectionTitle')}

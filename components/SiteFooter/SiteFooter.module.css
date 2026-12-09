@@ -160,7 +160,9 @@
 }
 
 .serviceNavigation {
-  margin-top: 32px;
+  grid-column: 1 / -1;
+  width: 100%;
+  margin-top: 0;
 }
 
 .serviceNavigationTitle {
@@ -170,8 +172,9 @@
 }
 
 .serviceNavigationList {
-  display: grid;
-  gap: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -244,6 +247,18 @@
   height: 14px;
   gap: 2px;
   transform: translateY(-1px);
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 @media (max-width: 900px) {

@@ -1,6 +1,25 @@
+import { generatedPortfolioCaseContent } from './portfolio-case-generated'
 import type { Locale } from './locale-routing'
 
-export const portfolioCaseSlugs = ['vetscanct', 'auto-service-crm'] as const
+export const portfolioCaseSlugs = [
+  'polehenko-vibe',
+  'luxury-travel',
+  'vetscanct-site',
+  'olive-oil',
+  'childrens-party',
+  'modular-house',
+  'idento',
+  'diamant',
+  'boostify',
+  'vetscanct',
+  'beauty-master-crm',
+  'sport-base-crm',
+  'auto-service-crm',
+  'medscanner',
+  'sports-crm',
+  'air-scanner',
+  'swipeshot',
+] as const
 
 export type PortfolioCaseSlug = (typeof portfolioCaseSlugs)[number]
 
@@ -42,7 +61,7 @@ const visuals = {
   },
 } as const
 
-const content: Record<Locale, Record<PortfolioCaseSlug, PortfolioCaseContent>> = {
+const content = {
   uk: {
     vetscanct: {
       ...visuals.vetscanct,
@@ -114,6 +133,7 @@ const content: Record<Locale, Record<PortfolioCaseSlug, PortfolioCaseContent>> =
       ctaDescription: 'Розкажіть, як команда працює зараз. Разом визначимо ролі, дані та ключові етапи процесу.',
       ctaAction: 'Обговорити CRM-проєкт',
     },
+    ...generatedPortfolioCaseContent.uk,
   },
   ru: {
     vetscanct: {
@@ -186,6 +206,7 @@ const content: Record<Locale, Record<PortfolioCaseSlug, PortfolioCaseContent>> =
       ctaDescription: 'Расскажите, как команда работает сейчас. Вместе определим роли, данные и ключевые этапы процесса.',
       ctaAction: 'Обсудить CRM-проект',
     },
+    ...generatedPortfolioCaseContent.ru,
   },
   en: {
     vetscanct: {
@@ -206,7 +227,7 @@ const content: Record<Locale, Record<PortfolioCaseSlug, PortfolioCaseContent>> =
         'VetScanCT CRM brings a veterinary clinic’s daily operations into one interface: clients, animals, appointments, payments, and employee access.',
         'The clinic needed one CRM system to manage clients, animals, appointments, and payments. One owner can have several animals, while each patient record stores the breed, age, vaccinations, diagnoses, prescribed treatment, visit history, and documents.',
         'A receptionist or authorised employee creates an appointment, selects the date, time, doctor, and service, and keeps all appointments visible in a calendar with available time slots.',
-        'After the visit, an employee records the payment, clients receive SMS notifications, and the partner section tracks referred clients and contractual relationships with organisations.',
+        'After the visit, an employee records the payment, clients receive SMS notifications, and the partner section tracks referred clients and contractual relationships with organizations.',
         'The director monitors the clinic through reports and manages employee access rights. The CRM brings owner and animal data, visit history, schedules, payments, and partner accruals into one workspace.',
       ],
       highlightsTitle: 'What was built',
@@ -258,8 +279,9 @@ const content: Record<Locale, Record<PortfolioCaseSlug, PortfolioCaseContent>> =
       ctaDescription: 'Tell me how the team works today. We will define the roles, data, and key workflow stages.',
       ctaAction: 'Discuss a CRM project',
     },
+    ...generatedPortfolioCaseContent.en,
   },
-}
+} as Record<Locale, Record<PortfolioCaseSlug, PortfolioCaseContent>>
 
 export function isPortfolioCaseSlug(value: string): value is PortfolioCaseSlug {
   return portfolioCaseSlugs.includes(value as PortfolioCaseSlug)
