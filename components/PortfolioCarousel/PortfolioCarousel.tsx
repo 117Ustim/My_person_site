@@ -39,7 +39,7 @@ export default function PortfolioCarousel({
   projectDetailsFallbacks,
 }: PortfolioCarouselProps) {
   const { openInquiry } = useProjectInquiry()
-  const [activeCategory, setActiveCategory] = useState<PortfolioCategory>('sites')
+  const [activeCategory, setActiveCategory] = useState<PortfolioCategory>(() => categoryOptions[0]?.id ?? 'sites')
   const [activeIndex, setActiveIndex] = useState(0)
   const [scrollProgress, setScrollProgress] = useState(0)
   const [previewRailAtEnd, setPreviewRailAtEnd] = useState(false)

@@ -19,6 +19,13 @@ export default function PortfolioCaseViewer({ locale, project }: PortfolioCaseVi
     return null
   }
 
+  const projectCategory = projects[0].category ?? 'sites'
+  const categoryLabels = {
+    sites: t('portfolio.categorySites'),
+    crm: t('portfolio.categoryCrm'),
+    mobile: t('portfolio.categoryMobile'),
+  }
+
   return (
     <PortfolioCarousel
       projects={projects}
@@ -61,7 +68,7 @@ export default function PortfolioCaseViewer({ locale, project }: PortfolioCaseVi
           result: t('portfolio.projectDetailsFallbackMobileResult'),
         },
       }}
-      categoryOptions={[{ id: 'sites', label: t('portfolio.categorySites') }]}
+      categoryOptions={[{ id: projectCategory, label: categoryLabels[projectCategory] }]}
     />
   )
 }
