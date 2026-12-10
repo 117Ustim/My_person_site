@@ -1,6 +1,8 @@
 # Session state
 
-- 2026-12-10 — Исправлен мобильный экран «Вибрані проєкти» на главной: причина была в отдельном `FeatureSlider`, который не использовал исправленный `PortfolioCarousel` и продолжал отправлять desktop/mobile изображения через `/_next/image`. В обеих ветках `FeatureSlider` включён `unoptimized`, поэтому домашний CRM-слайдер отдаёт исходные локальные файлы напрямую. `npx tsc --noEmit --incremental false`, `npm run build` (134 маршрута) и `git diff --check` прошли. GitHub и production deploy — следующий шаг.
+- 2026-12-10 — Коммит `dc81001` (`fix: bypass image optimizer on home slider`) отправлен в GitHub и опубликован в production. Vercel deployment `dpl_Bc3BrUnttzJM87XVAEaaQech4EBt` получил `READY`, alias `https://117m.com.ua`. Финальный mobile smoke-check главной: после выбора `Auto Service` `currentSrc` — прямой `/assets/portfolio/auto-service-crm-promo-uk.png`, HTTP 200, `naturalWidth=1600`, image loading failures — 0.
+
+- 2026-12-10 — Исправлен мобильный экран «Вибрані проєкти» на главной: причина была в отдельном `FeatureSlider`, который не использовал исправленный `PortfolioCarousel` и продолжал отправлять desktop/mobile изображения через `/_next/image`. В обеих ветках `FeatureSlider` включён `unoptimized`, поэтому домашний CRM-слайдер отдаёт исходные локальные файлы напрямую. `npx tsc --noEmit --incremental false`, `npm run build` (134 маршрута) и `git diff --check` прошли; GitHub и production deployment зафиксированы записью выше.
 
 - 2026-12-10 — Коммит `f457cef` (`fix: add mobile fallbacks for portfolio images`) отправлен в GitHub `origin/main`. В production вручную не деплоилось; после автоматической публикации нужно повторить mobile smoke-check на iPhone Safari и Chrome.
 
