@@ -158,6 +158,11 @@
   background: var(--color-surface-3);
 }
 
+.scrollableImagePicture {
+  display: block;
+  width: 100%;
+}
+
 .scrollableImagePlaceholder {
   position: absolute;
   inset: 0;

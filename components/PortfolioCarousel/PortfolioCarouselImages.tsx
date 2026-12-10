@@ -1,11 +1,10 @@
 'use client'
 
-import Image, { getImageProps } from 'next/image'
+import { getImageProps } from 'next/image'
 import { useEffect, useRef, useState, type RefObject } from 'react'
 import type { PortfolioImageSection } from '../../lib/page-data'
 import baseStyles from './PortfolioCarousel.module.css'
 import navigationStyles from './PortfolioCarouselNavigation.module.css'
-import { portfolioBlurDataUrl } from './PortfolioCarousel.utils'
 
 const styles = { ...baseStyles, ...navigationStyles }
 
@@ -19,6 +18,7 @@ type LazyPortfolioImageProps = {
 export function LazyPortfolioImage({ section, alt, sizes, rootRef }: LazyPortfolioImageProps) {
   const slotRef = useRef<HTMLDivElement>(null)
   const [isReady, setIsReady] = useState(false)
+  const fallbackSrc = section.src.replace(/\.webp$/i, '.jpg')
 
   useEffect(() => {
     const slot = slotRef.current
@@ -50,19 +50,18 @@ export function LazyPortfolioImage({ section, alt, sizes, rootRef }: LazyPortfol
       style={{ aspectRatio: `${section.width} / ${section.height}` }}
     >
       {isReady ? (
-        <Image
-          className={styles.scrollableImage}
-          src={section.src}
-          alt={alt}
-          width={section.width}
-          height={section.height}
-          unoptimized
-          loading="lazy"
-          placeholder="blur"
-          blurDataURL={portfolioBlurDataUrl}
-          quality={70}
-          sizes={sizes}
-        />
+        <picture className={styles.scrollableImagePicture}>
+          <source media="(min-width: 761px)" type="image/webp" srcSet={section.src} sizes={sizes} />
+          <img
+            className={styles.scrollableImage}
+            src={fallbackSrc}
+            alt={alt}
+            width={section.width}
+            height={section.height}
+            loading="eager"
+            decoding="async"
+          />
+        </picture>
       ) : (
         <span className={styles.scrollableImagePlaceholder} aria-hidden="true" />
       )}
