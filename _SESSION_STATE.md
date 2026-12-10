@@ -1,5 +1,7 @@
 # Session state
 
+- 2026-12-10 — Исправлен мобильный экран «Вибрані проєкти» на главной: причина была в отдельном `FeatureSlider`, который не использовал исправленный `PortfolioCarousel` и продолжал отправлять desktop/mobile изображения через `/_next/image`. В обеих ветках `FeatureSlider` включён `unoptimized`, поэтому домашний CRM-слайдер отдаёт исходные локальные файлы напрямую. `npx tsc --noEmit --incremental false`, `npm run build` (134 маршрута) и `git diff --check` прошли. GitHub и production deploy — следующий шаг.
+
 - 2026-12-10 — Коммит `f457cef` (`fix: add mobile fallbacks for portfolio images`) отправлен в GitHub `origin/main`. В production вручную не деплоилось; после автоматической публикации нужно повторить mobile smoke-check на iPhone Safari и Chrome.
 
 - 2026-12-10 — Исправлен центральный viewer portfolio на мобильных браузерах: для длинных изображений добавлен native `<picture>`, desktop получает WebP, а viewport до 760 px — JPEG fallback, поэтому iOS Safari и Chrome больше не выбирают проблемные WebP-фрагменты. Убрана вложенная native lazy-загрузка: после IntersectionObserver изображение загружается напрямую. Сгенерированы JPEG fallback для всех 108 центральных WebP-фрагментов (23,57 МБ суммарно против 7,84 МБ WebP). `npx tsc --noEmit --incremental false`, `npm run build` (134 маршрута) и `git diff --check` прошли. Изменения зафиксированы в коммите `f457cef`.

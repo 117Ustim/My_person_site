@@ -198,7 +198,7 @@ export default function FeatureSlider({ items, label, title, description, revers
       <div className={`${styles.visual} ${items[activeIndex].frameTone === 'coral' ? styles.coralVisual : ''}`}>
         {items.map((item, index) => (
           <div className={`${styles.slide} ${index === activeIndex ? styles.activeSlide : ''}`} key={`${item.title}-${item.image}`} aria-hidden={index !== activeIndex}>
-            <Image className={`${item.imageFit === 'contain' ? styles.containImage : ''} ${item.imagePosition === 'top' ? styles.topImage : ''}`} src={item.image} alt={item.imageAlt} fill sizes="(max-width: 820px) 100vw, 58vw" />
+            <Image className={`${item.imageFit === 'contain' ? styles.containImage : ''} ${item.imagePosition === 'top' ? styles.topImage : ''}`} src={item.image} alt={item.imageAlt} fill unoptimized sizes="(max-width: 820px) 100vw, 58vw" />
             {item.portfolioProject || item.showPortfolioCard ? (
               <Link
                 className={styles.portfolioCard}
@@ -263,6 +263,7 @@ export default function FeatureSlider({ items, label, title, description, revers
                   src={item.image}
                   alt={item.imageAlt}
                   fill
+                  unoptimized
                   sizes="(max-width: 820px) calc(100vw - 48px), 100vw"
                 />
                 {item.portfolioProject || item.showPortfolioCard ? (
