@@ -1,6 +1,5 @@
 import Link from 'next/link'
 import { localizePath } from '../../lib/locale-routing'
-import { isPortfolioCaseSlug } from '../../lib/portfolio-case-content'
 import type { ServiceContent } from '../../lib/service-content'
 import ServiceStructuredData from '../ServiceStructuredData/ServiceStructuredData'
 import ServiceInquiryButton from '../ServiceInquiryButton/ServiceInquiryButton'
@@ -12,7 +11,6 @@ type ServicePageProps = {
 
 export default function ServicePage({ content }: ServicePageProps) {
   const homePath = localizePath(content.locale, '/')
-  const portfolioPath = localizePath(content.locale, '/portfolio')
 
   return (
     <main className={styles.page} lang={content.locale}>
@@ -162,9 +160,7 @@ export default function ServicePage({ content }: ServicePageProps) {
                 <p className={styles.caseDescription}>{project.description}</p>
                 <Link
                   className={styles.caseLink}
-                  href={isPortfolioCaseSlug(project.project)
-                    ? localizePath(content.locale, `/portfolio/${project.project}`)
-                    : `${portfolioPath}?category=${content.portfolioCategory}&project=${encodeURIComponent(project.project)}`}
+                  href={localizePath(content.locale, `/portfolio/${project.project}`)}
                 >
                   {content.locale === 'uk' ? 'Відкрити кейс →' : content.locale === 'ru' ? 'Открыть кейс →' : 'Open case →'}
                 </Link>
