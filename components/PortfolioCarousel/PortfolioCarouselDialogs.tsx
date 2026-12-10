@@ -132,6 +132,7 @@ export function PortfolioDialogs({
                   alt={activeProject.imageAlt}
                   width={activeProject.imageWidth ?? 1640}
                   height={activeProject.imageHeight ?? 5037}
+                  unoptimized
                   loading="eager"
                   placeholder="blur"
                   blurDataURL={portfolioBlurDataUrl}
@@ -179,6 +180,7 @@ export function PortfolioDialogs({
                   src={activeProjectPreview}
                   alt={activeProject.imageAlt}
                   fill
+                  unoptimized
                   sizes="(max-width: 980px) calc(100vw - 72px), 600px"
                   quality={75}
                 />

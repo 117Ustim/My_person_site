@@ -40,6 +40,7 @@ export default function PortfolioCasePage({ content }: { content: PortfolioCaseC
               src={content.heroImage}
               alt={content.imageAlt}
               fill
+              unoptimized
               priority
               sizes="(max-width: 900px) 100vw, 50vw"
             />

@@ -56,6 +56,7 @@ export function LazyPortfolioImage({ section, alt, sizes, rootRef }: LazyPortfol
           alt={alt}
           width={section.width}
           height={section.height}
+          unoptimized
           loading="lazy"
           placeholder="blur"
           blurDataURL={portfolioBlurDataUrl}
@@ -82,6 +83,7 @@ export function ResponsivePreviewImage({ desktopSrc, mobileSrc, className, sizes
     alt: '',
     width: 800,
     height: 540,
+    unoptimized: true,
     loading: 'lazy',
     quality: 60,
     sizes,
@@ -92,6 +94,7 @@ export function ResponsivePreviewImage({ desktopSrc, mobileSrc, className, sizes
         alt: '',
         width: 800,
         height: 540,
+        unoptimized: true,
         loading: 'lazy',
         quality: 60,
         sizes: '34vw',

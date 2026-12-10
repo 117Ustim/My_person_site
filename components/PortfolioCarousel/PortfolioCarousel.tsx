@@ -533,6 +533,7 @@ export default function PortfolioCarousel({
                 alt={activeProject.imageAlt}
                 width={activeProject.imageWidth ?? 1640}
                 height={activeProject.imageHeight ?? 5037}
+                unoptimized
                 loading="lazy"
                 placeholder="blur"
                 blurDataURL={portfolioBlurDataUrl}
@@ -546,6 +547,7 @@ export default function PortfolioCarousel({
                 src={activeProject.image}
                 alt={activeProject.imageAlt}
                 fill
+                unoptimized
                 loading="lazy"
                 placeholder="blur"
                 blurDataURL={portfolioBlurDataUrl}

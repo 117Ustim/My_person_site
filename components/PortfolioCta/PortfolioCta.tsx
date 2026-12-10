@@ -164,6 +164,7 @@ export default function PortfolioCta() {
                         alt={project.imageAlt}
                         width={project.width}
                         height={project.height}
+                        unoptimized
                         className={`${styles.projectImageAsset} ${project.title === 'VetScanCT' ? styles.projectImageAssetVet : ''}`}
                         loading="lazy"
                         quality={65}
