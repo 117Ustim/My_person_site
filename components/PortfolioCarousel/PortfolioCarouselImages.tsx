@@ -88,22 +88,9 @@ export function ResponsivePreviewImage({ desktopSrc, mobileSrc, className, sizes
     quality: 60,
     sizes,
   })
-  const mobileImage = mobileSrc
-    ? getImageProps({
-        src: mobileSrc,
-        alt: '',
-        width: 800,
-        height: 540,
-        unoptimized: true,
-        loading: 'lazy',
-        quality: 60,
-        sizes: '34vw',
-      })
-    : null
-
   return (
     <picture className={styles.previewPicture}>
-      {mobileImage ? <source media="(max-width: 760px)" srcSet={mobileImage.props.srcSet} sizes="34vw" /> : null}
+      {mobileSrc ? <source media="(max-width: 760px)" srcSet={mobileSrc} sizes="34vw" /> : null}
       <img {...desktopImage.props} className={className} />
     </picture>
   )
