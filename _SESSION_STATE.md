@@ -1915,3 +1915,12 @@
 - Local Playwright: mobile/desktop без ошибок и overflow; initial script transfer 306/323 КБ, после взаимодействия 321/339 КБ; GTM отсутствует в initial HTML и появляется только после клика; canvas глобуса — 1.
 - Слайдеры переключаются на 390 и 1440 px, интерактивные табы работают, page/console errors отсутствуют.
 - Performance pass сохранён в GitHub коммитом `75e765e` и опубликован в Vercel production deployment `dpl_HNnnbdtAvXM2oaUfj7pF47NAExyW`; alias `https://117m.com.ua` отвечает `200` на mobile/desktop smoke.
+
+## 2026-12-16 — Третий performance pass без изменения глобуса
+- Форма заявки вынесена из общего клиентского бандла в `components/ProjectInquiry/ProjectInquiryModal.tsx` и подключается через `next/dynamic` только после открытия модального окна. Закрытая форма отсутствует в initial HTML и не загружает примерно 14,9 КБ JS до действия пользователя; визуальная разметка, валидация, API-доставка, аналитические события, фокус и Escape закрытие сохранены.
+- Для `BrandLogo` добавлены точные `sizes` для двух изображений логотипа (`96px` и `145px`), чтобы браузер выбирал небольшой responsive-ресурс вместо загрузки крупного исходника для маленького элемента. Внешний вид не менялся.
+- Файлы и логика `components/EarthGlobe/*`, `DeferredEarthGlobe` и poster глобуса не изменялись.
+- `npx tsc --noEmit --incremental false`, `npm run build` (134 маршрута) и `git diff --check` прошли успешно. Build показывает 135 КБ First Load JS для главной и 110 КБ для сервисных страниц; модальный чанк собран отдельно.
+- Local Playwright production smoke на 390/1440 px: HTTP 200, console/page errors — 0, horizontal overflow — 0, canvas глобуса — 1; service page на mobile также без overflow. До открытия формы модальный чанк не загружается, после CTA форма открывается и закрывается корректно.
+- SSR-проверка подтверждает `sizes="96px"`/`sizes="145px"` в HTML и отсутствие закрытого текста модального окна в исходной странице. Локальный production-сервер остановлен после проверки.
+- Изменения пока не закоммичены, не отправлены в GitHub и не опубликованы в production; PageSpeed нужно перезапустить после отдельного согласования публикации. Глобус оставлен полностью без изменений.

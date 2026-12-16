@@ -9,8 +9,8 @@ type BrandLogoProps = {
 export default function BrandLogo({ className, 'aria-label': ariaLabel }: BrandLogoProps) {
   return (
     <span className={`${styles.logo} ${className ?? ''}`} role="img" aria-label={ariaLabel}>
-      <Image className={styles.auMark} src="/assets/au-logo-transparent.png" alt="" width={737} height={438} />
-      <Image className={styles.studioWordmark} src="/assets/studio-logo-transparent.png" alt="" width={941} height={249} />
+      <Image className={styles.auMark} src="/assets/au-logo-transparent.png" alt="" width={737} height={438} sizes="96px" />
+      <Image className={styles.studioWordmark} src="/assets/studio-logo-transparent.png" alt="" width={941} height={249} sizes="145px" />
     </span>
   )
 }
