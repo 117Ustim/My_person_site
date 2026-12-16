@@ -1923,4 +1923,11 @@
 - `npx tsc --noEmit --incremental false`, `npm run build` (134 маршрута) и `git diff --check` прошли успешно. Build показывает 135 КБ First Load JS для главной и 110 КБ для сервисных страниц; модальный чанк собран отдельно.
 - Local Playwright production smoke на 390/1440 px: HTTP 200, console/page errors — 0, horizontal overflow — 0, canvas глобуса — 1; service page на mobile также без overflow. До открытия формы модальный чанк не загружается, после CTA форма открывается и закрывается корректно.
 - SSR-проверка подтверждает `sizes="96px"`/`sizes="145px"` в HTML и отсутствие закрытого текста модального окна в исходной странице. Локальный production-сервер остановлен после проверки.
-- Изменения пока не закоммичены, не отправлены в GitHub и не опубликованы в production; PageSpeed нужно перезапустить после отдельного согласования публикации. Глобус оставлен полностью без изменений.
+- На момент завершения локальной проверки изменения ещё ожидали публикации; PageSpeed нужно перезапустить после обновления production. Глобус оставлен полностью без изменений.
+
+## 2026-12-16 — Публикация третьего performance pass
+- Performance-изменения сохранены в GitHub: commit `e910e61` (`perf: defer inquiry modal and optimize logo images`) отправлен в `origin/main`.
+- Production deployment Vercel: `dpl_4vHQt16wXQW8mQr9Z5tumzpY1Ac2`, статус `READY`, alias `https://117m.com.ua`.
+- Live HTTP smoke: `https://117m.com.ua/` и `/services/website-optimization` отвечают `200`; production HTML содержит `sizes="96px"`/`sizes="145px"`, закрытая форма заявки отсутствует в initial HTML.
+- Live Playwright smoke на 390/1440 px: ошибки console/page — 0, horizontal overflow — 0, canvas глобуса — 1; CTA формы открывает и закрывает lazy-модалку корректно. Реальные формы не отправлялись.
+- PageSpeed после публикации не запускался, поэтому новый Lighthouse/PageSpeed-балл не заявляется. Для следующего сравнения нужно выполнить отдельный повторный тест после прогрева production-кэша.
