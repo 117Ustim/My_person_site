@@ -1,6 +1,7 @@
 'use client'
 
 import Image from 'next/image'
+import { usePathname } from 'next/navigation'
 import { Mail } from 'lucide-react'
 import { createContext, type FormEvent, type ReactNode, type UIEvent, useContext, useEffect, useRef, useState } from 'react'
 import { type Locale, useI18n } from '../../lib/i18n'
@@ -66,6 +67,7 @@ function sanitizeName(value: string, locale: Locale) {
 
 function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { locale, t } = useI18n()
+  const pathname = usePathname()
   const firstInputRef = useRef<HTMLInputElement>(null)
   const closeButtonRef = useRef<HTMLButtonElement>(null)
   const messageFieldRef = useRef<HTMLLabelElement>(null)
@@ -129,7 +131,8 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
     setDeliveryStatus('sending')
     setDeliveryChannel(channel)
     setDeliveryOutcome(null)
-    trackEvent('contact_channel_click', { channel, location: 'inquiry_modal' })
+    const eventContext = { locale, page_path: pathname ?? '/' }
+    trackEvent('contact_channel_click', { channel, location: 'inquiry_modal', ...eventContext })
 
     if (channel === 'whatsapp') {
       const text = [
@@ -145,7 +148,6 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
       window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer')
       setDeliveryOutcome('whatsapp')
       setDeliveryStatus('success')
-      trackEvent('generate_lead', { method: channel, location: 'inquiry_modal' })
       return
     }
 
@@ -174,7 +176,7 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
       setDeliveryOutcome('sent')
       setDeliveryStatus('success')
       if (!result?.ignored) {
-        trackEvent('generate_lead', { method: channel, location: 'inquiry_modal' })
+        trackEvent('generate_lead', { method: channel, location: 'inquiry_modal', ...eventContext })
       }
     } catch {
       const text = [
@@ -240,7 +242,7 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
 
   return (
     <div className={styles.backdrop} data-lenis-prevent role="presentation" onMouseDown={event => event.target === event.currentTarget && onClose()}>
-      <section className={styles.dialog} lang={locale} role="dialog" aria-modal="true" aria-labelledby="project-inquiry-title">
+      <section className={styles.dialog} lang={locale} role="dialog" aria-modal="true" aria-labelledby="project-inquiry-title" aria-describedby="project-inquiry-description">
         <div className={styles.linework} aria-hidden="true">
           <Image src="/assets/project-inquiry-linework.png?v=20260927-4" alt="" fill priority unoptimized sizes="(max-width: 620px) 100vw, 1180px" />
         </div>
@@ -254,7 +256,7 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
             <span>{t('contact.modalTitleLead')}</span>
             <span className={styles.titleSecondLine}>{t('contact.modalTitleSecondLead')} <em>{t('contact.modalTitleAccent')}</em></span>
           </h2>
-          <p className={styles.description}>{t('contact.modalDescription')}</p>
+          <p id="project-inquiry-description" className={styles.description}>{t('contact.modalDescription')}</p>
         </div>
 
         <aside className={styles.conversation} aria-label={t('contact.modalConversation')}>
@@ -285,19 +287,19 @@ function ProjectInquiryModal({ open, onClose }: { open: boolean; onClose: () => 
           />
           <label>
             <span>{t('contact.nameLabel')}</span>
-            <input ref={firstInputRef} required minLength={2} maxLength={80} autoComplete="name" autoCapitalize="words" inputMode="text" lang={locale} value={values.name} onChange={event => handleNameChange(event.target.value)} placeholder={t('contact.namePlaceholder')} aria-invalid={Boolean(fieldErrors.name)} />
-            {fieldErrors.name ? <span className={styles.fieldError} role="alert">{fieldErrors.name}</span> : null}
+            <input ref={firstInputRef} required minLength={2} maxLength={80} autoComplete="name" autoCapitalize="words" inputMode="text" lang={locale} value={values.name} onChange={event => handleNameChange(event.target.value)} placeholder={t('contact.namePlaceholder')} aria-invalid={Boolean(fieldErrors.name)} aria-describedby={fieldErrors.name ? 'project-inquiry-name-error' : undefined} />
+            {fieldErrors.name ? <span id="project-inquiry-name-error" className={styles.fieldError} role="alert">{fieldErrors.name}</span> : null}
           </label>
           <label>
             <span>{t('contact.emailLabel')}</span>
-            <input required type="email" minLength={5} maxLength={254} autoComplete="email" autoCapitalize="none" autoCorrect="off" spellCheck={false} inputMode="email" lang="en" dir="ltr" pattern="[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}" value={values.email} onChange={event => handleEmailChange(event.target.value)} placeholder={t('contact.emailPlaceholder')} aria-invalid={Boolean(fieldErrors.email)} />
-            {fieldErrors.email ? <span className={styles.fieldError} role="alert">{fieldErrors.email}</span> : null}
+            <input required type="email" minLength={5} maxLength={254} autoComplete="email" autoCapitalize="none" autoCorrect="off" spellCheck={false} inputMode="email" lang="en" dir="ltr" pattern="[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}" value={values.email} onChange={event => handleEmailChange(event.target.value)} placeholder={t('contact.emailPlaceholder')} aria-invalid={Boolean(fieldErrors.email)} aria-describedby={fieldErrors.email ? 'project-inquiry-email-error' : undefined} />
+            {fieldErrors.email ? <span id="project-inquiry-email-error" className={styles.fieldError} role="alert">{fieldErrors.email}</span> : null}
           </label>
           <label ref={messageFieldRef} className={styles.messageField}>
             <span>{t('contact.messageLabel')}</span>
-            <textarea required rows={5} minLength={3} maxLength={3000} autoCapitalize="sentences" lang={locale} value={values.message} onChange={event => handleMessageChange(event.target.value)} onScroll={handleMessageScroll} placeholder={t('contact.messagePlaceholder')} aria-invalid={Boolean(fieldErrors.message)} />
+            <textarea required rows={5} minLength={3} maxLength={3000} autoCapitalize="sentences" lang={locale} value={values.message} onChange={event => handleMessageChange(event.target.value)} onScroll={handleMessageScroll} placeholder={t('contact.messagePlaceholder')} aria-invalid={Boolean(fieldErrors.message)} aria-describedby={fieldErrors.message ? 'project-inquiry-message-error' : undefined} />
             <span className={styles.scrollIndicator} style={{ transform: `translateY(${scrollIndicatorOffset}px)` }} aria-hidden="true" />
-            {fieldErrors.message ? <span className={styles.fieldError} role="alert">{fieldErrors.message}</span> : null}
+            {fieldErrors.message ? <span id="project-inquiry-message-error" className={styles.fieldError} role="alert">{fieldErrors.message}</span> : null}
           </label>
           <div className={styles.formActions}>
             <button className={styles.channelButton} type="submit" disabled={deliveryStatus === 'sending'}>

@@ -82,7 +82,7 @@ const serviceSeo: Record<Locale, Record<CoreServiceSlug, SeoPageData>> = {
     'crm-development': {
       path: '/services/crm-development',
       title: 'Розробка CRM-систем на замовлення | AU Studio',
-      description: 'Проєктую та розробляю CRM-системи під бізнес-процеси: клієнти, заявки, записи, оплати, ролі, звіти та інтеграції.',
+      description: 'Індивідуальна розробка CRM-систем для бізнесу: клієнти, заявки, автоматизація процесів, фінанси, звітність та інтеграції.',
       openGraphLocale: 'uk_UA',
     },
     'web-development': {
@@ -94,7 +94,7 @@ const serviceSeo: Record<Locale, Record<CoreServiceSlug, SeoPageData>> = {
     'mobile-app-development': {
       path: '/services/mobile-app-development',
       title: 'Розробка мобільних застосунків для iOS та Android | AU Studio',
-      description: 'Створюю мобільні застосунки для бізнесу: MVP, iOS та Android, авторизація, API, push-сповіщення, аналітика та підготовка до запуску.',
+      description: 'Індивідуальна розробка мобільних застосунків для iOS та Android: дизайн, функціональність, інтеграції, тестування та підготовка до публікації.',
       openGraphLocale: 'uk_UA',
     },
   },
@@ -102,7 +102,7 @@ const serviceSeo: Record<Locale, Record<CoreServiceSlug, SeoPageData>> = {
     'crm-development': {
       path: '/services/crm-development',
       title: 'Разработка CRM-систем на заказ | AU Studio',
-      description: 'Проектирую и разрабатываю CRM-системы под бизнес-процессы: клиенты, заявки, записи, оплаты, роли, отчёты и интеграции.',
+      description: 'Индивидуальная разработка CRM-систем для бизнеса: клиенты, заявки, автоматизация процессов, финансы, отчётность и интеграции.',
       openGraphLocale: 'ru_RU',
     },
     'web-development': {
@@ -114,7 +114,7 @@ const serviceSeo: Record<Locale, Record<CoreServiceSlug, SeoPageData>> = {
     'mobile-app-development': {
       path: '/services/mobile-app-development',
       title: 'Разработка мобильных приложений для iOS и Android | AU Studio',
-      description: 'Создаю мобильные приложения для бизнеса: MVP, iOS и Android, авторизация, API, push-уведомления, аналитика и подготовка к запуску.',
+      description: 'Индивидуальная разработка мобильных приложений для iOS и Android: дизайн, функциональность, интеграции, тестирование и подготовка к публикации.',
       openGraphLocale: 'ru_RU',
     },
   },
@@ -122,7 +122,7 @@ const serviceSeo: Record<Locale, Record<CoreServiceSlug, SeoPageData>> = {
     'crm-development': {
       path: '/services/crm-development',
       title: 'Custom CRM Development Services | AU Studio',
-      description: 'I design and develop custom CRM systems for business processes, including customers, leads, appointments, payments, roles, reports, and integrations.',
+      description: 'Custom CRM development tailored to your business workflows, including customer management, automation, integrations, roles, and reporting.',
       openGraphLocale: 'en_US',
     },
     'web-development': {
@@ -133,8 +133,8 @@ const serviceSeo: Record<Locale, Record<CoreServiceSlug, SeoPageData>> = {
     },
     'mobile-app-development': {
       path: '/services/mobile-app-development',
-      title: 'Custom Mobile App Development Services | AU Studio',
-      description: 'Custom mobile app development services for businesses: iOS, Android, cross-platform products, APIs, push notifications, and launch preparation.',
+      title: 'Custom Mobile App Development for iOS & Android | AU Studio',
+      description: 'Custom mobile app development for iOS and Android, including UI/UX design, React Native, backend integrations, testing, and release preparation.',
       openGraphLocale: 'en_US',
     },
   },
@@ -144,20 +144,20 @@ const p1ServiceSeo: Record<Locale, Record<P1ServiceSlug, SeoPageData>> = {
   uk: {
     'web-application-development': {
       path: '/services/web-application-development',
-      title: 'Розробка вебзастосунків і вебплатформ | AU Studio',
-      description: 'Розробка вебзастосунків для бізнесу: особисті кабінети, адмінпанелі, внутрішні системи, API, ролі та інтеграції.',
+      title: 'Розробка вебзастосунків на замовлення | AU Studio',
+      description: 'Індивідуальна розробка вебзастосунків, онлайн-сервісів, особистих кабінетів та вебплатформ із бізнес-логікою й інтеграціями.',
       openGraphLocale: 'uk_UA',
     },
     'business-automation': {
       path: '/services/business-automation',
       title: 'Автоматизація бізнес-процесів | AU Studio',
-      description: 'Автоматизація заявок, записів, статусів, повідомлень і звітів у CRM, вебзастосунках та внутрішніх системах.',
+      description: 'Індивідуальна автоматизація бізнесу: заявки, замовлення, робочі процеси, звітність та інтеграція цифрових систем.',
       openGraphLocale: 'uk_UA',
     },
     'ecommerce-development': {
       path: '/services/ecommerce-development',
-      title: 'Розробка інтернет-магазинів і e-commerce сайтів | AU Studio',
-      description: 'Розробка інтернет-магазинів і каталогів: структура, картки товарів, кошик, замовлення, інтеграції та SEO-основа.',
+      title: 'Розробка інтернет-магазинів під ключ | AU Studio',
+      description: 'Створення інтернет-магазинів з нуля: індивідуальний дизайн, каталог товарів, інтеграції та SEO-підготовка.',
       openGraphLocale: 'uk_UA',
     },
     'mvp-development': {
@@ -170,20 +170,20 @@ const p1ServiceSeo: Record<Locale, Record<P1ServiceSlug, SeoPageData>> = {
   ru: {
     'web-application-development': {
       path: '/services/web-application-development',
-      title: 'Разработка веб-приложений и веб-платформ | AU Studio',
-      description: 'Разработка веб-приложений для бизнеса: личные кабинеты, админ-панели, внутренние системы, API, роли и интеграции.',
+      title: 'Разработка веб-приложений на заказ | AU Studio',
+      description: 'Индивидуальная разработка веб-приложений, онлайн-сервисов, личных кабинетов и веб-платформ с бизнес-логикой и интеграциями.',
       openGraphLocale: 'ru_RU',
     },
     'business-automation': {
       path: '/services/business-automation',
       title: 'Автоматизация бизнес-процессов | AU Studio',
-      description: 'Автоматизация заявок, записей, статусов, уведомлений и отчётов в CRM, веб-приложениях и внутренних системах.',
+      description: 'Индивидуальная автоматизация бизнеса: заявки, заказы, рабочие процессы, отчётность и интеграция цифровых систем.',
       openGraphLocale: 'ru_RU',
     },
     'ecommerce-development': {
       path: '/services/ecommerce-development',
-      title: 'Разработка интернет-магазинов и e-commerce сайтов | AU Studio',
-      description: 'Разработка интернет-магазинов и каталогов: структура, карточки товаров, корзина, заказы, интеграции и SEO-основа.',
+      title: 'Разработка интернет-магазинов под ключ | AU Studio',
+      description: 'Создание интернет-магазинов с нуля: индивидуальный дизайн, каталог товаров, интеграции и SEO-подготовка.',
       openGraphLocale: 'ru_RU',
     },
     'mvp-development': {
@@ -196,20 +196,20 @@ const p1ServiceSeo: Record<Locale, Record<P1ServiceSlug, SeoPageData>> = {
   en: {
     'web-application-development': {
       path: '/services/web-application-development',
-      title: 'Web Application and Web Platform Development | AU Studio',
-      description: 'Web application development for businesses: client portals, admin dashboards, internal systems, APIs, roles, and integrations.',
+      title: 'Custom Web Application Development Services | AU Studio',
+      description: 'Custom web application development for businesses, including client portals, online services, dashboards, backend systems, and API integrations.',
       openGraphLocale: 'en_US',
     },
     'business-automation': {
       path: '/services/business-automation',
       title: 'Business Process Automation Services | AU Studio',
-      description: 'Automate leads, bookings, statuses, notifications, and reports with CRM, web applications, and internal systems.',
+      description: 'Custom business process automation services to reduce manual work, streamline workflows, connect systems, and improve operational visibility.',
       openGraphLocale: 'en_US',
     },
     'ecommerce-development': {
       path: '/services/ecommerce-development',
-      title: 'E-commerce Website and Online Store Development | AU Studio',
-      description: 'E-commerce development for catalogs and online stores: product pages, cart flows, orders, integrations, and SEO foundations.',
+      title: 'Custom E-commerce Website Development | AU Studio',
+      description: 'Custom ecommerce website development with responsive design, product catalogs, checkout, integrations, and SEO foundations.',
       openGraphLocale: 'en_US',
     },
     'mvp-development': {
@@ -225,64 +225,64 @@ const p2ServiceSeo: Record<Locale, Record<P2ServiceSlug, SeoPageData>> = {
   uk: {
     'saas-development': {
       path: '/services/saas-development',
-      title: 'Розробка SaaS-продуктів і платформ | AU Studio',
-      description: 'Розробка SaaS-продуктів із акаунтами, ролями, робочими просторами, доступами та основою для масштабування.',
+      title: 'Розробка SaaS-продуктів на замовлення | AU Studio',
+      description: 'Індивідуальна розробка SaaS-продуктів: робочі простори, ролі, підписки, інтеграції та архітектура для розвитку сервісу.',
       openGraphLocale: 'uk_UA',
     },
     'website-redesign': {
       path: '/services/website-redesign',
-      title: 'Редизайн сайту зі збереженням SEO-основи | AU Studio',
-      description: 'Редизайн сайтів: структура, UX/UI, адаптивність, міграція URL, redirects і технічна SEO-перевірка перед запуском.',
+      title: 'Редизайн та оновлення сайтів | AU Studio',
+      description: 'Професійний редизайн сайтів: оновлення дизайну, UX/UI, структури, мобільної версії та технічної реалізації з урахуванням SEO.',
       openGraphLocale: 'uk_UA',
     },
     'website-maintenance': {
       path: '/services/website-maintenance',
-      title: 'Технічна підтримка та супровід сайтів | AU Studio',
-      description: 'Технічна підтримка сайтів після запуску: виправлення, оновлення контенту, форми, інтеграції та наступні покращення.',
+      title: 'Технічна підтримка та обслуговування сайтів | AU Studio',
+      description: 'Технічна підтримка сайтів: виправлення помилок, оновлення функціональності, разове обслуговування та регулярний супровід.',
       openGraphLocale: 'uk_UA',
     },
     'technical-seo': {
       path: '/services/technical-seo',
-      title: 'Технічний SEO-аудит сайту | AU Studio',
-      description: 'Технічний SEO-аудит: індексація, robots, sitemap, metadata, canonical, hreflang, structured data та внутрішня структура.',
+      title: 'Технічне SEO та SEO-аудит сайтів | AU Studio',
+      description: 'Технічний SEO-аудит сайтів: індексація, структура, метадані, hreflang, canonical та впровадження необхідних виправлень.',
       openGraphLocale: 'uk_UA',
     },
     'website-optimization': {
       path: '/services/website-optimization',
       title: 'Оптимізація швидкості сайту та Core Web Vitals | AU Studio',
-      description: 'Оптимізація швидкості сайту: LCP, INP, CLS, зображення, CSS, JavaScript, шрифти та повторні контрольні заміри.',
+      description: 'Професійна оптимізація швидкості сайтів: Core Web Vitals, JavaScript, зображення, React, Next.js та контрольні вимірювання.',
       openGraphLocale: 'uk_UA',
     },
   },
   ru: {
     'saas-development': {
       path: '/services/saas-development',
-      title: 'Разработка SaaS-продуктов и платформ | AU Studio',
-      description: 'Разработка SaaS-продуктов с аккаунтами, ролями, рабочими пространствами, доступами и основой для масштабирования.',
+      title: 'Разработка SaaS-продуктов на заказ | AU Studio',
+      description: 'Индивидуальная разработка SaaS-продуктов: рабочие пространства, роли, подписки, интеграции и архитектура для развития сервиса.',
       openGraphLocale: 'ru_RU',
     },
     'website-redesign': {
       path: '/services/website-redesign',
-      title: 'Редизайн сайта с сохранением SEO-основы | AU Studio',
-      description: 'Редизайн сайтов: структура, UX/UI, адаптивность, миграция URL, redirects и техническая SEO-проверка перед запуском.',
+      title: 'Редизайн и обновление сайтов | AU Studio',
+      description: 'Профессиональный редизайн сайтов: обновление дизайна, UX/UI, структуры, мобильной версии и технической реализации с учётом SEO.',
       openGraphLocale: 'ru_RU',
     },
     'website-maintenance': {
       path: '/services/website-maintenance',
-      title: 'Техническая поддержка и сопровождение сайтов | AU Studio',
-      description: 'Техническая поддержка сайтов после запуска: исправления, обновление контента, формы, интеграции и следующие улучшения.',
+      title: 'Техническая поддержка и обслуживание сайтов | AU Studio',
+      description: 'Техническая поддержка сайтов: исправление ошибок, обновление функциональности, разовое обслуживание и регулярное сопровождение.',
       openGraphLocale: 'ru_RU',
     },
     'technical-seo': {
       path: '/services/technical-seo',
-      title: 'Технический SEO-аудит сайта | AU Studio',
-      description: 'Технический SEO-аудит: индексация, robots, sitemap, metadata, canonical, hreflang, structured data и внутренняя структура.',
+      title: 'Техническое SEO и SEO-аудит сайтов | AU Studio',
+      description: 'Технический SEO-аудит сайтов: индексация, структура, метаданные, hreflang, canonical и внедрение необходимых исправлений.',
       openGraphLocale: 'ru_RU',
     },
     'website-optimization': {
       path: '/services/website-optimization',
       title: 'Оптимизация скорости сайта и Core Web Vitals | AU Studio',
-      description: 'Оптимизация скорости сайта: LCP, INP, CLS, изображения, CSS, JavaScript, шрифты и повторные контрольные замеры.',
+      description: 'Профессиональная оптимизация скорости сайтов: Core Web Vitals, JavaScript, изображения, React, Next.js и контрольные измерения.',
       openGraphLocale: 'ru_RU',
     },
   },
@@ -290,31 +290,31 @@ const p2ServiceSeo: Record<Locale, Record<P2ServiceSlug, SeoPageData>> = {
     'saas-development': {
       path: '/services/saas-development',
       title: 'Custom SaaS Development Services | AU Studio',
-      description: 'SaaS development with accounts, roles, workspaces, permissions, billing flows, and a foundation for staged growth.',
+      description: 'Custom SaaS product development with multi-tenant architecture when required, user management, subscription billing, integrations, and scalable design.',
       openGraphLocale: 'en_US',
     },
     'website-redesign': {
       path: '/services/website-redesign',
-      title: 'Website Redesign Services | AU Studio',
-      description: 'Website redesign with UX/UI, responsive structure, URL migration, redirects, metadata, and pre-launch checks.',
+      title: 'Professional Website Redesign Services | AU Studio',
+      description: 'Custom website redesign services to improve usability, visual design, mobile experience, and performance with careful SEO migration planning.',
       openGraphLocale: 'en_US',
     },
     'website-maintenance': {
       path: '/services/website-maintenance',
       title: 'Website Maintenance and Support Services | AU Studio',
-      description: 'Website maintenance after launch: issue fixes, content updates, forms, integrations, and planned improvements.',
+      description: 'Professional website maintenance and technical support, including bug fixes, content updates, integrations, and ongoing website improvements.',
       openGraphLocale: 'en_US',
     },
     'technical-seo': {
       path: '/services/technical-seo',
-      title: 'Technical SEO Audit Services | AU Studio',
-      description: 'Technical SEO audit covering indexation, robots, sitemap, metadata, canonical, hreflang, structured data, and internal structure.',
+      title: 'Technical SEO Audit & Implementation Services | AU Studio',
+      description: 'Technical SEO audits and implementation for custom websites, covering crawlability, indexing, site architecture, JavaScript SEO, and technical fixes.',
       openGraphLocale: 'en_US',
     },
     'website-optimization': {
       path: '/services/website-optimization',
       title: 'Website Performance Optimization Services | AU Studio',
-      description: 'Website performance optimization covering LCP, INP, CLS, images, CSS, JavaScript, fonts, and repeat measurements.',
+      description: 'Website performance optimization for custom websites, including Core Web Vitals, React, Next.js, JavaScript, images, and measurable improvements.',
       openGraphLocale: 'en_US',
     },
   },

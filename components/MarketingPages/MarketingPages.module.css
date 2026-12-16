@@ -365,7 +365,8 @@ section.homeAudienceSection {
 }
 
 @media (max-width: 820px) {
-  .mobileCategorySecondarySection {
+  .mobileCategorySecondarySection,
+  .homeServicesSection {
     display: none;
   }
 }

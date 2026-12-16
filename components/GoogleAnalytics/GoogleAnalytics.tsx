@@ -22,27 +22,31 @@ export default function GoogleAnalytics() {
     const browserWindow = window as IdleWindow
     let idleId: number | null = null
     let timeoutId: number | null = null
-    const loadAnalytics = () => setIsReady(true)
+    let analyticsScheduled = false
     const scheduleAnalytics = () => {
+      if (analyticsScheduled) return
+
+      analyticsScheduled = true
+
       if (browserWindow.requestIdleCallback) {
-        idleId = browserWindow.requestIdleCallback(loadAnalytics, { timeout: 1000 })
+        idleId = browserWindow.requestIdleCallback(() => setIsReady(true), { timeout: 1500 })
         return
       }
 
-      loadAnalytics()
+      idleId = window.setTimeout(() => setIsReady(true), 250)
     }
 
-    window.addEventListener('pointerdown', loadAnalytics, { once: true, passive: true })
-    window.addEventListener('keydown', loadAnalytics, { once: true })
-    window.addEventListener('scroll', loadAnalytics, { once: true, passive: true })
+    window.addEventListener('pointerdown', scheduleAnalytics, { once: true, passive: true })
+    window.addEventListener('keydown', scheduleAnalytics, { once: true })
+    window.addEventListener('scroll', scheduleAnalytics, { once: true, passive: true })
 
-    // GA не должен конкурировать с первым экраном и гидрацией за основной поток.
-    timeoutId = window.setTimeout(scheduleAnalytics, 3500)
+    // GA подключается после первого экрана и простоя, а не конкурирует с гидрацией.
+    timeoutId = window.setTimeout(scheduleAnalytics, 6000)
 
     return () => {
-      window.removeEventListener('pointerdown', loadAnalytics)
-      window.removeEventListener('keydown', loadAnalytics)
-      window.removeEventListener('scroll', loadAnalytics)
+      window.removeEventListener('pointerdown', scheduleAnalytics)
+      window.removeEventListener('keydown', scheduleAnalytics)
+      window.removeEventListener('scroll', scheduleAnalytics)
       if (idleId !== null) browserWindow.cancelIdleCallback?.(idleId)
       if (timeoutId !== null) window.clearTimeout(timeoutId)
     }
