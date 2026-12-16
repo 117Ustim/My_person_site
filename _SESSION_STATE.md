@@ -1914,4 +1914,4 @@
 - `npx tsc --noEmit --incremental false`, `npm run build` (134 маршрута) и `git diff --check` прошли успешно.
 - Local Playwright: mobile/desktop без ошибок и overflow; initial script transfer 306/323 КБ, после взаимодействия 321/339 КБ; GTM отсутствует в initial HTML и появляется только после клика; canvas глобуса — 1.
 - Слайдеры переключаются на 390 и 1440 px, интерактивные табы работают, page/console errors отсутствуют.
-- Изменения после этого этапа пока локальные: commit, push и production deploy не выполнялись.
+- Performance pass сохранён в GitHub коммитом `75e765e` и опубликован в Vercel production deployment `dpl_HNnnbdtAvXM2oaUfj7pF47NAExyW`; alias `https://117m.com.ua` отвечает `200` на mobile/desktop smoke.
