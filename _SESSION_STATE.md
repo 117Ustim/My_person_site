@@ -1905,3 +1905,13 @@
 - Локальные resource-метрики после прокрутки: около 1,6 МБ изображений и 349 КБ JavaScript на desktop, против десятков мегабайт изображений в исходном PageSpeed-отчёте.
 - Production deploy выполнен: `dpl_G12sC4bDnzpYjHaf737JSxLQMyhD`, статус `READY`, alias `https://117m.com.ua`.
 - Production Playwright smoke на 390/1440 px: HTTP 200, ошибок нет, overflow отсутствует, canvas глобуса — 1, `next/image` — 53 изображения. PageSpeed после прогрева кэша нужно перезапустить отдельно: его лабораторный балл зависит от момента и throttling-профиля.
+
+## 2026-12-16 — Второй performance pass без изменения глобуса
+- Добавлен `components/DeferredPerformanceScripts/DeferredPerformanceScripts.tsx`: Lenis, Google Analytics и Web Vitals больше не гидратируются на первом экране; они подключаются после первого взаимодействия или через 12 секунд бездействия.
+- В `SiteRootLayout` убраны статические импорты этих клиентских модулей; `@next/third-parties/google` теперь загружается динамически только при готовности аналитики, а `lib/analytics.ts` не тянет Google-пакет в initial bundle.
+- Ошибки динамической загрузки аналитики не влияют на интерфейс и не создают необработанных Promise rejection. Глобус, `components/EarthGlobe/*` и `DeferredEarthGlobe` не изменялись.
+- First Load JS уменьшился: главная страница с 143 до 139 КБ, сервисные страницы со 125 до 120 КБ.
+- `npx tsc --noEmit --incremental false`, `npm run build` (134 маршрута) и `git diff --check` прошли успешно.
+- Local Playwright: mobile/desktop без ошибок и overflow; initial script transfer 306/323 КБ, после взаимодействия 321/339 КБ; GTM отсутствует в initial HTML и появляется только после клика; canvas глобуса — 1.
+- Слайдеры переключаются на 390 и 1440 px, интерактивные табы работают, page/console errors отсутствуют.
+- Изменения после этого этапа пока локальные: commit, push и production deploy не выполнялись.

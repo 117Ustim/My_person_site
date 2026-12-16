@@ -1,9 +1,7 @@
 import type { ReactNode } from 'react'
 import 'lenis/dist/lenis.css'
-import GoogleAnalytics from '../GoogleAnalytics/GoogleAnalytics'
-import LenisScroll from '../LenisScroll/LenisScroll'
+import DeferredPerformanceScripts from '../DeferredPerformanceScripts/DeferredPerformanceScripts'
 import StructuredData from '../StructuredData/StructuredData'
-import WebVitals from '../WebVitals/WebVitals'
 import { I18nProvider } from '../../lib/i18n'
 import { getLocaleMessages } from '../../lib/i18n-messages'
 import type { Locale } from '../../lib/locale-routing'
@@ -21,11 +19,9 @@ export default function SiteRootLayout({ children, locale }: SiteRootLayoutProps
     <html lang={locale} className={`dark ${styles.html}`}>
       <body className={styles.body}>
         <I18nProvider {...localeMessages}>
-          <LenisScroll />
           <StructuredData locale={locale} />
           {children}
-          <GoogleAnalytics />
-          <WebVitals />
+          <DeferredPerformanceScripts />
         </I18nProvider>
       </body>
     </html>

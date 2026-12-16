@@ -1,5 +1,3 @@
-import { sendGAEvent } from '@next/third-parties/google'
-
 type AnalyticsEventParams = Record<string, string | number | boolean>
 type PendingAnalyticsEvent = {
   eventName: string
@@ -10,14 +8,29 @@ export const ANALYTICS_READY_EVENT = 'au:analytics-ready'
 
 let analyticsReady = false
 const pendingEvents: PendingAnalyticsEvent[] = []
+let sendGAEventPromise: Promise<typeof import('@next/third-parties/google').sendGAEvent> | null = null
 
-function dispatchEvent({ eventName, params }: PendingAnalyticsEvent) {
-  if (params) {
-    sendGAEvent('event', eventName, params)
-    return
+function loadSendGAEvent() {
+  if (!sendGAEventPromise) {
+    sendGAEventPromise = import('@next/third-parties/google').then(({ sendGAEvent }) => sendGAEvent)
   }
 
-  sendGAEvent('event', eventName)
+  return sendGAEventPromise
+}
+
+async function dispatchEvent({ eventName, params }: PendingAnalyticsEvent) {
+  try {
+    const sendGAEvent = await loadSendGAEvent()
+
+    if (params) {
+      sendGAEvent('event', eventName, params)
+      return
+    }
+
+    sendGAEvent('event', eventName)
+  } catch {
+    // Недоступность аналитики не должна влиять на работу интерфейса.
+  }
 }
 
 export function markAnalyticsReady() {
@@ -26,7 +39,7 @@ export function markAnalyticsReady() {
   analyticsReady = true
 
   const queuedEvents = pendingEvents.splice(0)
-  queuedEvents.forEach(dispatchEvent)
+  queuedEvents.forEach(event => { void dispatchEvent(event) })
 }
 
 export function isAnalyticsReady() {
@@ -41,5 +54,5 @@ export function trackEvent(eventName: string, params?: AnalyticsEventParams) {
     return
   }
 
-  dispatchEvent({ eventName, params })
+  void dispatchEvent({ eventName, params })
 }

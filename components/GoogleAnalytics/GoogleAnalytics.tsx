@@ -1,59 +1,69 @@
 'use client'
 
-import { GoogleAnalytics as NextGoogleAnalytics } from '@next/third-parties/google'
 import { usePathname } from 'next/navigation'
-import { useEffect, useState } from 'react'
+import { type ComponentType, useEffect, useState } from 'react'
 import { ANALYTICS_READY_EVENT, markAnalyticsReady } from '../../lib/analytics'
 
-type IdleWindow = Window & {
-  requestIdleCallback?: (callback: () => void, options?: { timeout: number }) => number
-  cancelIdleCallback?: (id: number) => void
-}
+type GoogleAnalyticsComponent = ComponentType<{ gaId: string }>
 
 export default function GoogleAnalytics() {
   const pathname = usePathname()
   const gaId = process.env.NEXT_PUBLIC_GA_ID
   const isPreview = process.env.NEXT_PUBLIC_VERCEL_ENV === 'preview'
   const [isReady, setIsReady] = useState(false)
+  const [AnalyticsComponent, setAnalyticsComponent] = useState<GoogleAnalyticsComponent | null>(null)
 
   useEffect(() => {
     if (!pathname || !gaId || isPreview) return
 
-    const browserWindow = window as IdleWindow
+    const browserWindow = window as Window & {
+      requestIdleCallback?: (callback: () => void, options?: { timeout: number }) => number
+      cancelIdleCallback?: (id: number) => void
+    }
+    let isCurrent = true
     let idleId: number | null = null
     let timeoutId: number | null = null
-    let analyticsScheduled = false
-    const scheduleAnalytics = () => {
-      if (analyticsScheduled) return
 
-      analyticsScheduled = true
-
+    const prepareAnalytics = () => {
       if (browserWindow.requestIdleCallback) {
-        idleId = browserWindow.requestIdleCallback(() => setIsReady(true), { timeout: 1500 })
-        return
+        idleId = browserWindow.requestIdleCallback(() => {
+          if (isCurrent) setIsReady(true)
+        }, { timeout: 1500 })
+      } else {
+        timeoutId = window.setTimeout(() => {
+          if (isCurrent) setIsReady(true)
+        }, 250)
       }
-
-      idleId = window.setTimeout(() => setIsReady(true), 250)
     }
 
-    window.addEventListener('pointerdown', scheduleAnalytics, { once: true, passive: true })
-    window.addEventListener('keydown', scheduleAnalytics, { once: true })
-    window.addEventListener('scroll', scheduleAnalytics, { once: true, passive: true })
-
-    // GA подключается после первого экрана и простоя, а не конкурирует с гидрацией.
-    timeoutId = window.setTimeout(scheduleAnalytics, 6000)
+    // Аналитика загружается после отложенного монтирования и свободного кадра.
+    prepareAnalytics()
 
     return () => {
-      window.removeEventListener('pointerdown', scheduleAnalytics)
-      window.removeEventListener('keydown', scheduleAnalytics)
-      window.removeEventListener('scroll', scheduleAnalytics)
+      isCurrent = false
       if (idleId !== null) browserWindow.cancelIdleCallback?.(idleId)
       if (timeoutId !== null) window.clearTimeout(timeoutId)
     }
   }, [gaId, isPreview, pathname])
 
   useEffect(() => {
-    if (!isReady) return
+    if (!isReady || !gaId || isPreview) return
+
+    let isCurrent = true
+
+    void import('@next/third-parties/google')
+      .then(({ GoogleAnalytics: NextGoogleAnalytics }) => {
+        if (isCurrent) setAnalyticsComponent(() => NextGoogleAnalytics)
+      })
+      .catch(() => undefined)
+
+    return () => {
+      isCurrent = false
+    }
+  }, [gaId, isPreview, isReady])
+
+  useEffect(() => {
+    if (!isReady || !AnalyticsComponent) return
 
     const frameId = window.requestAnimationFrame(() => {
       markAnalyticsReady()
@@ -61,11 +71,11 @@ export default function GoogleAnalytics() {
     })
 
     return () => window.cancelAnimationFrame(frameId)
-  }, [isReady])
+  }, [AnalyticsComponent, isReady])
 
-  if (!pathname || !gaId || isPreview || !isReady) {
+  if (!pathname || !gaId || isPreview || !isReady || !AnalyticsComponent) {
     return null
   }
 
-  return <NextGoogleAnalytics gaId={gaId} />
+  return <AnalyticsComponent gaId={gaId} />
 }
