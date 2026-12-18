@@ -1,5 +1,7 @@
 # Session state
 
+- 2026-12-18 — По отдельному разрешению владельца создан коммит `8445cbd` (`release: finalize SEO validation`), отправлен в GitHub `origin/main` и опубликован в Vercel production. Deployment `dpl_3FYqacXtxPUPBK4rgxDB53qP2H8z` получил `READY`, alias `https://117m.com.ua`. Live read-only smoke: sitemap 126/126 URL HTTP 200, 36/36 service URL HTTP 200, robots корректен, canonical 126/126, hreflang 126/126 × 4, реальных meta noindex и X-Robots noindex — 0. Шесть совпадений слова `noindex` относятся к тексту technical SEO. Live Preview, Lighthouse, GA4 DebugView, Redis delivery и реальные сообщения остаются NOT VERIFIED.
+
 - 2026-12-18 — Завершена финальная предпубликационная проверка `117m.com.ua` без изменения кода, контента, дизайна, глобуса, анимаций и performance-архитектуры. Созданы `docs/seo/final-audit-2026-12-17/seo-final-release-readiness.md`, `seo-final-browser-validation.csv`, `seo-final-lighthouse-validation.csv` и `seo-final-analytics-validation.md`. Итоговый статус: **READY WITH WARNINGS**.
 
 - Браузерная проверка: 216/216 service URL × шесть viewport PASS и 6/6 globe checks PASS. Для ширин 1024×768 и 1440×900 выполнен отдельный повтор всех 36 service URL с локальной GA-заглушкой: 36/36 PASS в каждом размере. Первый сетевой шум `ERR_*` из изолированной среды оставлен в CSV как примечание, а не как ошибка приложения; задержка canvas на 1920×1080 перепроверена через 900 мс, 3 с и 7 с.

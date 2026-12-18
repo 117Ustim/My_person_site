@@ -1,6 +1,6 @@
 # Финальный SEO-аудит AU Studio — локальный экспорт
 
-Дата: 17–18 декабря 2026 года. Объект: `117m.com.ua`. Режим: локальная production-сборка и read-only внешняя проверка. Commit, push и deploy не выполнялись.
+Дата: 17–18 декабря 2026 года. Объект: `117m.com.ua`. Режим: локальная production-сборка и live read-only smoke. Commit `8445cbd` отправлен в `origin/main`, production deployment `dpl_3FYqacXtxPUPBK4rgxDB53qP2H8z` получил статус `READY`.
 
 ## Файлы
 

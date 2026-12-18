@@ -1,12 +1,12 @@
 # Финальная предпубликационная проверка 117m.com.ua
 
-Период проверки: 17–18 декабря 2026 года. Среда: локальная Next.js production-сборка `http://localhost:3100`. Публичный production, preview deployment, commit, push и deploy в рамках этой проверки не изменялись.
+Период проверки: 17–18 декабря 2026 года. Проверены локальная Next.js production-сборка `http://localhost:3100` и опубликованный production `https://117m.com.ua`. Коммит, push и production deploy выполнены после отдельного разрешения владельца.
 
 ## Итоговый статус
 
 **READY WITH WARNINGS**
 
-Локальная сборка и функциональные проверки готовы к передаче на публикацию. Статус не повышен до `READY FOR DEPLOY`, потому что Lighthouse Mobile/Desktop, live Preview/Production smoke, GA4 DebugView, Redis duplicate/rate-limit и реальная доставка сообщений не проверялись по ограничениям задания.
+Production опубликован и live smoke прошёл. Статус не повышен до `READY FOR DEPLOY`, потому что Lighthouse Mobile/Desktop, live Preview, GA4 DebugView, Redis duplicate/rate-limit и реальная доставка сообщений остаются не проверены.
 
 ## Сводка проверок
 
@@ -17,8 +17,9 @@
 | Lighthouse Mobile/Desktop | NOT VERIFIED | 72 строки в отдельном CSV; CLI отсутствует, установка запрещена, новые цифры не выдумывались. |
 | Analytics и Contact API mock | PASS | Все безопасные mock-сценарии прошли; реальные события и сообщения не отправлялись. |
 | Production SEO/runtime settings | PASS | Локально: sitemap 126/126, robots, canonical, hreflang, noindex и security headers проверены. |
-| Live Preview/Production | NOT VERIFIED | Публичные окружения не трогались и не проверялись до отдельного разрешения. |
-| Полнота публичных страниц | PASS | 126/126 URL из sitemap вернули HTTP 200 локально. |
+| Live Production | PASS | Deployment READY; 126/126 live URL HTTP 200, 36/36 service URL HTTP 200. |
+| Live Preview | NOT VERIFIED | Отдельный preview endpoint не проверялся. |
+| Полнота публичных страниц | PASS | 126/126 URL из sitemap вернули HTTP 200 локально и live. |
 | Полнота SEO-записей | PASS | 412 уникальных keyword-language записей; исходное ядро 296 строк сохранено отдельно. |
 | TypeScript | PASS | `npx tsc --noEmit --pretty false` завершён с exit 0. |
 | Production build | PASS | `npm run build`, Next.js 15.5.29, 134 маршрута. |
@@ -80,6 +81,17 @@
 
 Для `VERCEL_ENV=preview` исходная конфигурация задаёт `X-Robots-Tag: noindex, nofollow, noarchive`, metadata noindex, `robots Disallow: /`, пустой sitemap и отключённую GA. Live preview endpoint не проверялся, поэтому это подтверждение конфигурации, а не опубликованного deployment.
 
+### Live production после deploy
+
+- Коммит: `8445cbd` (`release: finalize SEO validation`);
+- Vercel deployment: `dpl_3FYqacXtxPUPBK4rgxDB53qP2H8z`;
+- состояние: `READY`, target `production`, alias `https://117m.com.ua`;
+- live sitemap: 126 URL, 126 уникальных, все HTTP 200;
+- live service URL: 36/36 HTTP 200;
+- live robots: `Allow: /`, `Disallow: /api/`, абсолютный sitemap;
+- live HTML: 126/126 canonical, 126/126 × 4 hreflang, 0 реальных meta robots/noindex, 0 `X-Robots-Tag` noindex;
+- совпадения слова `noindex` на шести страницах относятся к содержательному тексту technical SEO, а не к директивам индексации.
+
 ## SEO-целостность и исправленные отчёты
 
 - 412 финальных записей: `uk 99`, `ru 133`, `en 180`, 412 уникальных пар «ключ + язык»;
@@ -94,8 +106,8 @@ CSV-отчёты после исправлений разобраны повто
 
 ## Ограничения перед публикацией
 
-1. Разрешить отдельный post-deploy smoke: production и preview HTTP, robots, sitemap, canonical/hreflang, API и GA4 DebugView.
+1. Выполнить отдельный preview smoke: HTTP, robots, sitemap, canonical/hreflang и noindex.
 2. Запустить Lighthouse Mobile/Desktop в одинаковой среде после появления доступного CLI и сравнить результаты с утверждённым baseline.
 3. Проверить фактический Redis duplicate/rate-limit и доставку сообщений контролируемым тестом владельца.
 
-До этих действий объективный статус остаётся **READY WITH WARNINGS**. Commit, push и production deploy не выполнялись.
+До этих действий объективный статус остаётся **READY WITH WARNINGS**. Production deploy выполнен; live GA4 DebugView, Redis delivery и Lighthouse остаются отдельными контрольными шагами.

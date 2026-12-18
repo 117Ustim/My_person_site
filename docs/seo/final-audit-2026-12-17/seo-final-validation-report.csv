@@ -26,7 +26,7 @@ OpenSEO/GSC/GA4,внешние read-only данные,проект и подкл
 Analytics runtime,production,DebugView,не запускался,NOT VERIFIED,Проверен исходный код и безопасный локальный API; реальные сообщения не отправлялись.
 Форма,локальный API,без реальных сообщений,"GET 405; invalid POST 400; honeypot 202",PASS,Внешняя доставка не вызывалась.
 Браузерный smoke,10 маршрутов × desktop/mobile,"20 HTTP 200; без JS-ошибок; CTA/форма/язык","20 PASS; canvas 1 desktop + 1 mobile",PASS,Изолированный headless Chromium; реальные сообщения не отправлялись.
-Public production,https://117m.com.ua,новая версия опубликована,не изменялся,NOT VERIFIED,"Commit, push и deploy запрещены текущим ТЗ; результаты относятся к localhost."
+Public production,https://117m.com.ua,новая версия опубликована,"Vercel READY; dpl_3FYqacXtxPUPBK4rgxDB53qP2H8z; https://117m.com.ua",PASS,"Live smoke: 126/126 URL HTTP 200, 36/36 service URL HTTP 200, robots/sitemap/canonical/hreflang проверены."
 Финальная браузерная проверка,216 service + 6 globe,222 PASS,216 service + 6 globe PASS,PASS,"Headless Chromium; шесть viewport, CTA, оглавление, language menu, overflow, JavaScript и canvas глобуса."
 Повторная проверка 1024x768,36 service URL,36 PASS,36 PASS,PASS,"Повтор с локальным GA mock; первоначальные ERR_NETWORK_CHANGED/ERR_INTERNET_DISCONNECTED от изолированной среды не воспроизводятся как ошибки приложения."
 Повторная проверка 1440x900,36 service URL,36 PASS,36 PASS,PASS,"Повтор с локальным GA mock; JavaScript-флаги первого harness не воспроизводятся."
@@ -35,9 +35,9 @@ Analytics mock,события и contact API,все сценарии PASS,все
 Live GA4 DebugView,production analytics,событие в рабочей аналитике,не проверялось,NOT VERIFIED,"Безопасный mock-тест не заменяет live DebugView."
 Production settings,localhost production,robots/sitemap/canonical/security,проверено,PASS,"robots Allow / и Disallow /api/; sitemap 126 URL; canonical и 4 hreflang; security headers; noindex отсутствует."
 Preview settings,VERCEL_ENV=preview,preview noindex/robots/sitemap/analytics,source-configured,PASS,"По исходной конфигурации preview получает X-Robots-Tag noindex, robots Disallow /, пустой sitemap и отключённую GA; live preview не проверялся."
-Live preview smoke,preview deployment,HTTP и заголовки,не проверялось,NOT VERIFIED,"Нет отдельного разрешения на публикацию/доступ к preview deployment."
+Live preview smoke,preview deployment,HTTP и заголовки,не проверялось,NOT VERIFIED,"Отдельный preview endpoint не проверялся; production deployment уже опубликован."
 Contact API safety,localhost API,GET/invalid/oversized/honeypot,405/400/413/202,PASS,"Доставка валидной заявки и live Redis intentionally не запускались."
 Public URL completeness,126 sitemap URL,126 × 200,126 × 200,PASS,"Все URL из локального sitemap подтверждены после финальной сборки."
 Keyword records,412 final records,412 unique,412 unique,PASS,"uk 99 / ru 133 / en 180; исходное ядро 296: uk 72 / ru 96 / en 128; потерянных пар нет."
 Dependency audit,npm audit --offline,0 vulnerabilities,0 vulnerabilities,PASS,"Зависимости не обновлялись."
-Final readiness,release decision,READY FOR DEPLOY or READY WITH WARNINGS,READY WITH WARNINGS,NOT VERIFIED,"Итоговый объективный статус: READY WITH WARNINGS; Lighthouse, live production/preview, GA4 DebugView, Redis и реальная доставка остаются NOT VERIFIED. Commit, push и deploy не выполнялись."
+Final readiness,release decision,READY FOR DEPLOY or READY WITH WARNINGS,READY WITH WARNINGS,NOT VERIFIED,"Итоговый объективный статус: READY WITH WARNINGS; Lighthouse, live preview, GA4 DebugView, Redis и реальная доставка остаются NOT VERIFIED. Commit, push и production deploy выполнены."
