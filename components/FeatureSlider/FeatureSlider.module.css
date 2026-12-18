@@ -143,6 +143,17 @@
   height: 2px;
   background: var(--color-text);
   transform-origin: left center;
+  animation: featureProgress 10000ms linear forwards;
+}
+
+@keyframes featureProgress {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
 }
 
 .controlContent {

@@ -1,11 +1,7 @@
-'use client'
-
 import Image from 'next/image'
-import type { ReactNode } from 'react'
-import { useEffect, useRef, useState } from 'react'
-import { ArrowUpRight } from 'lucide-react'
-import { useI18n } from '../../lib/i18n'
-import { useProjectInquiry } from '../ProjectInquiry/ProjectInquiry'
+import { getLocaleTranslator } from '../../lib/i18n-messages'
+import type { Locale } from '../../lib/locale-routing'
+import CapabilitiesEssayCta from './CapabilitiesEssayCta'
 import styles from './CapabilitiesEssay.module.css'
 
 type CapabilitySection = {
@@ -67,13 +63,12 @@ const sections: CapabilitySection[] = [
 
 const technologies = ['React', 'Next.js', 'TypeScript', 'React Native', 'NestJS', 'PostgreSQL', 'Firebase', 'Docker']
 
-export default function CapabilitiesEssay() {
-  const { localize, t } = useI18n()
-  const { openInquiry } = useProjectInquiry()
+export default function CapabilitiesEssay({ locale }: { locale: Locale }) {
+  const { localize, t } = getLocaleTranslator(locale)
 
   return (
     <div className={styles.essay}>
-      <RevealBlock className={styles.headingBlock}>
+      <div className={styles.headingBlock}>
         <div className={styles.headingCopy}>
           <p className={styles.eyebrow}>{localize('Мій підхід')}</p>
           <h2>{localize('Від ідеї до продукту, яким хочеться користуватися')}</h2>
@@ -84,18 +79,22 @@ export default function CapabilitiesEssay() {
             src="/assets/home-founder-avatar.png?v=20260926"
             alt={localize('Портрет автора')}
             fill
+            loading="lazy"
+            quality={65}
             sizes="132px"
           />
         </div>
-      </RevealBlock>
+      </div>
 
-      <RevealBlock className={styles.intro}>
+      <div className={styles.intro}>
         <div className={`${styles.portraitFrame} ${styles.mobilePortrait}`}>
           <Image
             className={styles.portrait}
             src="/assets/home-founder-avatar.png?v=20260926"
             alt={localize('Портрет автора')}
             fill
+            loading="lazy"
+            quality={65}
             sizes="(max-width: 760px) 31vw, 132px"
           />
         </div>
@@ -107,11 +106,11 @@ export default function CapabilitiesEssay() {
           <p className={styles.lead}>{localize('Мені завжди було мало просто «написати код і щоб працювало». Перед початком я намагаюся зрозуміти саму логіку проєкту: як людина буде ним користуватися, де можна прибрати зайві дії, що варто автоматизувати і як зробити систему зрозумілою ще до того, як користувач почне в ній розбиратися.')}</p>
           <p>{localize('Я створюю сайти, CRM-системи та мобільні застосунки і можу вести проєкт практично повністю: від структури та інтерфейсу до frontend, backend, бази даних, інтеграцій і запуску.')}</p>
         </div>
-      </RevealBlock>
+      </div>
 
       <div className={styles.capabilityList}>
         {sections.map(section => (
-          <RevealArticle key={section.number} className={styles.capability}>
+          <article key={section.number} className={styles.capability}>
             <div className={styles.capabilityMeta}>
               <span className={styles.number}>{section.number}</span>
               <span className={styles.category}>{localize(section.category)}</span>
@@ -120,17 +119,17 @@ export default function CapabilitiesEssay() {
               <h3>{localize(section.title)}</h3>
               {section.paragraphs.map(paragraph => <p key={paragraph}>{localize(paragraph)}</p>)}
             </div>
-          </RevealArticle>
+          </article>
         ))}
       </div>
 
-      <RevealBlock className={styles.conclusion}>
+      <div className={styles.conclusion}>
         <p className={styles.conclusionLabel}>{localize('ВИСНОВОК')}</p>
         <div className={styles.conclusionCopy}>
           <p>{localize('Для мене хороший продукт не закінчується на моменті, коли все просто «працює». Важливо, щоб ним було приємно користуватися сьогодні, легко розвивати завтра і не хотілося повністю переробляти через рік.')}</p>
           <p>{localize('Саме до такого результату я й намагаюся доводити кожен проєкт.')}</p>
         </div>
-      </RevealBlock>
+      </div>
 
       <div className={styles.footer}>
         <div>
@@ -139,58 +138,8 @@ export default function CapabilitiesEssay() {
             {technologies.map(technology => <span key={technology}>{technology}</span>)}
           </div>
         </div>
-        <button className={styles.cta} type="button" onClick={openInquiry}>
-          <span className={styles.ctaLabel}>{t('nav.discussProject')}</span>
-          <span className={styles.ctaDial} aria-hidden="true">
-            <ArrowUpRight className={styles.ctaIcon} strokeWidth={1.8} />
-          </span>
-        </button>
+        <CapabilitiesEssayCta label={t('nav.discussProject')} />
       </div>
     </div>
-  )
-}
-
-function useInView<T extends HTMLElement>() {
-  const elementRef = useRef<T>(null)
-  const [isInView, setIsInView] = useState(false)
-
-  useEffect(() => {
-    const element = elementRef.current
-    if (!element) return
-
-    if (!('IntersectionObserver' in window)) {
-      setIsInView(true)
-      return
-    }
-
-    const observer = new IntersectionObserver(([entry]) => {
-      setIsInView(entry.isIntersecting)
-    }, { threshold: 0.01 })
-
-    observer.observe(element)
-
-    return () => observer.disconnect()
-  }, [])
-
-  return { elementRef, isInView }
-}
-
-function RevealBlock({ children, className }: { children: ReactNode; className: string }) {
-  const { elementRef, isInView } = useInView<HTMLDivElement>()
-
-  return (
-    <div ref={elementRef} className={`${className} ${isInView ? styles.revealActive : ''}`}>
-      {children}
-    </div>
-  )
-}
-
-function RevealArticle({ children, className }: { children: ReactNode; className: string }) {
-  const { elementRef, isInView } = useInView<HTMLElement>()
-
-  return (
-    <article ref={elementRef} className={`${className} ${isInView ? styles.revealActive : ''}`}>
-      {children}
-    </article>
   )
 }

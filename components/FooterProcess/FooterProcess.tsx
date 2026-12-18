@@ -71,7 +71,8 @@ export default function FooterProcess() {
   }, [])
 
   useEffect(() => {
-    if (reduceMotion || !isVisible || !pageVisible) {
+    if (reduceMotion || !isVisible || !pageVisible || isPaused) {
+      lastFrameTimestamp.current = null
       return
     }
 
@@ -80,34 +81,32 @@ export default function FooterProcess() {
         lastFrameTimestamp.current = timestamp
       }
 
-      if (isPaused) {
-        lastFrameTimestamp.current = timestamp
-      } else {
-        processElapsed.current = (processElapsed.current + timestamp - lastFrameTimestamp.current) % PROCESS_LINE_DURATION
-        lastFrameTimestamp.current = timestamp
+      processElapsed.current = (processElapsed.current + timestamp - lastFrameTimestamp.current) % PROCESS_LINE_DURATION
+      lastFrameTimestamp.current = timestamp
 
-        const currentStep = Math.min(Math.floor(processElapsed.current / PROCESS_STEP_DURATION), processSteps.length - 1)
-        const stepProgress = currentStep === processSteps.length - 1
-          ? 0
-          : (processElapsed.current % PROCESS_STEP_DURATION) / PROCESS_STEP_DURATION
-        const pulsePosition = currentStep === processSteps.length - 1
-          ? 100
-          : ((currentStep + stepProgress) / (processSteps.length - 1)) * 100
-        const nextStep = Math.min(
-          Math.floor((processElapsed.current + PROCESS_TOUCH_LEAD) / PROCESS_STEP_DURATION),
-          processSteps.length - 1,
-        )
+      const currentStep = Math.min(Math.floor(processElapsed.current / PROCESS_STEP_DURATION), processSteps.length - 1)
+      const stepProgress = currentStep === processSteps.length - 1
+        ? 0
+        : (processElapsed.current % PROCESS_STEP_DURATION) / PROCESS_STEP_DURATION
+      const pulsePosition = currentStep === processSteps.length - 1
+        ? 100
+        : ((currentStep + stepProgress) / (processSteps.length - 1)) * 100
+      const nextStep = Math.min(
+        Math.floor((processElapsed.current + PROCESS_TOUCH_LEAD) / PROCESS_STEP_DURATION),
+        processSteps.length - 1,
+      )
 
-        lightPulseRef.current?.style.setProperty('--pulse-position', `${pulsePosition}%`)
-        setActiveStep(previousStep => previousStep === nextStep ? previousStep : nextStep)
-      }
-
-      frameId = window.requestAnimationFrame(animateProcess)
+      lightPulseRef.current?.style.setProperty('--pulse-position', `${pulsePosition}%`)
+      setActiveStep(previousStep => previousStep === nextStep ? previousStep : nextStep)
     }
 
-    let frameId = window.requestAnimationFrame(animateProcess)
+    animateProcess(window.performance.now())
+    const timerId = window.setInterval(() => animateProcess(window.performance.now()), 33)
 
-    return () => window.cancelAnimationFrame(frameId)
+    return () => {
+      window.clearInterval(timerId)
+      lastFrameTimestamp.current = null
+    }
   }, [isPaused, isVisible, pageVisible, reduceMotion])
 
   const handleBlur = (event: FocusEvent<HTMLElement>) => {

@@ -7,11 +7,11 @@ import MarketingHero from '../MarketingHero/MarketingHero'
 import PageSection from '../PageSection/PageSection'
 import SectionHeading from '../SectionHeading/SectionHeading'
 import TechnologyMarquee from '../TechnologyMarquee/TechnologyMarquee'
+import CapabilityShowcase from '../CapabilityShowcase/CapabilityShowcase'
+import CapabilitiesEssay from '../CapabilitiesEssay/CapabilitiesEssay'
 import styles from '../MarketingPages/MarketingPages.module.css'
 
-const CapabilityShowcase = dynamic(() => import('../CapabilityShowcase/CapabilityShowcase'))
 const FeatureSlider = dynamic(() => import('../FeatureSlider/FeatureSlider'))
-const CapabilitiesEssay = dynamic(() => import('../CapabilitiesEssay/CapabilitiesEssay'))
 
 const homeServiceLinks = [
   { path: '/services/web-development', labelKey: 'footer.webDevelopment' },
@@ -304,7 +304,7 @@ export default function HomePageContent({ locale }: HomePageContentProps) {
           title={localize('Що я створюю')}
           description={localize('Від першої ідеї до готового цифрового продукту — створюю рішення, які допомагають бізнесу працювати ефективніше.')}
         />
-        <CapabilityShowcase items={localizeCapabilities(localizedCapabilities, localize)} />
+        <CapabilityShowcase items={localizeCapabilities(localizedCapabilities, localize)} technologiesLabel={t('capability.technologies')} />
       </PageSection>
       <PageSection tone="raised" className={styles.projectsSection}>
         <SectionHeading
@@ -332,7 +332,7 @@ export default function HomePageContent({ locale }: HomePageContentProps) {
         <FeatureSlider items={mobileSlides} label={localize('Мобільні застосунки')} title={localize('Мобільні застосунки')} description={localize('Зручні мобільні продукти для iOS та Android із продуманим користувацьким досвідом.')} compact />
       </PageSection>
       <PageSection id="capabilities" className={styles.capabilitiesSection}>
-        <CapabilitiesEssay />
+        <CapabilitiesEssay locale={locale} />
       </PageSection>
       <PageSection className={styles.homeServicesSection}>
         <SectionHeading title={t('home.servicesTitle')} description={t('home.servicesDescription')} />

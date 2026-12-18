@@ -1,13 +1,10 @@
-'use client'
-
 import Image from 'next/image'
-import { useEffect, useRef, useState, type RefObject } from 'react'
-import { useI18n } from '../../lib/i18n'
 import type { CapabilityItem } from '../../lib/page-data'
 import styles from './CapabilityShowcase.module.css'
 
 type CapabilityShowcaseProps = {
   items: CapabilityItem[]
+  technologiesLabel: string
 }
 
 type CardPosition = 'top' | 'bottom'
@@ -33,12 +30,11 @@ function ShapeDefinitions() {
   )
 }
 
-function CapabilityCard({ item, position, cardRef }: {
+function CapabilityCard({ item, position, technologiesLabel }: {
   item: CapabilityItem
   position: CardPosition
-  cardRef: RefObject<HTMLElement | null>
+  technologiesLabel: string
 }) {
-  const { t } = useI18n()
   const isTop = position === 'top'
   const imageDimmedClass = item.imageDimmed === 'light'
     ? styles.imageDimmedLight
@@ -49,10 +45,7 @@ function CapabilityCard({ item, position, cardRef }: {
         : ''
 
   return (
-    <article
-      ref={cardRef}
-      className={`${styles.card} ${isTop ? styles.topCard : styles.bottomCard}`}
-    >
+    <article className={`${styles.card} ${isTop ? styles.topCard : styles.bottomCard}`}>
       <div className={`${styles.surface} ${isTop ? styles.topSurface : styles.bottomSurface}`}>
         <div className={styles.visual}>
           <div className={styles.visualFrame}>
@@ -62,6 +55,8 @@ function CapabilityCard({ item, position, cardRef }: {
                 src={item.image}
                 alt={item.imageAlt}
                 fill
+                loading="lazy"
+                quality={65}
                 sizes="(max-width: 900px) 100vw, 56vw"
               />
             </div>
@@ -75,7 +70,7 @@ function CapabilityCard({ item, position, cardRef }: {
           <div className={styles.copyBody}>
             <h3>{item.title}</h3>
             <p>{item.description}</p>
-            <div className={styles.stack} aria-label={`${t('capability.technologies')}: ${item.technologies.join(', ')}`}>
+            <div className={styles.stack} aria-label={`${technologiesLabel}: ${item.technologies.join(', ')}`}>
               {item.technologies.map(technology => <span key={technology}>{technology}</span>)}
             </div>
           </div>
@@ -94,7 +89,7 @@ function CapabilityCard({ item, position, cardRef }: {
   )
 }
 
-export default function CapabilityShowcase({ items }: CapabilityShowcaseProps) {
+export default function CapabilityShowcase({ items, technologiesLabel }: CapabilityShowcaseProps) {
   const pairs = Array.from({ length: Math.ceil(items.length / 2) }, (_, index) => items.slice(index * 2, index * 2 + 2))
 
   return (
@@ -105,120 +100,13 @@ export default function CapabilityShowcase({ items }: CapabilityShowcaseProps) {
 
         if (!topItem || !bottomItem) return null
 
-        return <CapabilityPair key={`${topItem.title}-${bottomItem.title}`} topItem={topItem} bottomItem={bottomItem} />
+        return (
+          <div className={styles.pair} key={`${topItem.title}-${bottomItem.title}`}>
+            <CapabilityCard item={topItem} position="top" technologiesLabel={technologiesLabel} />
+            <CapabilityCard item={bottomItem} position="bottom" technologiesLabel={technologiesLabel} />
+          </div>
+        )
       })}
-    </div>
-  )
-}
-
-function CapabilityPair({ topItem, bottomItem }: { topItem: CapabilityItem; bottomItem: CapabilityItem }) {
-  const pairRef = useRef<HTMLDivElement>(null)
-  const topCardRef = useRef<HTMLElement | null>(null)
-  const bottomCardRef = useRef<HTMLElement | null>(null)
-  const mobileFrameRef = useRef<number | null>(null)
-  const [isPairInView, setIsPairInView] = useState(false)
-
-  useEffect(() => {
-    const pair = pairRef.current
-    const topCard = topCardRef.current
-    const bottomCard = bottomCardRef.current
-    if (!pair || !topCard || !bottomCard) return
-
-    if (window.matchMedia('(max-width: 900px)').matches) {
-      const revealThreshold = 0.05
-      const revealRange = 0.45
-      const hiddenOffset = 170
-      const hiddenBrightness = 0.18
-      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      const cardProgress = { top: 0, bottom: 0 }
-
-      const setCardProgress = (card: HTMLElement, progress: number, direction: 'left' | 'right') => {
-        const offset = direction === 'left' ? -hiddenOffset * (1 - progress) : hiddenOffset * (1 - progress)
-        const brightness = hiddenBrightness + (1 - hiddenBrightness) * progress
-        const shadeOpacity = 1 - progress
-
-        card.style.setProperty('--mobile-card-x', `${offset}px`)
-        card.style.setProperty('--mobile-card-brightness', brightness.toFixed(3))
-        card.style.setProperty('--mobile-card-shade-opacity', shadeOpacity.toFixed(3))
-      }
-
-      const getCardProgress = (card: HTMLElement, cardKey: 'top' | 'bottom') => {
-        const rect = card.getBoundingClientRect()
-        const visibleHeight = Math.max(0, Math.min(rect.bottom, window.innerHeight) - Math.max(rect.top, 0))
-        const visibilityRatio = Math.min(1, visibleHeight / Math.max(rect.height, 1))
-        const currentProgress = cardProgress[cardKey]
-
-        if (visibilityRatio === 0) {
-          cardProgress[cardKey] = 0
-          return 0
-        }
-
-        if (currentProgress >= 1 || visibilityRatio < revealThreshold) return currentProgress
-
-        const nextProgress = Math.min(1, Math.max(0, (visibilityRatio - revealThreshold) / revealRange))
-        cardProgress[cardKey] = Math.max(currentProgress, nextProgress)
-
-        return cardProgress[cardKey]
-      }
-
-      const updateCardProgress = () => {
-        mobileFrameRef.current = null
-
-        if (reducedMotion) {
-          setCardProgress(topCard, 1, 'left')
-          setCardProgress(bottomCard, 1, 'right')
-          return
-        }
-
-        setCardProgress(topCard, getCardProgress(topCard, 'top'), 'left')
-        setCardProgress(bottomCard, getCardProgress(bottomCard, 'bottom'), 'right')
-      }
-
-      const scheduleCardProgress = () => {
-        if (mobileFrameRef.current !== null) return
-        mobileFrameRef.current = window.requestAnimationFrame(updateCardProgress)
-      }
-
-      scheduleCardProgress()
-
-      if (reducedMotion) return
-
-      window.addEventListener('scroll', scheduleCardProgress, { passive: true })
-      window.addEventListener('resize', scheduleCardProgress)
-
-      return () => {
-        window.removeEventListener('scroll', scheduleCardProgress)
-        window.removeEventListener('resize', scheduleCardProgress)
-        if (mobileFrameRef.current !== null) window.cancelAnimationFrame(mobileFrameRef.current)
-      }
-    }
-
-    if (!('IntersectionObserver' in window)) {
-      setIsPairInView(true)
-      return
-    }
-
-    const observer = new IntersectionObserver(([entry]) => {
-      setIsPairInView(entry.isIntersecting)
-    }, { threshold: 0.14 })
-
-    observer.observe(pair)
-
-    return () => observer.disconnect()
-  }, [])
-
-  return (
-    <div ref={pairRef} className={`${styles.pair} ${isPairInView ? styles.isEntered : ''}`}>
-      <CapabilityCard
-        item={topItem}
-        position="top"
-        cardRef={topCardRef}
-      />
-      <CapabilityCard
-        item={bottomItem}
-        position="bottom"
-        cardRef={bottomCardRef}
-      />
     </div>
   )
 }

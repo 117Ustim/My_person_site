@@ -37,6 +37,7 @@ const nextConfig: NextConfig = {
   },
   images: {
     minimumCacheTTL: 31536000,
+    formats: ['image/avif', 'image/webp'],
     qualities: [60, 65, 70, 75],
   },
   async headers() {

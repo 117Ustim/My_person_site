@@ -48,9 +48,9 @@ export default function MarketingHero({
     <section className={`${styles.hero} ${compact ? styles.compact : ''} ${variant === 'home' ? styles.homeHero : ''} ${variant === 'portfolio' ? styles.portfolioHero : ''}`}>
       <div className={styles.backgroundGlow} aria-hidden="true" />
       {showEarthGlobe ? <div className={styles.globeFrame}><DeferredEarthGlobe /></div> : null}
-      {leftImage ? <div className={`${styles.rockFrame} ${styles.leftRock}`}><Image className={styles.rock} src={leftImage} alt="" fill sizes="42vw" /></div> : null}
-      {rightImage ? <div className={`${styles.rockFrame} ${styles.rightRock} ${isFounderRock ? styles.founderRock : ''}`}><Image className={styles.rock} src={rightImage} alt="" fill sizes="42vw" /></div> : null}
-      {image ? <div className={styles.heroImageFrame}><Image className={styles.heroImage} src={image} alt={imageAlt} fill sizes={heroImageSizes} priority fetchPriority="high" /></div> : null}
+      {leftImage ? <div className={`${styles.rockFrame} ${styles.leftRock}`}><Image className={styles.rock} src={leftImage} alt="" fill quality={70} sizes="42vw" /></div> : null}
+      {rightImage ? <div className={`${styles.rockFrame} ${styles.rightRock} ${isFounderRock ? styles.founderRock : ''}`}><Image className={styles.rock} src={rightImage} alt="" fill quality={70} sizes="42vw" /></div> : null}
+      {image ? <div className={styles.heroImageFrame}><Image className={styles.heroImage} src={image} alt={imageAlt} fill quality={70} sizes={heroImageSizes} priority fetchPriority="high" /></div> : null}
 
       <div className={styles.content}>
         {eyebrow ? <span className={styles.eyebrow}>{eyebrow}</span> : null}

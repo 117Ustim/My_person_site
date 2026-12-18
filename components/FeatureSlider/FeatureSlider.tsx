@@ -35,9 +35,9 @@ export default function FeatureSlider({ items, label, title, description, revers
   const mobileProjectMenuRef = useRef<HTMLDivElement>(null)
   const mobileCarouselRef = useRef<HTMLDivElement>(null)
   const [activeIndex, setActiveIndex] = useState(0)
+  const [progressKey, setProgressKey] = useState(0)
   const [mobileCategoryIndex, setMobileCategoryIndex] = useState(0)
   const [mobileActiveIndex, setMobileActiveIndex] = useState(0)
-  const progressRef = useRef<HTMLSpanElement>(null)
   const [isVisible, setIsVisible] = useState(false)
   const [isMobileViewport, setIsMobileViewport] = useState(false)
 
@@ -77,28 +77,15 @@ export default function FeatureSlider({ items, label, title, description, revers
   useEffect(() => {
     if (items.length < 2 || !isVisible || isMobileViewport) return
 
-    let frame = 0
-    const startedAt = window.performance.now()
+    const timer = window.setTimeout(() => {
+      setActiveIndex(current => (current + 1) % items.length)
+    }, duration)
 
-    const update = (timestamp: number) => {
-      const elapsed = Math.min(timestamp - startedAt, duration)
-      progressRef.current?.style.setProperty('transform', `scaleX(${elapsed / duration})`)
-
-      if (elapsed >= duration) {
-        setActiveIndex(current => (current + 1) % items.length)
-        return
-      }
-
-      frame = window.requestAnimationFrame(update)
-    }
-
-    progressRef.current?.style.setProperty('transform', 'scaleX(0)')
-    frame = window.requestAnimationFrame(update)
-    return () => window.cancelAnimationFrame(frame)
-  }, [activeIndex, isMobileViewport, isVisible, items.length])
+    return () => window.clearTimeout(timer)
+  }, [activeIndex, isMobileViewport, isVisible, items.length, progressKey])
 
   const chooseSlide = (index: number) => {
-    progressRef.current?.style.setProperty('transform', 'scaleX(0)')
+    setProgressKey(current => current + 1)
     setActiveIndex(index)
   }
 
@@ -158,6 +145,7 @@ export default function FeatureSlider({ items, label, title, description, revers
   }, [mobileActiveIndex, mobileCategoryIndex])
 
   const imageSized = items.some(item => item.imageFit === 'contain' || item.imageSized)
+  const nextDesktopIndex = items.length > 1 ? (activeIndex + 1) % items.length : activeIndex
 
   return (
     <div className={`${styles.slider} ${reverse ? styles.reversed : ''} ${compact ? styles.compact : ''} ${imageSized ? styles.imageSized : ''} ${headingGap === 'spacious' ? styles.spaciousHeadingGap : ''}`} ref={sliderRef} aria-label={resolvedLabel}>
@@ -187,7 +175,7 @@ export default function FeatureSlider({ items, label, title, description, revers
                   </span>
                 </span>
                 <span className={styles.track} aria-hidden="true">
-                  {isActive ? <span className={styles.progress} ref={progressRef} /> : null}
+                  {isActive && isVisible ? <span className={styles.progress} key={`${item.title}-${progressKey}`} /> : null}
                 </span>
               </button>
             )
@@ -198,7 +186,9 @@ export default function FeatureSlider({ items, label, title, description, revers
       <div className={`${styles.visual} ${items[activeIndex].frameTone === 'coral' ? styles.coralVisual : ''}`}>
         {items.map((item, index) => (
           <div className={`${styles.slide} ${index === activeIndex ? styles.activeSlide : ''}`} key={`${item.title}-${item.image}`} aria-hidden={index !== activeIndex}>
-            <Image className={`${item.imageFit === 'contain' ? styles.containImage : ''} ${item.imagePosition === 'top' ? styles.topImage : ''}`} src={item.image} alt={item.imageAlt} fill loading="lazy" quality={70} sizes="(max-width: 820px) 100vw, 58vw" />
+            {index === activeIndex || index === nextDesktopIndex ? (
+              <Image className={`${item.imageFit === 'contain' ? styles.containImage : ''} ${item.imagePosition === 'top' ? styles.topImage : ''}`} src={item.image} alt={item.imageAlt} fill loading="lazy" quality={65} sizes="(max-width: 820px) 100vw, 58vw" />
+            ) : null}
             {item.portfolioProject || item.showPortfolioCard ? (
               <Link
                 className={styles.portfolioCard}
@@ -264,7 +254,7 @@ export default function FeatureSlider({ items, label, title, description, revers
                   alt={item.imageAlt}
                   fill
                   loading="lazy"
-                  quality={70}
+                  quality={65}
                   sizes="(max-width: 820px) calc(100vw - 48px), 100vw"
                 />
                 {item.portfolioProject || item.showPortfolioCard ? (

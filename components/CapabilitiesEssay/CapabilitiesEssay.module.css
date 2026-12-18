@@ -351,82 +351,6 @@
   transform: translate(1px, -1px) rotate(-14deg) scale(1.04);
 }
 
-.revealActive .headingCopy {
-  animation: essayHeadingReveal 1450ms cubic-bezier(0.33, 1, 0.68, 1) both;
-}
-
-.revealActive .portraitFrame {
-  animation: essayPortraitReveal 1400ms cubic-bezier(0.33, 1, 0.68, 1) 140ms both;
-}
-
-.revealActive .introMeta,
-.revealActive .capabilityMeta,
-.revealActive .conclusionLabel {
-  animation: essayMetaReveal 1100ms cubic-bezier(0.33, 1, 0.68, 1) both;
-}
-
-.revealActive .introCopy,
-.revealActive .capabilityCopy,
-.revealActive .conclusionCopy {
-  animation: essayCopyReveal 1350ms cubic-bezier(0.33, 1, 0.68, 1) 180ms both;
-}
-
-@keyframes essayHeadingReveal {
-  0% {
-    opacity: 0;
-    filter: blur(5px);
-    transform: translateY(26px);
-  }
-
-  100% {
-    opacity: 1;
-    filter: blur(0);
-    transform: translateY(0);
-  }
-}
-
-@keyframes essayPortraitReveal {
-  0% {
-    opacity: 0;
-    filter: blur(4px);
-    transform: translateY(18px) scale(0.96);
-  }
-
-  100% {
-    opacity: 1;
-    filter: blur(0);
-    transform: translateY(0) scale(1);
-  }
-}
-
-@keyframes essayMetaReveal {
-  0% {
-    opacity: 0;
-    filter: blur(3px);
-    transform: translateX(-18px);
-  }
-
-  100% {
-    opacity: 1;
-    filter: blur(0);
-    transform: translateX(0);
-  }
-}
-
-@keyframes essayCopyReveal {
-  0% {
-    opacity: 0;
-    filter: blur(4px);
-    transform: translateY(20px);
-  }
-
-  100% {
-    opacity: 1;
-    filter: blur(0);
-    transform: translateY(0);
-  }
-}
-
 @media (max-width: 760px) {
   .essay {
     padding-top: 8px;
@@ -542,17 +466,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .revealActive .headingCopy,
-  .revealActive .portraitFrame,
-  .revealActive .introMeta,
-  .revealActive .capabilityMeta,
-  .revealActive .conclusionLabel,
-  .revealActive .introCopy,
-  .revealActive .capabilityCopy,
-  .revealActive .conclusionCopy {
-    animation: none;
-  }
-
   .cta,
   .ctaDial,
   .ctaDial::before,

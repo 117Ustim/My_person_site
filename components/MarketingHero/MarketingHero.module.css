@@ -213,8 +213,8 @@
 .homeHero .word {
   animation: homeTitleRise 1400ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
   animation-delay: calc(var(--word-delay, 0ms) + 160ms);
-  color: rgb(var(--color-text-rgb) / 0.02);
-  filter: blur(8px);
+  color: var(--color-text);
+  opacity: 0;
   transform: translate3d(0, 32px, 0);
 }
 
@@ -256,7 +256,6 @@
     background 220ms ease,
     box-shadow 220ms ease,
     transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
-  will-change: clip-path;
   animation: homeActionExpand 1800ms linear 160ms backwards;
 }
 
@@ -345,51 +344,40 @@
 @keyframes homeTitleRise {
   0% {
     opacity: 0;
-    color: rgb(var(--color-text-rgb) / 0.02);
-    filter: blur(8px);
     transform: translate3d(0, 32px, 0);
   }
 
   62% {
     opacity: 0.8;
-    color: rgb(var(--color-text-rgb) / 0.72);
-    filter: blur(1.5px);
     transform: translate3d(0, -1px, 0);
   }
 
   100% {
     opacity: 1;
-    color: var(--color-text);
-    filter: blur(0);
     transform: translate3d(0, 0, 0);
   }
 }
 
 @keyframes homeActionExpand {
   0% {
-    box-shadow: 0 0 0 transparent;
-    clip-path: inset(calc(50% - 0.5px) calc(50% - 0.5px) round 999px);
-  }
-
-  23.3% {
-    clip-path: inset(0 calc(50% - 22px) round 999px);
+    opacity: 0;
+    transform: translateY(8px);
   }
 
   100% {
-    clip-path: inset(0 round 999px);
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
 @keyframes homeActionLabelReveal {
   0% {
     opacity: 0;
-    filter: blur(3px);
     transform: translate3d(0, 4px, 0);
   }
 
   100% {
     opacity: 1;
-    filter: blur(0);
     transform: translate3d(0, 0, 0);
   }
 }
