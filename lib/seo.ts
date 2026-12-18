@@ -18,19 +18,19 @@ const pageSeo: Record<Locale, Record<SeoPage, SeoPageData>> = {
   uk: {
     home: {
       path: '/',
-      title: 'Розробка сайтів, CRM і мобільних застосунків для бізнесу | AU Studio',
+      title: 'Розробка сайтів, CRM і мобільних застосунків | AU Studio',
       description: 'Сайти, CRM-системи та мобільні застосунки для бізнесу в Україні та за кордоном — від структури й дизайну до backend, інтеграцій і запуску.',
       openGraphLocale: 'uk_UA',
     },
     portfolio: {
       path: '/portfolio',
-      title: 'Портфоліо: сайти, CRM-системи та мобільні застосунки | AU Studio',
+      title: 'Портфоліо сайтів, CRM-систем і застосунків | AU Studio',
       description: 'Портфоліо цифрових продуктів для бізнесу: сайти, CRM-системи, внутрішні кабінети та мобільні застосунки.',
       openGraphLocale: 'uk_UA',
     },
     about: {
       path: '/about',
-      title: 'Full-stack розробник: сайти, CRM і мобільні застосунки | AU Studio',
+      title: 'Full-stack розробник: сайти, CRM та застосунки | AU Studio',
       description: 'Full-stack розробник, який створює сайти, CRM-системи та мобільні застосунки від структури й дизайну до backend, інтеграцій і запуску.',
       openGraphLocale: 'uk_UA',
     },
@@ -38,19 +38,19 @@ const pageSeo: Record<Locale, Record<SeoPage, SeoPageData>> = {
   ru: {
     home: {
       path: '/',
-      title: 'Разработка сайтов, CRM и мобильных приложений для бизнеса | AU Studio',
+      title: 'Разработка сайтов, CRM и мобильных приложений | AU Studio',
       description: 'Сайты, CRM-системы и мобильные приложения для бизнеса в Украине и за рубежом — от структуры и дизайна до backend, интеграций и запуска.',
       openGraphLocale: 'ru_RU',
     },
     portfolio: {
       path: '/portfolio',
-      title: 'Портфолио: сайты, CRM-системы и мобильные приложения | AU Studio',
+      title: 'Портфолио сайтов, CRM-систем и приложений | AU Studio',
       description: 'Портфолио цифровых продуктов для бизнеса: сайты, CRM-системы, внутренние кабинеты и мобильные приложения.',
       openGraphLocale: 'ru_RU',
     },
     about: {
       path: '/about',
-      title: 'Full-stack разработчик: сайты, CRM и мобильные приложения | AU Studio',
+      title: 'Full-stack разработчик: сайты, CRM и приложения | AU Studio',
       description: 'Full-stack разработчик, который создаёт сайты, CRM-системы и мобильные приложения от структуры и дизайна до backend, интеграций и запуска.',
       openGraphLocale: 'ru_RU',
     },
@@ -58,8 +58,8 @@ const pageSeo: Record<Locale, Record<SeoPage, SeoPageData>> = {
   en: {
     home: {
       path: '/',
-      title: 'Website, CRM and Mobile App Development Services | AU Studio',
-      description: 'Website development, custom CRM systems, and mobile app development for businesses in the US and worldwide — from structure and design to backend, integrations, and launch.',
+      title: 'Website, CRM and Mobile App Development | AU Studio',
+      description: 'Website, CRM, and mobile app development for businesses in the US and worldwide — from design and backend to launch.',
       openGraphLocale: 'en_US',
     },
     portfolio: {
@@ -70,7 +70,7 @@ const pageSeo: Record<Locale, Record<SeoPage, SeoPageData>> = {
     },
     about: {
       path: '/about',
-      title: 'Full-stack Developer: Websites, CRM and Mobile Apps | AU Studio',
+      title: 'Full-stack Developer: Websites, CRM & Apps | AU Studio',
       description: 'A full-stack developer creating websites, CRM systems, and mobile apps from structure and design to backend, integrations, and launch.',
       openGraphLocale: 'en_US',
     },
@@ -93,7 +93,7 @@ const serviceSeo: Record<Locale, Record<CoreServiceSlug, SeoPageData>> = {
     },
     'mobile-app-development': {
       path: '/services/mobile-app-development',
-      title: 'Розробка мобільних застосунків для iOS та Android | AU Studio',
+      title: 'Розробка мобільних застосунків iOS та Android | AU Studio',
       description: 'Індивідуальна розробка мобільних застосунків для iOS та Android: дизайн, функціональність, інтеграції, тестування та підготовка до публікації.',
       openGraphLocale: 'uk_UA',
     },
@@ -113,7 +113,7 @@ const serviceSeo: Record<Locale, Record<CoreServiceSlug, SeoPageData>> = {
     },
     'mobile-app-development': {
       path: '/services/mobile-app-development',
-      title: 'Разработка мобильных приложений для iOS и Android | AU Studio',
+      title: 'Разработка мобильных приложений iOS и Android | AU Studio',
       description: 'Индивидуальная разработка мобильных приложений для iOS и Android: дизайн, функциональность, интеграции, тестирование и подготовка к публикации.',
       openGraphLocale: 'ru_RU',
     },
@@ -133,7 +133,7 @@ const serviceSeo: Record<Locale, Record<CoreServiceSlug, SeoPageData>> = {
     },
     'mobile-app-development': {
       path: '/services/mobile-app-development',
-      title: 'Custom Mobile App Development for iOS & Android | AU Studio',
+      title: 'Mobile App Development for iOS & Android | AU Studio',
       description: 'Custom mobile app development for iOS and Android, including UI/UX design, React Native, backend integrations, testing, and release preparation.',
       openGraphLocale: 'en_US',
     },
@@ -307,7 +307,7 @@ const p2ServiceSeo: Record<Locale, Record<P2ServiceSlug, SeoPageData>> = {
     },
     'technical-seo': {
       path: '/services/technical-seo',
-      title: 'Technical SEO Audit & Implementation Services | AU Studio',
+      title: 'Technical SEO Audit & Implementation | AU Studio',
       description: 'Technical SEO audits and implementation for custom websites, covering crawlability, indexing, site architecture, JavaScript SEO, and technical fixes.',
       openGraphLocale: 'en_US',
     },

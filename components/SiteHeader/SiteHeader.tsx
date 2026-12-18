@@ -5,7 +5,7 @@ import { ArrowUpRight, Lightbulb, PanelsTopLeft, Smartphone, Sparkles } from 'lu
 import { usePathname, useRouter } from 'next/navigation'
 import { type MouseEvent, useEffect, useRef, useState } from 'react'
 import { localeLabels, type Locale, useI18n } from '../../lib/i18n'
-import { localizePath } from '../../lib/locale-routing'
+import { localizePath, stripLocalePrefix } from '../../lib/locale-routing'
 import BrandLogo from '../BrandLogo/BrandLogo'
 import { useProjectInquiry } from '../ProjectInquiry/ProjectInquiry'
 import styles from './SiteHeader.module.css'
@@ -24,7 +24,7 @@ type NavigationLink = {
 export default function SiteHeader() {
   const pathname = usePathname()
   const router = useRouter()
-  const { t, locale, setLocale } = useI18n()
+  const { t, locale } = useI18n()
   const { openInquiry } = useProjectInquiry()
   const [mobileOpen, setMobileOpen] = useState(false)
   const [mobileClosing, setMobileClosing] = useState(false)
@@ -181,7 +181,7 @@ export default function SiteHeader() {
               })}
             </div>
 
-            <LanguageSwitcher locale={locale} onChange={setLocale} label={t('common.language')} variant="desktop" />
+            <LanguageSwitcher locale={locale} label={t('common.language')} variant="desktop" />
 
             <button className={styles.cta} type="button" onClick={() => { closeMenus(); openInquiry() }}>
               <span className={styles.ctaTrace} aria-hidden="true" />
@@ -218,23 +218,25 @@ export default function SiteHeader() {
 
 function LanguageSwitcher({
   locale,
-  onChange,
   label,
   variant,
 }: {
   locale: Locale
-  onChange: (locale: Locale) => void
   label: string
   variant: 'desktop' | 'mobile'
 }) {
+  const pathname = usePathname()
   const [motion, setMotion] = useState<'left' | 'right' | null>(null)
   const languageOptions = Object.keys(localeLabels) as Locale[]
+  const pagePath = stripLocalePrefix(pathname)
 
-  const handleLanguageChange = (nextLocale: Locale) => {
-    if (nextLocale === locale) return
+  const handleLanguageChange = (nextLocale: Locale, event: MouseEvent<HTMLAnchorElement>) => {
+    if (nextLocale === locale) {
+      event.preventDefault()
+      return
+    }
 
     setMotion(languageOptions.indexOf(nextLocale) > languageOptions.indexOf(locale) ? 'right' : 'left')
-    onChange(nextLocale)
   }
 
   return (
@@ -246,15 +248,16 @@ function LanguageSwitcher({
     >
       <span className={styles.languageIndicator} aria-hidden="true" onAnimationEnd={() => setMotion(null)} />
       {languageOptions.map(item => (
-        <button
+        <Link
           className={`${styles.languageButton} ${locale === item ? styles.activeLanguage : ''}`}
-          type="button"
+          href={localizePath(item, pagePath)}
           key={item}
-          aria-pressed={locale === item}
-          onClick={() => handleLanguageChange(item)}
+          aria-current={locale === item ? 'page' : undefined}
+          aria-label={`${localeLabels[item]}${locale === item ? ' — поточна мова' : ''}`}
+          onClick={event => handleLanguageChange(item, event)}
         >
           {localeLabels[item]}
-        </button>
+        </Link>
       ))}
     </div>
   )
@@ -271,7 +274,7 @@ type MobileMenuProps = {
 }
 
 function MobileMenu({ links, open, closing, onClose, onNavigate, onContactClick, onOpenInquiry }: MobileMenuProps) {
-  const { t, locale, setLocale } = useI18n()
+  const { t, locale } = useI18n()
 
   if (!open) return null
 
@@ -327,7 +330,7 @@ function MobileMenu({ links, open, closing, onClose, onNavigate, onContactClick,
 
         <div className={styles.mobileLanguageRow}>
           <span>{t('common.language')}</span>
-          <LanguageSwitcher locale={locale} onChange={setLocale} label={t('common.language')} variant="mobile" />
+          <LanguageSwitcher locale={locale} label={t('common.language')} variant="mobile" />
         </div>
         <button className={styles.mobileCta} type="button" onClick={() => { onClose(); onOpenInquiry() }}>
           <span className={styles.ctaTrace} aria-hidden="true" />

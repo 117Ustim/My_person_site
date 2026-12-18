@@ -15,8 +15,8 @@ function LocalizedLoading() {
   const { t } = useI18n()
 
   return (
-    <main className={styles.loading}>
+    <div className={styles.loading} role="status" aria-live="polite" aria-label={t('loading')}>
       <span className={styles.loadingText}>{t('loading')}</span>
-    </main>
+    </div>
   )
 }

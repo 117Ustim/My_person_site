@@ -181,7 +181,7 @@ export const p2ServiceContent: Record<Locale, Record<P2ServiceSlug, ServiceConte
         'Після публікації сайту з часом можуть виникати нові технічні завдання. Потрібно оновлювати інформацію, виправляти помилки, додавати функціональність, перевіряти інтеграції та адаптувати продукт до змін у бізнесі.',
         'Якщо сайт створив інший розробник, який більше не займається проєктом, навіть невелика технічна проблема може стати складним завданням для власника компанії.',
         'Непрацююча форма заявки, помилка оформлення замовлення або проблеми з відображенням сторінок можуть заважати клієнтам користуватися сайтом. Я допомагаю діагностувати та вирішувати такі задачі в межах погодженого обсягу.',
-        'Можна звернутися як з разовим завданням, так і для обговорення регулярного технічного супроводу. Можливість і формат роботи визначаються після аналізу конкретного сайту.',
+        'Можна звернутися як з разовим завданням, так і для обговорення регулярного обслуговування сайту. Можливість і формат роботи визначаються після аналізу конкретного сайту.',
       ],
       benefitsTitle: 'Чому важливо підтримувати сайт у робочому стані?',
       benefits: [
@@ -527,7 +527,7 @@ export const p2ServiceContent: Record<Locale, Record<P2ServiceSlug, ServiceConte
         'Со временем компания может менять услуги, расширять ассортимент, выходить на новые рынки и работать с другой аудиторией. Но сайт, созданный несколько лет назад, не всегда отражает эти изменения.',
         'Устаревший дизайн, неудобная навигация, слабая мобильная версия или недостаточно понятная презентация услуг могут влиять на впечатление потенциальных клиентов.',
         'Даже если компания предлагает качественный продукт, посетитель не всегда сможет оценить его преимущества из-за неудобного или неактуального сайта. При этом меньше заявок не всегда объясняется дизайном: важны также качество трафика, предложение, цена, репутация и другие факторы бизнеса.',
-        'Редизайн позволяет пересмотреть существующий цифровой продукт, сохранить его сильные стороны и улучшить то, что больше не соответствует задачам бизнеса. Я помогаю определить изменения с практической пользой, а не ограничиваться новыми цветами и изображениями.',
+        'Редизайн позволяет пересмотреть существующий цифровой продукт, сохранить его сильные стороны и улучшить то, что больше не соответствует задачам бизнеса. Если вы хотите заказать редизайн сайта, включая редизайн интернет-магазина, я помогаю определить изменения с практической пользой, а не ограничиваться новыми цветами и изображениями.',
       ],
       benefitsTitle: 'Что может измениться после профессионального редизайна сайта?',
       benefits: [
@@ -676,7 +676,7 @@ export const p2ServiceContent: Record<Locale, Record<P2ServiceSlug, ServiceConte
         { question: 'Можно ли поддерживать интернет-магазин и интеграции?', answer: 'Да, если текущая технология, доступы и состояние проекта позволяют проверять и менять соответствующие сценарии.' },
       ],
       ctaTitle: 'Нужен разработчик, который поможет поддерживать ваш сайт?',
-      ctaDescription: 'Независимо от того, нужно ли исправить одну ошибку, обновить функциональность или организовать регулярное техническое сопровождение, можно начать с обсуждения вашей задачи. Отправьте ссылку на сайт и расскажите, какие проблемы нужно решить или какие изменения вы планируете. Помогу определить возможный подход, необходимый объём работ и согласовать условия сотрудничества.',
+      ctaDescription: 'Независимо от того, нужно ли исправить одну ошибку, обновить функциональность, заказать обслуживание сайта или организовать регулярное техническое сопровождение, можно начать с обсуждения вашей задачи. Отправьте ссылку на сайт и расскажите, какие проблемы нужно решить или какие изменения вы планируете. Помогу определить возможный подход, необходимый объём работ и согласовать условия сотрудничества.',
       ctaAction: 'Обсудить поддержку моего сайта',
     },
     'technical-seo': {
@@ -878,7 +878,7 @@ export const p2ServiceContent: Record<Locale, Record<P2ServiceSlug, ServiceConte
       breadcrumbCurrent: 'SaaS development',
       eyebrow: 'CUSTOM SOFTWARE-AS-A-SERVICE DEVELOPMENT',
       title: 'Custom SaaS Development for Your Digital Business',
-      description: "Build your own software service for customers and businesses. I develop custom SaaS platforms with user accounts, access management, subscription functionality, and an architecture designed around your product's growth.",
+      description: "Build your own software service for customers and businesses. I provide SaaS platform development with user accounts, access management, subscription functionality, and an architecture designed around your product's growth.",
       heroCtaAction: 'Discuss Your SaaS Idea',
       investmentCtaAction: 'Discuss Your SaaS Idea',
       introTitle: 'SaaS is a product model, not a technology',
@@ -959,7 +959,7 @@ export const p2ServiceContent: Record<Locale, Record<P2ServiceSlug, ServiceConte
         'A company can change its services, expand its offer, enter new markets, and speak to a different audience. A website built several years ago does not always reflect those changes.',
         'An outdated visual system, difficult navigation, weak mobile experience, or unclear service presentation can affect how potential customers perceive the business.',
         'Even when the offer is strong, visitors may not understand its value through an inconvenient or outdated website. Fewer enquiries are not always caused by design: traffic quality, the offer, pricing, reputation, and other business factors matter too.',
-        'A redesign reviews the existing digital product, keeps what is valuable, and improves what no longer fits the business. I focus on practical changes rather than replacing colours and images for their own sake.',
+        'A redesign reviews the existing digital product, keeps what is valuable, and improves what no longer fits the business. For a small business website redesign, I focus on practical changes rather than replacing colours and images for their own sake.',
       ],
       benefitsTitle: 'What can change after a professional website redesign?',
       benefits: [
@@ -1044,7 +1044,7 @@ export const p2ServiceContent: Record<Locale, Record<P2ServiceSlug, ServiceConte
       introParagraphs: [
         'After a website goes live, new technical tasks appear over time. Information needs updating, errors need fixing, functionality changes, integrations need checking, and the product needs to follow the business.',
         'When the original developer is no longer involved, even a small technical problem can become a difficult task for a business owner. A broken enquiry form, checkout issue, or rendering problem can stop visitors from completing an important action.',
-        'I help investigate and address website tasks within an agreed scope. The work can start with one issue or become a separate conversation about ongoing maintenance.',
+        'I help investigate and address website tasks within an agreed scope. The work can start with one issue or become a separate conversation about monthly website maintenance and ongoing support.',
         'The possible format follows the actual website: its stack, access, dependencies, critical flows, and the condition of the existing code. A permanent schedule or 24/7 support is not assumed by default.',
       ],
       benefitsTitle: 'Why keep a website technically maintained?',

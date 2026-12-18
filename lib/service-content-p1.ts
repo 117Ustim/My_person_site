@@ -221,7 +221,7 @@ export const p1ServiceContent: Record<Locale, Record<P1ServiceSlug, ServiceConte
         'Щодня співробітники можуть витрачати години на перенесення інформації між таблицями, обробку заявок, перевірку оплат, надсилання повідомлень, підготовку звітів та інші повторювані завдання.',
         'Окремо кожна операція здається незначною. Але коли таких дій багато, вони забирають час, ускладнюють контроль та створюють додаткові ризики помилок.',
         'Автоматизація бізнес-процесів допомагає передати частину цих операцій цифровим системам, залишаючи співробітникам завдання, які потребують уваги, професійних рішень та спілкування з клієнтами.',
-        'Я допомагаю визначити, які процеси доцільно автоматизувати, як організувати обмін інформацією та яке технічне рішення відповідає потребам вашої компанії. Не обов’язково створювати масштабну систему: іноді достатньо автоматизувати один процес або зв’язати вже використовувані інструменти.',
+        'Я допомагаю визначити, які процеси доцільно автоматизувати, як організувати обмін інформацією та яке технічне рішення відповідає потребам вашої компанії. Для автоматизації бізнес-процесів підприємства не обов’язково створювати масштабну систему: іноді достатньо автоматизувати один процес або зв’язати вже використовувані інструменти.',
       ],
       benefitsTitle: 'Що може змінитися у вашому бізнесі після автоматизації',
       benefits: [
@@ -577,7 +577,7 @@ export const p1ServiceContent: Record<Locale, Record<P1ServiceSlug, ServiceConte
       ],
       faqTitle: 'Поширені запитання про розробку інтернет-магазинів',
       faq: [
-        { question: 'Скільки коштує створення інтернет-магазину?', answer: 'Вартість визначається індивідуально та залежить від обсягу робіт, складності проєкту, функціональності й необхідних інтеграцій. Остаточні умови погоджуємо після обговорення вашого завдання.' },
+        { question: 'Скільки коштує розробка інтернет-магазину?', answer: 'Вартість розробки інтернет-магазину визначається індивідуально та залежить від обсягу робіт, складності проєкту, функціональності й необхідних інтеграцій. Остаточні умови погоджуємо після обговорення вашого завдання.' },
         { question: 'Скільки часу займає розробка?', answer: 'Терміни реалізації залежать від обсягу та складності проєкту. Після обговорення визначаємо необхідні етапи роботи та погоджуємо терміни.' },
         { question: 'Чи можна створити магазин без Shopify або WordPress?', answer: 'Так. Я спеціалізуюся на індивідуальній розробці з нуля, коли дизайн і функціональність визначаються потребами бізнесу. Готові платформи також можуть бути доречними для окремих задач.' },
         { question: 'Чи зможу я самостійно додавати товари?', answer: 'Так, якщо адміністративна панель і керування каталогом входять до погодженого обсягу. Структуру полів і права доступу визначаємо під ваш процес.' },
@@ -1125,7 +1125,7 @@ export const p1ServiceContent: Record<Locale, Record<P1ServiceSlug, ServiceConte
         { question: 'Как понять, с какого процесса начать?', answer: 'Выберите процесс, который часто повторяется, имеет понятное начало и завершение, создаёт много ручных шагов и имеет доступные для измерения показатели.' },
       ],
       ctaTitle: 'Какие операции в вашем бизнесе до сих пор выполняются вручную?',
-      ctaDescription: 'Расскажите, как работает ваша компания, какие задачи регулярно повторяются и где сотрудники тратят больше всего времени. Не обязательно иметь готовое техническое задание или знать, какую систему нужно создать. Помогу проанализировать задачу, определить возможности автоматизации и сформировать план реализации.',
+      ctaDescription: 'Расскажите, как работает ваша компания, какие задачи регулярно повторяются и где сотрудники тратят больше всего времени. Если вы планируете заказать автоматизацию бизнес-процессов под ключ, не обязательно иметь готовое техническое задание или знать, какую систему нужно создать. Помогу проанализировать задачу, определить возможности автоматизации и сформировать план реализации.',
       ctaAction: 'Обсудить мой бизнес-процесс',
       investmentCtaAction: 'Обсудить задачу по автоматизации',
     },
@@ -1312,14 +1312,14 @@ export const p1ServiceContent: Record<Locale, Record<P1ServiceSlug, ServiceConte
       breadcrumbHome: 'Главная',
       breadcrumbCurrent: 'Разработка MVP',
       eyebrow: 'ПЕРВАЯ ВЕРСИЯ ПРОДУКТА',
-      title: 'Разработка MVP для проверки цифровой идеи',
-      description: 'Помогаю определить приоритетную версию продукта, реализовать ключевые сценарии и подготовить MVP к проверке реальными пользователями.',
+      title: 'Разработка и создание MVP-продукта для проверки цифровой идеи',
+      description: 'Помогаю определить приоритетную версию продукта, выполнить разработку MVP-продукта, реализовать ключевые сценарии и подготовить первую версию к проверке реальными пользователями.',
       introTitle: 'MVP — не урезанный продукт, а честный тест главной гипотезы',
       intro: 'Хорошо спроектированный MVP отвечает на конкретный вопрос: нужен ли пользователям этот сценарий и работает ли он в реальном контексте.',
       introParagraphs: [
         'Хорошо спроектированный MVP отвечает на конкретный вопрос: нужен ли пользователям этот сценарий и работает ли он в реальном контексте.',
         'Я помогаю отделить обязательные функции первого запуска от идей, которые можно проверить позже, и собрать техническую основу без лишней сложности.',
-        'MVP может быть веб-приложением, мобильным приложением, каталогом, CRM-модулем или другой первой версией цифрового продукта.',
+        'MVP может быть веб-приложением, мобильным приложением, каталогом, CRM-модулем или другой первой версией цифрового продукта, если нужно проверить идею до полноценной разработки.',
       ],
       details: {
         optionsTitle: 'Для каких продуктов подходит MVP',
@@ -2018,13 +2018,13 @@ export const p1ServiceContent: Record<Locale, Record<P1ServiceSlug, ServiceConte
       breadcrumbCurrent: 'MVP development',
       eyebrow: 'THE FIRST PRODUCT VERSION',
       title: 'MVP Development for Validating a Digital Idea',
-      description: 'I help define a focused first product version, build the key flows, and prepare an MVP for validation with real users.',
+      description: 'I provide custom MVP software development and MVP development for startups and product teams: define a focused first version, build the key flows, and prepare it for validation with real users.',
       introTitle: 'An MVP is not a cut-down product; it is an honest test of the main hypothesis',
       intro: 'A well-shaped MVP answers a specific question: do users need this flow, and does it work in a real context?',
       introParagraphs: [
         'A well-shaped MVP answers a specific question: do users need this flow, and does it work in a real context?',
         'I help separate must-have launch features from ideas that can wait, then build a technical foundation without unnecessary complexity.',
-        'An MVP can be a web application, mobile app, catalog, CRM module, or another first version of a digital product.',
+        'An MVP can be a web application, mobile app, catalog, CRM module, or another first version of a digital product. Startup MVP development is useful when a team needs evidence before expanding the scope.',
       ],
       details: {
         optionsTitle: 'What products can start as an MVP',
@@ -2070,8 +2070,8 @@ export const p1ServiceContent: Record<Locale, Record<P1ServiceSlug, ServiceConte
         ],
         investmentTitle: 'What affects the MVP budget',
         investment: [
-          'The budget depends on platforms, key flows, roles, backend, integrations, and the requirements of the validation plan.',
-          'The best way to control scope is to define one hypothesis, one priority path, and the features without which the test cannot happen.',
+          'MVP development cost depends on platforms, key flows, roles, backend, integrations, and the requirements of the validation plan.',
+          'Custom MVP development is easier to control when we define one hypothesis, one priority path, and the features without which the test cannot happen.',
         ],
         afterLaunchTitle: 'What happens after the first launch',
         afterLaunch: [

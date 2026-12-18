@@ -1,0 +1,43 @@
+Проверка,Охват,Ожидание,Факт,Статус,Комментарий
+Полнота семантики,412 строк,412,412,PASS,Все строки этапа 3 перенесены в итоговую карту.
+Распределение языков,keyword map,uk 99 / ru 133 / en 180,"uk 99 / ru 133 / en 180",PASS,Сверено с исходной картой этапа 3.
+Уникальность ключ + язык,keyword map,412 уникальных,412,PASS,Потерянных или продублированных пар не обнаружено.
+Итоговое покрытие,412 строк,"236 natural / 105 exact / 28 semantic / 32 partial / 11 excluded","236 / 105 / 28 / 32 / 11",PASS,Проверено по фактическому содержимому и индивидуальным решениям.
+Ограничение performance,итоговая карта,22 строки,22,PASS,Статус ограничения оставлен только для запросов о скорости/оптимизации сайта.
+Sitemap,локальный production,126 URL,126,PASS,Sitemap разобран локально.
+HTTP страницы,126 URL,126 × 200,126 × 200,PASS,Локальный production-сервер.
+Один main,126 URL,126,126,PASS,Loader не создаёт второй landmark main.
+Один H1,126 URL,126,126,PASS,Проверено в SSR HTML.
+Title/description,126 URL,126/126,126/126,PASS,Все страницы имеют metadata; контрольный порог длины соблюдён.
+Уникальность metadata,126 URL,126/126,title 126; description 126; canonical 126,PASS,Проверена уникальность внутри sitemap.
+Canonical,126 URL,126,126,PASS,Canonical присутствует у всех страниц.
+hreflang,126 URL,126 × 4,126 × 4,PASS,"uk/ru/en/x-default."
+HTML language,126 URL,126,126,PASS,lang присутствует.
+Языковые переключатели,126 URL,3 anchor / 0 button,126 / 126,PASS,Переключатель переведён на реальные локализованные ссылки.
+JSON-LD,126 URL,"126 скриптов, 0 ошибок","126 скриптов, 0 ошибок",PASS,Синтаксически разобрано локально; внешний Rich Results Test не запускался.
+JSON-LD типы,локальные страницы,исторический состав сохранён,"ProfessionalService 126; WebSite 126; Article 27; BreadcrumbList 114; FAQPage 63; Service 36; CreativeWork 51",PASS,Типы сохранены.
+Legacy redirects,51 URL,51 × 308 → 200,51 × 308; 51 targets 200,PASS,Query-пути портфолио проверены без цепочек.
+TypeScript,репозиторий,exit 0,exit 0,PASS,npx tsc --noEmit --pretty false.
+Production build,репозиторий,exit 0,exit 0,PASS,npm run build; 134 маршрута сгенерированы.
+Lint,репозиторий,доступен script,script отсутствует,NOT VERIFIED,В package.json нет lint script.
+Automated tests,репозиторий,доступен test script,script отсутствует,NOT VERIFIED,В package.json нет test script; поведение проверяется smoke-тестами.
+Lighthouse/PageSpeed,в рамках ТЗ,не менять performance,не запускался,NOT VERIFIED,Глобус и performance scope намеренно не трогались.
+OpenSEO/GSC/GA4,внешние read-only данные,проект и подключения доступны,"project f1c54ed9; GSC подключён; GA подключён; GA organic 0/0",PASS,Использованы бесплатные read-only запросы; paid research не запускался.
+Analytics runtime,production,DebugView,не запускался,NOT VERIFIED,Проверен исходный код и безопасный локальный API; реальные сообщения не отправлялись.
+Форма,локальный API,без реальных сообщений,"GET 405; invalid POST 400; honeypot 202",PASS,Внешняя доставка не вызывалась.
+Браузерный smoke,10 маршрутов × desktop/mobile,"20 HTTP 200; без JS-ошибок; CTA/форма/язык","20 PASS; canvas 1 desktop + 1 mobile",PASS,Изолированный headless Chromium; реальные сообщения не отправлялись.
+Public production,https://117m.com.ua,новая версия опубликована,не изменялся,NOT VERIFIED,"Commit, push и deploy запрещены текущим ТЗ; результаты относятся к localhost."
+Финальная браузерная проверка,216 service + 6 globe,222 PASS,216 service + 6 globe PASS,PASS,"Headless Chromium; шесть viewport, CTA, оглавление, language menu, overflow, JavaScript и canvas глобуса."
+Повторная проверка 1024x768,36 service URL,36 PASS,36 PASS,PASS,"Повтор с локальным GA mock; первоначальные ERR_NETWORK_CHANGED/ERR_INTERNET_DISCONNECTED от изолированной среды не воспроизводятся как ошибки приложения."
+Повторная проверка 1440x900,36 service URL,36 PASS,36 PASS,PASS,"Повтор с локальным GA mock; JavaScript-флаги первого harness не воспроизводятся."
+Lighthouse Mobile/Desktop,72 измерения,72 результата,72 NOT VERIFIED,NOT VERIFIED,"CLI Lighthouse отсутствует; установка запрещена текущим ТЗ. Новые performance-цифры не выдаются за доказательство отсутствия регрессии."
+Analytics mock,события и contact API,все сценарии PASS,все сценарии PASS,PASS,"page_view/config, contact_click, contact_channel_click, generate_lead, error, ignored, duplicate и WhatsApp без ложного lead; внешние запросы блокировались."
+Live GA4 DebugView,production analytics,событие в рабочей аналитике,не проверялось,NOT VERIFIED,"Безопасный mock-тест не заменяет live DebugView."
+Production settings,localhost production,robots/sitemap/canonical/security,проверено,PASS,"robots Allow / и Disallow /api/; sitemap 126 URL; canonical и 4 hreflang; security headers; noindex отсутствует."
+Preview settings,VERCEL_ENV=preview,preview noindex/robots/sitemap/analytics,source-configured,PASS,"По исходной конфигурации preview получает X-Robots-Tag noindex, robots Disallow /, пустой sitemap и отключённую GA; live preview не проверялся."
+Live preview smoke,preview deployment,HTTP и заголовки,не проверялось,NOT VERIFIED,"Нет отдельного разрешения на публикацию/доступ к preview deployment."
+Contact API safety,localhost API,GET/invalid/oversized/honeypot,405/400/413/202,PASS,"Доставка валидной заявки и live Redis intentionally не запускались."
+Public URL completeness,126 sitemap URL,126 × 200,126 × 200,PASS,"Все URL из локального sitemap подтверждены после финальной сборки."
+Keyword records,412 final records,412 unique,412 unique,PASS,"uk 99 / ru 133 / en 180; исходное ядро 296: uk 72 / ru 96 / en 128; потерянных пар нет."
+Dependency audit,npm audit --offline,0 vulnerabilities,0 vulnerabilities,PASS,"Зависимости не обновлялись."
+Final readiness,release decision,READY FOR DEPLOY or READY WITH WARNINGS,READY WITH WARNINGS,NOT VERIFIED,"Итоговый объективный статус: READY WITH WARNINGS; Lighthouse, live production/preview, GA4 DebugView, Redis и реальная доставка остаются NOT VERIFIED. Commit, push и deploy не выполнялись."

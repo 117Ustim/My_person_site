@@ -368,9 +368,9 @@ export const p2ServiceDetails: P2Details = {
         { label: 'Розробка інтернет-магазинів', path: '/services/ecommerce-development' },
         { label: 'Автоматизація бізнесу', path: '/services/business-automation' },
       ],
-      investmentTitle: 'Скільки коштує технічна підтримка сайту?',
+      investmentTitle: 'Скільки коштує обслуговування сайту та технічна підтримка?',
       investment: [
-        'Вартість технічної підтримки визначається індивідуально після обговорення завдань, аналізу сайту та оцінки необхідного обсягу робіт.',
+        'Ціна обслуговування сайту та технічної підтримки визначається індивідуально після обговорення завдань, аналізу сайту та оцінки необхідного обсягу робіт.',
         'Для одного проєкту може бути достатньо разового виправлення помилки, тоді як інший потребує регулярного супроводу, оновлень та розвитку функціональності.',
         'Після аналізу визначаємо необхідний обсяг робіт, індивідуальну вартість, терміни та умови технічного супроводу. Можна звернутися як з окремим технічним завданням, так і для обговорення регулярної співпраці.',
       ],
@@ -1003,7 +1003,7 @@ export const p2ServiceDetails: P2Details = {
       ],
       investmentTitle: 'Сколько стоит редизайн сайта?',
       investment: [
-        'Стоимость редизайна определяется индивидуально после анализа существующего сайта и обсуждения необходимых изменений. Для одного проекта достаточно обновить несколько страниц и мобильный интерфейс, а другому нужна перестройка структуры, дизайна и технической реализации.',
+        'Если вы хотите заказать редизайн сайта, стоимость определяется индивидуально после анализа существующего сайта и обсуждения необходимых изменений. Для одного проекта достаточно обновить несколько страниц и мобильный интерфейс, а другому нужен редизайн интернет-магазина с перестройкой структуры, дизайна и технической реализации.',
         'На объём влияют текущее техническое состояние, количество страниц, сложность дизайна, структура, контент, функциональность, интеграции, языковые версии, SEO-требования, перенос данных, тестирование и подготовка к запуску. До начала согласуем объём, индивидуальную стоимость, сроки и этапы.',
       ],
       investmentFactorsTitle: 'На оценку влияют',
@@ -1112,11 +1112,11 @@ export const p2ServiceDetails: P2Details = {
         { label: 'Разработка интернет-магазинов', path: '/services/ecommerce-development' },
         { label: 'Автоматизация бизнеса', path: '/services/business-automation' },
       ],
-      investmentTitle: 'Сколько стоит техническая поддержка сайта?',
+      investmentTitle: 'Сколько стоит обслуживание сайта и техническая поддержка?',
       investment: [
-        'Стоимость технической поддержки определяется индивидуально после обсуждения задач, анализа сайта и оценки необходимого объёма работ.',
-        'Для одного проекта может быть достаточно разового исправления ошибки, тогда как другому нужны регулярное сопровождение, обновления и развитие функциональности.',
-        'После анализа согласуем необходимый объём работ, индивидуальную стоимость, сроки и условия технического сопровождения. Можно обратиться как с отдельной технической задачей, так и для обсуждения регулярного сотрудничества.',
+        'Цена обслуживания сайта и технической поддержки определяется индивидуально после обсуждения задач, анализа сайта и оценки необходимого объёма работ.',
+        'Для одного проекта может быть достаточно разового исправления ошибки, тогда как другому нужны регулярное сопровождение, ежемесячная поддержка сайта, обновления и развитие функциональности.',
+        'После анализа согласуем необходимый объём работ, индивидуальную стоимость, сроки и условия технического сопровождения. Можно заказать обслуживание сайта как отдельную техническую задачу или обсудить регулярное сотрудничество.',
       ],
       investmentFactorsTitle: 'На объём работ влияют',
       investmentFactors: [
@@ -1295,7 +1295,7 @@ export const p2ServiceDetails: P2Details = {
       ],
       investmentTitle: 'Сколько стоит технический SEO-аудит сайта?',
       investment: [
-        'Стоимость определяется индивидуально после понимания сайта и задачи. На оценку влияют количество страниц и шаблонов, архитектура, локали, технический стек, URL и состояние индексации.',
+        'Цена SEO-аудита сайта определяется индивидуально после понимания сайта и задачи. На оценку влияют количество страниц и шаблонов, архитектура, локали, технический стек, URL и состояние индексации.',
         'Также важны доступ к Google Search Console и исходному коду, объём данных, глубина проверки, техническое задание, внедрение и повторная проверка.',
         'Аудит, подготовка brief, реализация исправлений и recheck — отдельные этапы, которые можно согласовать вместе или поэтапно. Фиксированную стоимость до анализа сайта я не называю.',
       ],
@@ -1610,7 +1610,7 @@ export const p2ServiceDetails: P2Details = {
       ],
       investmentTitle: 'Custom SaaS development cost is assessed individually',
       investment: [
-        'It would be misleading to name a fixed cost without reviewing the product. We first need to understand the users, problem, roles, data, and required flows.',
+        'SaaS development costs depend on the product context, so it would be misleading to name a fixed amount without reviewing the users, problem, roles, data, and required flows.',
         'We then agree the first-version boundaries, integrations, billing logic, testing requirements, data migration, and the approach to continued development. Complex products are easier to manage in focused stages.',
       ],
       investmentFactorsTitle: 'The estimate depends on',
@@ -1747,7 +1747,7 @@ export const p2ServiceDetails: P2Details = {
       ],
       investmentTitle: 'How much does a website redesign cost?',
       investment: [
-        'Website redesign costs are estimated individually after reviewing the existing website and discussing the required improvements. One project may need a few updated pages and a mobile interface, while another may need a full structure, design, and implementation review.',
+        'A website redesign quote is prepared individually after reviewing the existing website and discussing the required improvements. For a small business website redesign, one project may need a few updated pages and a mobile interface, while another may need a full structure, design, and implementation review.',
         'The scope depends on the technical state, page count, design complexity, structure, content, functionality, integrations, locales, SEO requirements, data migration, testing, and launch preparation. Before work begins, we agree the scope, individual cost, timeline, and stages.',
       ],
       investmentFactorsTitle: 'The estimate depends on',
@@ -1859,7 +1859,7 @@ export const p2ServiceDetails: P2Details = {
       investmentTitle: 'How much does website maintenance cost?',
       investment: [
         'Website maintenance cost is determined individually after discussing the task, reviewing the website, and assessing the required scope of work.',
-        'One project may need a one-off bug fix, while another may need regular support, updates, and gradual functionality improvements.',
+        'One project may need a one-off bug fix, while another may need monthly website maintenance, regular support, updates, and gradual functionality improvements.',
         'After the review, we agree the required scope, individual cost, timeline, and support terms. You can bring a single technical task or discuss regular collaboration.',
       ],
       investmentFactorsTitle: 'What affects the scope',

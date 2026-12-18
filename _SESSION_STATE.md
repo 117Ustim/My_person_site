@@ -1,5 +1,29 @@
 # Session state
 
+- 2026-12-18 — Завершена финальная предпубликационная проверка `117m.com.ua` без изменения кода, контента, дизайна, глобуса, анимаций и performance-архитектуры. Созданы `docs/seo/final-audit-2026-12-17/seo-final-release-readiness.md`, `seo-final-browser-validation.csv`, `seo-final-lighthouse-validation.csv` и `seo-final-analytics-validation.md`. Итоговый статус: **READY WITH WARNINGS**.
+
+- Браузерная проверка: 216/216 service URL × шесть viewport PASS и 6/6 globe checks PASS. Для ширин 1024×768 и 1440×900 выполнен отдельный повтор всех 36 service URL с локальной GA-заглушкой: 36/36 PASS в каждом размере. Первый сетевой шум `ERR_*` из изолированной среды оставлен в CSV как примечание, а не как ошибка приложения; задержка canvas на 1920×1080 перепроверена через 900 мс, 3 с и 7 с.
+
+- Lighthouse: 72 записи Mobile/Desktop сохранены со статусом `NOT VERIFIED`, потому что CLI отсутствует, а установка зависимостей запрещена. Новые performance-цифры не выдумывались, исторический baseline не выдан за доказательство отсутствия регрессии.
+
+- Analytics/API mock: PASS для GA config/page_view, `contact_click`, `contact_channel_click`, success → `generate_lead`, API 503 без lead, honeypot ignored 202, duplicate 409 без повторного lead и WhatsApp без ложного lead. Внешние GA/Telegram/WhatsApp запросы блокировались; live GA4 DebugView, Redis и реальные сообщения не проверялись.
+
+- Production settings: локально 126/126 URL из sitemap HTTP 200, 126 уникальных URL, 36 service URL; robots, canonical, 4 hreflang, noindex, security headers и Contact API 405/400/413/202 подтверждены. Preview noindex/robots/sitemap/analytics подтверждены по исходной конфигурации; live preview не проверялся.
+
+- Финальная сборка и контроль: `npx tsc --noEmit --pretty false` ✅, `npm run build` ✅ (134 маршрута), `npm audit --offline --audit-level=high` ✅ (0 vulnerabilities), `git diff --check` ✅. Валидационные CSV исправлены: последняя строка, два MVP target URL и 17 фактических старых/новых H1. 412 keyword records и исходное ядро 296 записей подтверждены без потерь; 32 partial и 50 intent-check запросов не внедрялись искусственно. Commit, push и deploy не выполнялись.
+
+- 2026-12-17 — Завершён финальный SEO-аудит после проверки отчётов. Не отменяя предыдущие технические исправления, выполнен смысловой разбор всех 117 частично покрытых запросов, 25 условных коммерческих запросов и 17 переназначенных запросов. Итоговая карта `docs/seo/final-audit-2026-12-17/seo-final-keyword-implementation-report.csv` содержит 412 строк: `uk 99`, `ru 133`, `en 180`, 412 уникальных пар «ключ + язык». Отдельный исходный экспорт из 296 ключей сохранён в `docs/seo/current-seo-keywords.csv`: `uk 72`, `ru 96`, `en 128`.
+
+- После пересмотра покрытие: естественное 236, точное 105, семантическое 28, частичное 32, исключённое 11. Статусы: естественно 206, точно 82, семантически 24, требуется проверка намерения 50, переназначено 17, отложено 7, исключено 4. Статус «Без изменений по согласованному ограничению» оставлен только для 22 запросов по производительности/оптимизации сайта. Подробности: `seo-final-partial-keyword-review.csv`, `seo-final-commercial-25-review.csv`, `seo-final-reassigned-17-review.csv`.
+
+- В существующем OpenSEO-проекте `f1c54ed9-1112-4320-8ed6-f2656f45a492` подтверждены подключения GSC `sc-domain:117m.com.ua` и GA4 `https://117m.com.ua/`. Бесплатный GSC query/page срез за 2026-09-14—2026-12-14 использован для пар technical SEO и CRM; GA organic landing pages вернул 0/0 строк. Платные SERP/Keyword Planner и новые внешние расходы не запускались.
+
+- Приоритетные коммерческие уточнения внесены в существующие страницы web-development UA/RU/EN, MVP, SaaS, business automation, redesign, maintenance, ecommerce и technical SEO. Новые URL, статьи, noindex и механические списки ключей не добавлялись; 17 переназначенных запросов сохранены на разделённых service/insight URL.
+
+- Проверки после правок: `git diff --check` — ✅; `npx tsc --noEmit --pretty false` — ✅; `npm run build` — ✅, 134 маршрута; локальный sitemap audit — 126/126 HTTP 200, 0 failed, 51/51 legacy redirect `308 → 200`; headless Chromium smoke — 20/20 desktop/mobile, без JS-ошибок и overflow, CTA/форма/локализованные языковые ссылки работают, canvas глобуса присутствует на desktop и mobile.
+
+- Глобус, canvas/WebGL, animation-логика, дизайн и performance scope не изменялись. Реальные email/Telegram/WhatsApp сообщения не отправлялись. Commit, push и production deploy не выполнялись; локальный production-сервер остановить после финальной передачи результата.
+
 - 2026-12-15 — По уточнению расположения оглавление перемещено из зоны перед hero сразу под hero-сектором: после H1, описания и CTA первого экрана, перед остальными разделами страницы. Состав пунктов, anchor-id, локализация, адаптивная компактная сетка и переходы по ссылкам сохранены.
 
 - После перемещения: `git diff --check` — ✅; `npx tsc --noEmit --incremental false` — ✅; `npm run build` — ✅, 134 маршрута. Commit, push и production deploy не выполнялись.
@@ -1931,3 +1955,13 @@
 - Live HTTP smoke: `https://117m.com.ua/` и `/services/website-optimization` отвечают `200`; production HTML содержит `sizes="96px"`/`sizes="145px"`, закрытая форма заявки отсутствует в initial HTML.
 - Live Playwright smoke на 390/1440 px: ошибки console/page — 0, horizontal overflow — 0, canvas глобуса — 1; CTA формы открывает и закрывает lazy-модалку корректно. Реальные формы не отправлялись.
 - PageSpeed после публикации не запускался, поэтому новый Lighthouse/PageSpeed-балл не заявляется. Для следующего сравнения нужно выполнить отдельный повторный тест после прогрева production-кэша.
+
+## 2026-12-17 — Комплексный SEO-экспорт и локальная техническая реализация
+- Прочитан бриф комплексной SEO-оптимизации AU Studio. Использована существующая карта этапа 3 из `~/Downloads/1!!!/seo-stage3-keyword-map2.csv`: 412 уникальных пар «ключ + язык» — uk 99, ru 133, en 180. Исходные research-файлы не изменялись.
+- В `components/LoadingContent/LoadingContent.tsx` loader переведён с дополнительного `<main>` на `<div role="status" aria-live="polite">`; основной landmark теперь один на 126/126 sitemap URL.
+- В `components/SiteHeader/SiteHeader.tsx` языковой переключатель переведён с `<button>` на реальные локализованные `Link`/`href`; локальные SSR-проверки подтвердили 126/126 страниц с тремя anchor-ссылками и нулём языковых buttons.
+- Сокращены отдельные длинные metadata в `lib/seo.ts` и `lib/portfolio-case-generated.ts`; локально title/description прошли контрольные пороги без потери языка и намерения.
+- `npm run build` PASS: 134 маршрута. `npx tsc --noEmit --pretty false` PASS. Локальный production-аудит: 126/126 HTTP 200, один `<main>`, один H1, canonical, 4 hreflang, JSON-LD без ошибок; 51/51 legacy redirect — 308 → 200 без цепочек. Безопасные API-проверки: GET 405, invalid POST 400, honeypot 202; реальные сообщения не отправлялись.
+- Создан непубличный экспорт `docs/seo/final-audit-2026-12-17/`: executive summary, technical/content/cannibalization/internal-linking/international/analytics/before-after/deployment reports, 412-keyword implementation CSV, 126-page map CSV и validation CSV.
+- Статусы/частотность в CSV взяты из существующей карты; новые ключевые фразы механически не добавлялись. `docs/seo/current-seo-keywords.csv` предыдущего этапа сохранён и не перезаписывался.
+- Globe, design, animations и performance direction этой задачей не изменялись. Commit, push и deploy не выполнялись. OpenSEO project не создан без отдельного подтверждения; GSC/SERP/GA4 DebugView/Lighthouse отмечены как NOT VERIFIED.
