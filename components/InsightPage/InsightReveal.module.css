@@ -1,0 +1,31 @@
+.reveal {
+  opacity: 0.2;
+  filter: blur(1.5px);
+}
+
+.isRevealed {
+  animation: insightTextReveal 900ms cubic-bezier(0.37, 0, 0.63, 1) both;
+}
+
+@keyframes insightTextReveal {
+  0% {
+    opacity: 0.2;
+    filter: blur(1.5px);
+  }
+
+  100% {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    filter: none;
+  }
+
+  .isRevealed {
+    animation: none;
+  }
+}

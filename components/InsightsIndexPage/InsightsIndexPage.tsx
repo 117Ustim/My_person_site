@@ -47,11 +47,14 @@ export default function InsightsIndexPage({ locale }: { locale: Locale }) {
         </header>
 
         <div className={styles.grid}>
-          {insightSlugs.map(slug => {
+          {insightSlugs.map((slug, index) => {
             const article = getInsightContent(locale, slug)
 
             return (
               <article className={styles.card} key={slug}>
+                <span className={styles.cardIndex} aria-hidden="true">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
                 <p className={styles.cardEyebrow}>{article.eyebrow}</p>
                 <h2 className={styles.cardTitle}>
                   <Link href={localizePath(locale, article.path)}>{article.title}</Link>

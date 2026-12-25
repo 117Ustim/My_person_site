@@ -1,6 +1,8 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { localizePath } from '../../lib/locale-routing'
 import type { ServiceContent } from '../../lib/service-content'
+import InsightDecoration from '../InsightPage/InsightDecoration'
 import ServiceStructuredData from '../ServiceStructuredData/ServiceStructuredData'
 import ServiceInquiryButton from '../ServiceInquiryButton/ServiceInquiryButton'
 import styles from './ServicePage.module.css'
@@ -50,15 +52,17 @@ export default function ServicePage({ content }: ServicePageProps) {
   const details = content.details
   const isCrmDevelopment = content.slug === 'crm-development'
   const isWebDevelopment = content.slug === 'web-development'
-  const isEcommerceDevelopment = content.slug === 'ecommerce-development'
   const isMobileAppDevelopment = content.slug === 'mobile-app-development'
+  const isEcommerceDevelopment = content.slug === 'ecommerce-development'
   const isWebApplicationDevelopment = content.slug === 'web-application-development'
   const isBusinessAutomation = content.slug === 'business-automation'
+  const isMvpDevelopment = content.slug === 'mvp-development'
   const isSaasDevelopment = content.slug === 'saas-development'
   const isWebsiteRedesign = content.slug === 'website-redesign'
   const isWebsiteMaintenance = content.slug === 'website-maintenance'
   const isTechnicalSeo = content.slug === 'technical-seo'
   const isWebsiteOptimization = content.slug === 'website-optimization'
+  const isEditorialService = isCrmDevelopment || isWebDevelopment || isMobileAppDevelopment || isWebApplicationDevelopment || isBusinessAutomation || isEcommerceDevelopment || isMvpDevelopment || isSaasDevelopment || isWebsiteRedesign || isWebsiteMaintenance || isTechnicalSeo || isWebsiteOptimization
 
   const getTableOfContents = () => {
     const items: TableOfContentsItem[] = []
@@ -187,22 +191,37 @@ export default function ServicePage({ content }: ServicePageProps) {
       addAfterLaunch()
       addFaq()
       addFinalCta()
+    } else if (isMvpDevelopment) {
+      addIntro()
+      addProblems()
+      addOptions()
+      addIncluded()
+      addTechnology()
+      addDeveloper()
+      addCapabilities()
+      addOutcomes()
+      addInvestment()
+      addProcess()
+      addAfterLaunch()
+      addCases()
+      addFaq()
+      addFinalCta()
     } else if (isSaasDevelopment) {
       addIntro()
+      addProblems()
       addBenefits()
       addOptions()
-      addProblems()
       addCapabilities()
       addDeveloper()
       addIncluded()
+      addArchitecture()
+      addSecurity()
+      addPlatform()
       addWorkflow()
       addIntegrations()
-      addArchitecture()
-      addPlatform()
       addTechnology()
-      addSecurity()
-      addGrowth()
       addOutcomes()
+      addGrowth()
       addMvp()
       addCases()
       addRelease()
@@ -213,12 +232,13 @@ export default function ServicePage({ content }: ServicePageProps) {
       addFinalCta()
     } else if (isWebsiteRedesign) {
       addIntro()
-      addBenefits()
-      addCases()
-      addOptions()
       addProblems()
+      addBenefits()
+      addOptions()
       addCapabilities()
       addIncluded()
+      addDeveloper()
+      addCases()
       addTechnology()
       addPlatform()
       addSeo()
@@ -227,7 +247,6 @@ export default function ServicePage({ content }: ServicePageProps) {
       addSecurity()
       addRelease()
       addOutcomes()
-      addDeveloper()
       addInvestment()
       addProcess()
       addAfterLaunch()
@@ -237,7 +256,6 @@ export default function ServicePage({ content }: ServicePageProps) {
       addIntro()
       addProblems()
       addBenefits()
-      addCases()
       addOptions()
       addCapabilities()
       addIncluded()
@@ -247,6 +265,7 @@ export default function ServicePage({ content }: ServicePageProps) {
       addSeo()
       addGrowth()
       addDeveloper()
+      addCases()
       addOutcomes()
       addInvestment()
       addProcess()
@@ -258,18 +277,19 @@ export default function ServicePage({ content }: ServicePageProps) {
       addProblems()
       addBenefits()
       addOptions()
-      addTechnology()
-      addPerformanceMetrics()
-      addCases()
-      addComparison()
+      addCapabilities()
       addArchitecture()
+      addComparison()
       addIncluded()
-      addDeveloper()
       addPlatform()
       addIntegrations()
       addSecurity()
+      addDeveloper()
       addWorkflow()
       addRelease()
+      addTechnology()
+      addPerformanceMetrics()
+      addCases()
       addGrowth()
       addSeo()
       addOutcomes()
@@ -283,8 +303,6 @@ export default function ServicePage({ content }: ServicePageProps) {
       addProblems()
       addBenefits()
       addOptions()
-      addCases()
-      addTechnology()
       addCapabilities()
       addIncluded()
       addArchitecture()
@@ -292,8 +310,10 @@ export default function ServicePage({ content }: ServicePageProps) {
       addPlatform()
       addSeo()
       addIntegrations()
-      addDeveloper()
       addSecurity()
+      addDeveloper()
+      addTechnology()
+      addCases()
       addComparison()
       addRelease()
       addReportExample()
@@ -341,15 +361,18 @@ export default function ServicePage({ content }: ServicePageProps) {
     const items = getTableOfContents()
     if (items.length < 2) return null
 
-    const labels = content.locale === 'uk'
-      ? { title: 'Зміст сторінки', aria: 'Зміст сторінки' }
+    const tableOfContentsTitle = content.locale === 'uk'
+      ? 'Зміст сторінки'
       : content.locale === 'ru'
-        ? { title: 'Содержание страницы', aria: 'Содержание страницы' }
-        : { title: 'On this page', aria: 'On this page' }
+        ? 'Содержание страницы'
+        : 'On this page'
 
     return (
-      <nav className={styles.tableOfContents} aria-label={labels.aria}>
-        <p className={styles.tableOfContentsTitle}>{labels.title}</p>
+      <nav
+        className={isEditorialService ? `${styles.tableOfContents} ${styles.webEditorialToc}` : styles.tableOfContents}
+        aria-label={tableOfContentsTitle}
+      >
+        <p className={styles.tableOfContentsTitle}>{tableOfContentsTitle}</p>
         <ol className={styles.tableOfContentsList}>
           {items.map((item, index) => (
             <li className={styles.tableOfContentsItem} key={item.id}>
@@ -365,7 +388,7 @@ export default function ServicePage({ content }: ServicePageProps) {
   }
 
   const renderIntro = () => (
-    <section className={styles.section}>
+    <section className={`${styles.section} ${isEditorialService ? styles.webEditorialIntro : ''}`}>
       <div className={styles.introBlock}>
         <h2 id={sectionIds.intro} className={styles.introTitle}>{content.introTitle}</h2>
         <div className={styles.textStack}>
@@ -1007,23 +1030,57 @@ export default function ServicePage({ content }: ServicePageProps) {
   )
 
   return (
-    <main className={styles.page} lang={content.locale}>
+    <main
+      className={isEditorialService ? `${styles.page} ${styles.webEditorialPage}` : styles.page}
+      data-service-slug={content.slug}
+      lang={content.locale}
+    >
       <ServiceStructuredData content={content} />
-      <div className={styles.container}>
+      {isEditorialService ? (
+        <div aria-hidden="true" className={styles.webEditorialWatermark}>
+          <Image
+            alt=""
+            className={styles.webEditorialWatermarkImage}
+            fill
+            sizes="(max-width: 760px) 0px, (max-width: 1100px) 320px, 500px"
+            src="/assets/insight-article-watermark.png"
+          />
+        </div>
+      ) : null}
+      <div className={isEditorialService ? `${styles.container} ${styles.webEditorialContainer}` : styles.container}>
+        {isEditorialService ? (
+          <aside className={styles.webEditorialSidebar}>
+            <InsightDecoration
+              className={styles.webEditorialDecoration}
+              slug={isWebsiteOptimization ? 'website-speed' : isTechnicalSeo ? 'technical-seo' : isCrmDevelopment ? 'custom-crm-guide' : isMobileAppDevelopment ? 'mobile-app-development-cost' : isWebApplicationDevelopment ? 'web-application-development-cost' : isBusinessAutomation ? 'business-automation-guide' : isEcommerceDevelopment ? 'ecommerce-development' : isMvpDevelopment ? 'mvp-development' : isSaasDevelopment ? 'saas-development' : isWebsiteRedesign ? 'website-redesign' : isWebsiteMaintenance ? 'website-maintenance' : 'website-development-cost'}
+            />
+            {renderTableOfContents()}
+          </aside>
+        ) : null}
+        <article className={isEditorialService ? styles.webEditorialArticle : undefined}>
         <nav className={styles.breadcrumbs} aria-label={content.breadcrumbCurrent}>
           <Link href={homePath}>{content.breadcrumbHome}</Link>
           <span aria-hidden="true">/</span>
           <span>{content.breadcrumbCurrent}</span>
         </nav>
 
-        <section className={styles.hero}>
+        <section className={isEditorialService ? `${styles.hero} ${styles.webEditorialHero}` : styles.hero}>
           <p className={styles.eyebrow}>{content.eyebrow}</p>
           <h1 className={styles.title}>{content.title}</h1>
           <p className={styles.heroDescription}>{content.description}</p>
           <ServiceInquiryButton>{content.heroCtaAction ?? content.ctaAction}</ServiceInquiryButton>
         </section>
 
-        {renderTableOfContents()}
+        {isEditorialService ? (
+          <details className={styles.webEditorialMobileToc}>
+            <summary>
+              {content.locale === 'uk' ? 'Зміст сторінки' : content.locale === 'ru' ? 'Содержание страницы' : 'On this page'}
+            </summary>
+            {renderTableOfContents()}
+          </details>
+        ) : null}
+
+        {!isEditorialService ? renderTableOfContents() : null}
 
         {isEcommerceDevelopment ? (
           <>
@@ -1046,9 +1103,6 @@ export default function ServicePage({ content }: ServicePageProps) {
         ) : isCrmDevelopment ? (
           <>
             {renderIntro()}
-            <div className={styles.inlineCta}>
-              <ServiceInquiryButton>{content.heroCtaAction ?? content.ctaAction}</ServiceInquiryButton>
-            </div>
             {renderBenefits()}
             {renderCases()}
             {renderOptions()}
@@ -1068,9 +1122,6 @@ export default function ServicePage({ content }: ServicePageProps) {
         ) : isMobileAppDevelopment ? (
           <>
             {renderIntro()}
-            <div className={styles.inlineCta}>
-              <ServiceInquiryButton>{content.heroCtaAction ?? content.ctaAction}</ServiceInquiryButton>
-            </div>
             {renderBenefits()}
             {renderCases()}
             {renderOptions()}
@@ -1092,9 +1143,6 @@ export default function ServicePage({ content }: ServicePageProps) {
         ) : isWebApplicationDevelopment ? (
           <>
             {renderIntro()}
-            <div className={styles.inlineCta}>
-              <ServiceInquiryButton>{content.heroCtaAction ?? content.ctaAction}</ServiceInquiryButton>
-            </div>
             {renderBenefits()}
             {renderCases()}
             {renderOptions()}
@@ -1116,9 +1164,6 @@ export default function ServicePage({ content }: ServicePageProps) {
         ) : isBusinessAutomation ? (
           <>
             {renderIntro()}
-            <div className={styles.inlineCta}>
-              <ServiceInquiryButton>{content.heroCtaAction ?? content.ctaAction}</ServiceInquiryButton>
-            </div>
             {renderBenefits()}
             {renderCases()}
             {renderOptions()}
@@ -1137,26 +1182,40 @@ export default function ServicePage({ content }: ServicePageProps) {
             {renderFaq()}
             {renderFinalCta()}
           </>
+        ) : isMvpDevelopment ? (
+          <>
+            {renderIntro()}
+            {renderProblems()}
+            {renderOptions()}
+            {renderIncluded()}
+            {renderTechnology()}
+            {renderDeveloper()}
+            {renderCapabilities()}
+            {renderOutcomes()}
+            {renderInvestment()}
+            {renderProcess()}
+            {renderAfterLaunch()}
+            {renderCases()}
+            {renderFaq()}
+            {renderFinalCta()}
+          </>
         ) : isSaasDevelopment ? (
           <>
             {renderIntro()}
-            <div className={styles.inlineCta}>
-              <ServiceInquiryButton>{content.heroCtaAction ?? content.ctaAction}</ServiceInquiryButton>
-            </div>
+            {renderProblems()}
             {renderBenefits()}
             {renderOptions()}
-            {renderProblems()}
             {renderCapabilities()}
             {renderDeveloper()}
             {renderIncluded()}
+            {renderArchitecture()}
+            {renderSecurity()}
+            {renderPlatform()}
             {renderWorkflow()}
             {renderIntegrations()}
-            {renderArchitecture()}
-            {renderPlatform()}
             {renderTechnology()}
-            {renderSecurity()}
-            {renderGrowth()}
             {renderOutcomes()}
+            {renderGrowth()}
             {renderMvp()}
             {renderCases()}
             {renderRelease()}
@@ -1169,15 +1228,13 @@ export default function ServicePage({ content }: ServicePageProps) {
         ) : isWebsiteRedesign ? (
           <>
             {renderIntro()}
-            <div className={styles.inlineCta}>
-              <ServiceInquiryButton>{content.heroCtaAction ?? content.ctaAction}</ServiceInquiryButton>
-            </div>
-            {renderBenefits()}
-            {renderCases()}
-            {renderOptions()}
             {renderProblems()}
+            {renderBenefits()}
+            {renderOptions()}
             {renderCapabilities()}
             {renderIncluded()}
+            {renderDeveloper()}
+            {renderCases()}
             {renderTechnology()}
             {renderPlatform()}
             {renderSeo()}
@@ -1186,7 +1243,6 @@ export default function ServicePage({ content }: ServicePageProps) {
             {renderSecurity()}
             {renderRelease()}
             {renderOutcomes()}
-            {renderDeveloper()}
             {renderInvestment()}
             {renderProcess()}
             {renderAfterLaunch()}
@@ -1196,12 +1252,8 @@ export default function ServicePage({ content }: ServicePageProps) {
         ) : isWebsiteMaintenance ? (
           <>
             {renderIntro()}
-            <div className={styles.inlineCta}>
-              <ServiceInquiryButton>{content.heroCtaAction ?? content.ctaAction}</ServiceInquiryButton>
-            </div>
             {renderProblems()}
             {renderBenefits()}
-            {renderCases()}
             {renderOptions()}
             {renderCapabilities()}
             {renderIncluded()}
@@ -1211,6 +1263,7 @@ export default function ServicePage({ content }: ServicePageProps) {
             {renderSeo()}
             {renderGrowth()}
             {renderDeveloper()}
+            {renderCases()}
             {renderOutcomes()}
             {renderInvestment()}
             {renderProcess()}
@@ -1221,24 +1274,22 @@ export default function ServicePage({ content }: ServicePageProps) {
         ) : isWebsiteOptimization ? (
           <>
             {renderIntro()}
-            <div className={styles.inlineCta}>
-              <ServiceInquiryButton>{content.heroCtaAction ?? content.ctaAction}</ServiceInquiryButton>
-            </div>
             {renderProblems()}
             {renderBenefits()}
             {renderOptions()}
-            {renderTechnology()}
-            {renderPerformanceMetrics()}
-            {renderCases()}
-            {renderComparison()}
+            {renderCapabilities()}
             {renderArchitecture()}
+            {renderComparison()}
             {renderIncluded()}
-            {renderDeveloper()}
             {renderPlatform()}
             {renderIntegrations()}
             {renderSecurity()}
+            {renderDeveloper()}
             {renderWorkflow()}
             {renderRelease()}
+            {renderTechnology()}
+            {renderPerformanceMetrics()}
+            {renderCases()}
             {renderGrowth()}
             {renderSeo()}
             {renderOutcomes()}
@@ -1251,14 +1302,9 @@ export default function ServicePage({ content }: ServicePageProps) {
         ) : isTechnicalSeo ? (
           <>
             {renderIntro()}
-            <div className={styles.inlineCta}>
-              <ServiceInquiryButton>{content.heroCtaAction ?? content.ctaAction}</ServiceInquiryButton>
-            </div>
             {renderProblems()}
             {renderBenefits()}
             {renderOptions()}
-            {renderCases()}
-            {renderTechnology()}
             {renderCapabilities()}
             {renderIncluded()}
             {renderArchitecture()}
@@ -1266,8 +1312,10 @@ export default function ServicePage({ content }: ServicePageProps) {
             {renderPlatform()}
             {renderSeo()}
             {renderIntegrations()}
-            {renderDeveloper()}
             {renderSecurity()}
+            {renderDeveloper()}
+            {renderTechnology()}
+            {renderCases()}
             {renderComparison()}
             {renderRelease()}
             {renderReportExample()}
@@ -1315,6 +1363,7 @@ export default function ServicePage({ content }: ServicePageProps) {
             {renderFinalCta()}
           </>
         )}
+        </article>
       </div>
     </main>
   )
