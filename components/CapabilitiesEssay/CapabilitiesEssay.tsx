@@ -2,6 +2,7 @@ import Image from 'next/image'
 import { getLocaleTranslator } from '../../lib/i18n-messages'
 import type { Locale } from '../../lib/locale-routing'
 import CapabilitiesEssayCta from './CapabilitiesEssayCta'
+import CapabilitiesEssayReveal from './CapabilitiesEssayReveal'
 import styles from './CapabilitiesEssay.module.css'
 
 type CapabilitySection = {
@@ -67,9 +68,9 @@ export default function CapabilitiesEssay({ locale }: { locale: Locale }) {
   const { localize, t } = getLocaleTranslator(locale)
 
   return (
-    <div className={styles.essay}>
+    <CapabilitiesEssayReveal className={styles.essay}>
       <div className={styles.headingBlock}>
-        <div className={styles.headingCopy}>
+        <div className={`${styles.headingCopy} ${styles.scrollReveal}`} data-scroll-reveal>
           <p className={styles.eyebrow}>{localize('Мій підхід')}</p>
           <h2>{localize('Від ідеї до продукту, яким хочеться користуватися')}</h2>
         </div>
@@ -98,11 +99,11 @@ export default function CapabilitiesEssay({ locale }: { locale: Locale }) {
             sizes="(max-width: 760px) 31vw, 132px"
           />
         </div>
-        <div className={styles.introMeta}>
+        <div className={`${styles.introMeta} ${styles.scrollReveal}`} data-scroll-reveal>
           <span>00</span>
           <span>{localize('ПІДХІД')}</span>
         </div>
-        <div className={styles.introCopy}>
+        <div className={`${styles.introCopy} ${styles.scrollReveal}`} data-scroll-reveal>
           <p className={styles.lead}>{localize('Мені завжди було мало просто «написати код і щоб працювало». Перед початком я намагаюся зрозуміти саму логіку проєкту: як людина буде ним користуватися, де можна прибрати зайві дії, що варто автоматизувати і як зробити систему зрозумілою ще до того, як користувач почне в ній розбиратися.')}</p>
           <p>{localize('Я створюю сайти, CRM-системи та мобільні застосунки і можу вести проєкт практично повністю: від структури та інтерфейсу до frontend, backend, бази даних, інтеграцій і запуску.')}</p>
         </div>
@@ -110,7 +111,7 @@ export default function CapabilitiesEssay({ locale }: { locale: Locale }) {
 
       <div className={styles.capabilityList}>
         {sections.map(section => (
-          <article key={section.number} className={styles.capability}>
+          <article key={section.number} className={`${styles.capability} ${styles.scrollReveal}`} data-scroll-reveal>
             <div className={styles.capabilityMeta}>
               <span className={styles.number}>{section.number}</span>
               <span className={styles.category}>{localize(section.category)}</span>
@@ -123,7 +124,7 @@ export default function CapabilitiesEssay({ locale }: { locale: Locale }) {
         ))}
       </div>
 
-      <div className={styles.conclusion}>
+      <div className={`${styles.conclusion} ${styles.scrollReveal}`} data-scroll-reveal>
         <p className={styles.conclusionLabel}>{localize('ВИСНОВОК')}</p>
         <div className={styles.conclusionCopy}>
           <p>{localize('Для мене хороший продукт не закінчується на моменті, коли все просто «працює». Важливо, щоб ним було приємно користуватися сьогодні, легко розвивати завтра і не хотілося повністю переробляти через рік.')}</p>
@@ -140,6 +141,6 @@ export default function CapabilitiesEssay({ locale }: { locale: Locale }) {
         </div>
         <CapabilitiesEssayCta label={t('nav.discussProject')} />
       </div>
-    </div>
+    </CapabilitiesEssayReveal>
   )
 }

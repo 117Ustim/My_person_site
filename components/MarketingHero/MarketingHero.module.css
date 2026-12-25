@@ -256,7 +256,8 @@
     background 220ms ease,
     box-shadow 220ms ease,
     transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
-  animation: homeActionExpand 1800ms linear 160ms backwards;
+  will-change: clip-path;
+  animation: homeActionExpand 1200ms linear 160ms backwards;
 }
 
 .homeHero .actionLabel {
@@ -360,13 +361,16 @@
 
 @keyframes homeActionExpand {
   0% {
-    opacity: 0;
-    transform: translateY(8px);
+    box-shadow: 0 0 0 transparent;
+    clip-path: inset(calc(50% - 0.5px) calc(50% - 0.5px) round 999px);
+  }
+
+  23.3% {
+    clip-path: inset(0 calc(50% - 22px) round 999px);
   }
 
   100% {
-    opacity: 1;
-    transform: translateY(0);
+    clip-path: inset(0 round 999px);
   }
 }
 

@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import type { CapabilityItem } from '../../lib/page-data'
+import CapabilityPairReveal from './CapabilityPairReveal'
 import styles from './CapabilityShowcase.module.css'
 
 type CapabilityShowcaseProps = {
@@ -45,7 +46,10 @@ function CapabilityCard({ item, position, technologiesLabel }: {
         : ''
 
   return (
-    <article className={`${styles.card} ${isTop ? styles.topCard : styles.bottomCard}`}>
+    <article
+      className={`${styles.card} ${isTop ? styles.topCard : styles.bottomCard}`}
+      data-capability-position={position}
+    >
       <div className={`${styles.surface} ${isTop ? styles.topSurface : styles.bottomSurface}`}>
         <div className={styles.visual}>
           <div className={styles.visualFrame}>
@@ -101,10 +105,10 @@ export default function CapabilityShowcase({ items, technologiesLabel }: Capabil
         if (!topItem || !bottomItem) return null
 
         return (
-          <div className={styles.pair} key={`${topItem.title}-${bottomItem.title}`}>
+          <CapabilityPairReveal key={`${topItem.title}-${bottomItem.title}`}>
             <CapabilityCard item={topItem} position="top" technologiesLabel={technologiesLabel} />
             <CapabilityCard item={bottomItem} position="bottom" technologiesLabel={technologiesLabel} />
-          </div>
+          </CapabilityPairReveal>
         )
       })}
     </div>
